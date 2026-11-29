@@ -9,6 +9,8 @@ module tb_cla4;
     reg [3:0] expected_sum;
     reg expected_cout;
 
+    integer ai, bi, cini;
+
     cla4 dut(
         .sum(sum),
         .cout(cout),
@@ -22,22 +24,25 @@ module tb_cla4;
         $dumpvars(0, tb_cla4);
         $monitor("time=%0t | a=%d b=%d cin=%d | sum=%d cout=%d", $time, a, b, cin, sum, cout);
 
-        // for loop doing 5 iterations of random input combinations
-        for (int i = 0; i < 5; i++) begin
-            a = $urandom_range(0, 15);
-            b = $urandom_range(0, 15);
-            cin = $urandom_range(0, 1);
-            #10;
-
-            {expected_cout, expected_sum} = a + b + cin;
-
-            if (sum !== expected_sum || cout !== expected_cout) begin
-                $fatal(1, "FAIL: a=%b b=%b cin=%b | sum=%b cout=%b | expected sum=%b cout=%b",
-                       a, b, cin, sum, cout, expected_sum, expected_cout);
+        for (ai = 0; ai <= 15; ai = ai + 1) begin
+            a = ai;
+            for (bi = 0; bi <= 15; bi = bi + 1) begin
+                b = bi;
+                for (cini = 0; cini <= 1; cini = cini + 1) begin
+                    cin = cini;
+                    #5;
+                    {expected_cout, expected_sum} = ai + bi + cini;
+                    if (sum !== expected_sum) begin
+                        $display("FAIL: a=%h b=%h cin=%h | sum=%h | expected_sum=%h", ai, bi, cini, sum, expected_sum);
+                        $finish;
+                    end else if (cout !== expected_cout) begin
+                        $display("FAIL: a=%h b=%h cin=%h | cout=%h | expected_cout=%h", ai, bi, cini, cout, expected_cout);
+                        $finish;
+                    end
+                end
             end
         end
-
-        $display("PASS: all 5 random input combinations verified.");
+        $display("PASS: all combinations verified for cla4.v");
         $finish;
     end
 endmodule

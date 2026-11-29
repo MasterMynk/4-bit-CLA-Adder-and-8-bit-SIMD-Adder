@@ -6,7 +6,7 @@ module tb_sum_gen;
     reg cin;
     wire [3:0] sum;
     reg [3:0] expected_sum;
-    integer i;
+    integer pi, couti, cini;
 
     sum_gen dut (
         .sum(sum),
@@ -21,22 +21,26 @@ module tb_sum_gen;
         $monitor("time=%0t | P=%b cout=%b cin=%b | sum=%b",
                  $time, P, cout, cin, sum);
 
-        // Exercise five randomly generated input combinations.
-        for (i = 0; i < 5; i = i + 1) begin
-            P = $urandom_range(0, 15);
-            cout = $urandom_range(0, 7);
-            cin = $urandom_range(0, 1);
+        // Exercise all 16 x 8 x 2 combinations of P, cout, and cin.
+        for (pi = 0; pi <= 15; pi = pi + 1) begin
+            P = pi;
+            for (couti = 0; couti <= 7; couti = couti + 1) begin
+                cout = couti;
+                for (cini = 0; cini <= 1; cini = cini + 1) begin
+                    cin = cini;
+                    expected_sum = P ^ {cout, cin};
+                    #5;
 
-            expected_sum = P ^ {cout, cin};
-            #10;
-
-            if (sum !== expected_sum) begin
-                $fatal(1, "FAIL: P=%b cout=%b cin=%b | sum=%b | expected sum=%b",
-                       P, cout, cin, sum, expected_sum);
+                    if (sum !== expected_sum) begin
+                        $display("FAIL: P=%b cout=%b cin=%b | sum=%b | expected sum=%b",
+                                 P, cout, cin, sum, expected_sum);
+                        $finish;
+                    end
+                end
             end
         end
 
-        $display("PASS: all 5 random input combinations verified.");
+        $display("PASS: all 256 input combinations verified.");
         $finish;
     end
 endmodule

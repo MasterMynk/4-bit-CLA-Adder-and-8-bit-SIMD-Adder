@@ -3,7 +3,10 @@
 module tb_pg_gen;
     reg [3:0] a, b;
     wire [3:0] P, G;
-    integer i;
+    integer ai, bi;
+
+    reg [3:0] expected_P;
+    reg [3:0] expected_G;
 
     pg_gen dut (
         .P(P),
@@ -17,19 +20,26 @@ module tb_pg_gen;
         $dumpvars(0, tb_pg_gen);
         $monitor("time=%0t | a=%b b=%b | P=%b G=%b", $time, a, b, P, G);
 
-        // Exercise five randomly generated operand combinations.
-        for (i = 0; i < 5; i = i + 1) begin
-            a = $urandom_range(0, 15);
-            b = $urandom_range(0, 15);
-            #10;
+        for (ai = 0; ai <= 15; ai = ai + 1) begin
+            a = ai;
+            for (bi = 0; bi <= 15; bi = bi + 1) begin
+                b = bi;
+                #5;
+                
+                expected_P = ai ^ bi;
+                expected_G = ai & bi;
 
-            if (P !== (a ^ b) || G !== (a & b)) begin
-                $fatal(1, "FAIL: a=%b b=%b | P=%b G=%b | expected P=%b G=%b",
-                       a, b, P, G, (a ^ b), (a & b));
+                if (expected_P !== P) begin
+                    $display("FAIL: a=%h b=%h | P=%h expected=%h", ai, bi, P, expected_P);
+                    $finish;
+                end else if (expected_G !== G) begin
+                    $display("FAIL: a=%h b=%h | G=%h expected=%h", ai, bi, G, expected_G);
+                    $finish;
+                end
             end
         end
-
-        $display("PASS: all 5 random input combinations verified.");
+        
+        $display("PASS: all combinations verifiedd");
         $finish;
     end
 endmodule

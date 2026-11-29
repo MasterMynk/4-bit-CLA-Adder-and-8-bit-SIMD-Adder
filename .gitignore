@@ -4,3 +4,5 @@ submission/.latexmkrc
 submission/*.tex
 submission/template/
 submission/.build/
+handwritten/
+Report.md

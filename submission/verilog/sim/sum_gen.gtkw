@@ -1,0 +1,12 @@
+[*] Sum generator verification
+[size] 1500 400
+[sst_width] 175
+[signals_width] 140
+[sst_expanded] 0
+[timestart] 0
+*-15.0 -1 -1
+@28
+tb_sum_gen.P[3:0]
+tb_sum_gen.cout[2:0]
+tb_sum_gen.cin
+tb_sum_gen.sum[3:0]

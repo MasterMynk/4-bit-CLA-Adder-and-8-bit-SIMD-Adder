@@ -38,8 +38,9 @@ module tb_carry_gen;
 
                     // cout[0:3] represent C1 through C4.
                     if (cout !== expected_carry[4:1]) begin
-                        $fatal(1, "FAIL: P=%b G=%b cin=%b | cout=%b | expected cout=%b",
+                        $display("FAIL: P=%b G=%b cin=%b | cout=%b | expected cout=%b",
                                P, G, cin, cout, expected_carry[4:1]);
+                        $finish;
                     end
                 end
             end
