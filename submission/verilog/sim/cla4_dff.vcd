@@ -1,0 +1,271 @@
+$date
+	Mon Nov 16 17:01:43 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_cla4_dff $end
+$var wire 4 ! sum [3:0] $end
+$var wire 1 " cout $end
+$var reg 4 # a [3:0] $end
+$var reg 4 $ b [3:0] $end
+$var reg 1 % cin $end
+$var reg 1 & clk $end
+$var reg 1 ' valid $end
+$var integer 32 ( expected_sum [31:0] $end
+$var integer 32 ) prev_expected_sum [31:0] $end
+$scope module dut $end
+$var wire 4 * a [3:0] $end
+$var wire 4 + b [3:0] $end
+$var wire 1 % cin $end
+$var wire 1 & clk $end
+$var wire 4 , sum_int [3:0] $end
+$var wire 1 - cout_int $end
+$var reg 4 . a_int [3:0] $end
+$var reg 4 / b_int [3:0] $end
+$var reg 1 0 cin_int $end
+$var reg 1 " cout $end
+$var reg 4 1 sum [3:0] $end
+$scope module adder $end
+$var wire 4 2 a [3:0] $end
+$var wire 4 3 b [3:0] $end
+$var wire 1 0 cin $end
+$var wire 4 4 sum [3:0] $end
+$var wire 1 - cout $end
+$var wire 4 5 carry [3:0] $end
+$var wire 4 6 P [3:0] $end
+$var wire 4 7 G [3:0] $end
+$scope module carry_inst $end
+$var wire 1 0 cin $end
+$var wire 4 8 cout [3:0] $end
+$var wire 4 9 P [3:0] $end
+$var wire 4 : G [3:0] $end
+$upscope $end
+$scope module pg_inst $end
+$var wire 4 ; G [3:0] $end
+$var wire 4 < P [3:0] $end
+$var wire 4 = a [3:0] $end
+$var wire 4 > b [3:0] $end
+$upscope $end
+$scope module sum_inst $end
+$var wire 4 ? P [3:0] $end
+$var wire 1 0 cin $end
+$var wire 3 @ cout [2:0] $end
+$var wire 4 A sum [3:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx A
+bx @
+bx ?
+bx >
+bx =
+bx <
+bx ;
+bx :
+bx 9
+bx 8
+bx 7
+bx 6
+bx 5
+bx 4
+bx 3
+bx 2
+bx 1
+x0
+bx /
+bx .
+x-
+bx ,
+bx +
+bx *
+bx )
+bx (
+0'
+1&
+x%
+bx $
+bx #
+x"
+bx !
+$end
+#5000
+b1101 (
+0%
+b100 $
+b100 +
+b1001 #
+b1001 *
+0&
+#10000
+0-
+b0 @
+b0 5
+b0 8
+b1101 ,
+b1101 4
+b1101 A
+b1101 6
+b1101 9
+b1101 <
+b1101 ?
+b0 7
+b0 :
+b0 ;
+00
+b100 /
+b100 3
+b100 >
+b1001 .
+b1001 2
+b1001 =
+1&
+#11000
+1'
+#15000
+b1100 (
+b1101 )
+1%
+b1000 $
+b1000 +
+b11 #
+b11 *
+0&
+#20000
+b11 @
+b11 5
+b11 8
+b1100 ,
+b1100 4
+b1100 A
+b1011 6
+b1011 9
+b1011 <
+b1011 ?
+0"
+b1101 !
+b1101 1
+10
+b1000 /
+b1000 3
+b1000 >
+b11 .
+b11 2
+b11 =
+1&
+#25000
+b100 (
+b1100 )
+b0 $
+b0 +
+0&
+#30000
+b100 ,
+b100 4
+b100 A
+b11 6
+b11 9
+b11 <
+b11 ?
+b1100 !
+b1100 1
+b0 /
+b0 3
+b0 >
+1&
+#35000
+b10100 (
+b100 )
+b1011 $
+b1011 +
+b1000 #
+b1000 *
+0&
+#40000
+1-
+b1011 5
+b1011 8
+b1000 7
+b1000 :
+b1000 ;
+b100 !
+b100 1
+b1011 /
+b1011 3
+b1011 >
+b1000 .
+b1000 2
+b1000 =
+1&
+#45000
+b11100 (
+b10100 )
+b1100 $
+b1100 +
+b1111 #
+b1111 *
+0&
+#50000
+b1100 ,
+b1100 4
+b1100 A
+b111 @
+b1111 5
+b1111 8
+b1100 7
+b1100 :
+b1100 ;
+1"
+b1100 /
+b1100 3
+b1100 >
+b1111 .
+b1111 2
+b1111 =
+1&
+#55000
+b1100 (
+b11100 )
+0%
+b110 $
+b110 +
+b110 #
+b110 *
+0&
+#60000
+0-
+b110 @
+b110 5
+b110 8
+b1100 ,
+b1100 4
+b1100 A
+b0 6
+b0 9
+b0 <
+b0 ?
+b110 7
+b110 :
+b110 ;
+b1100 !
+b1100 1
+00
+b110 /
+b110 3
+b110 >
+b110 .
+b110 2
+b110 =
+1&
+#65000
+0&

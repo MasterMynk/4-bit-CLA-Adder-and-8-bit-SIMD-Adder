@@ -1,0 +1,6 @@
+handout.pdf
+.vscode/
+submission/.latexmkrc
+submission/*.tex
+submission/template/
+submission/.build/

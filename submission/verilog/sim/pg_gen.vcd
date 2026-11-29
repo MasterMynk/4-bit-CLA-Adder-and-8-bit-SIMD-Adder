@@ -1,0 +1,78 @@
+$date
+	Mon Nov 16 14:15:22 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_pg_gen $end
+$var wire 4 ! P [3:0] $end
+$var wire 4 " G [3:0] $end
+$var reg 4 # a [3:0] $end
+$var reg 4 $ b [3:0] $end
+$var integer 32 % i [31:0] $end
+$scope module dut $end
+$var wire 4 & G [3:0] $end
+$var wire 4 ' P [3:0] $end
+$var wire 4 ( a [3:0] $end
+$var wire 4 ) b [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b100 )
+b1001 (
+b1101 '
+b0 &
+b0 %
+b100 $
+b1001 #
+b0 "
+b1101 !
+$end
+#10000
+b11 !
+b11 '
+b11 $
+b11 )
+b0 #
+b0 (
+b1 %
+#20000
+b100 !
+b100 '
+b1000 "
+b1000 &
+b1100 $
+b1100 )
+b1000 #
+b1000 (
+b10 %
+#30000
+b11 !
+b11 '
+b0 "
+b0 &
+b0 $
+b0 )
+b11 #
+b11 (
+b11 %
+#40000
+b0 !
+b0 '
+b1000 "
+b1000 &
+b1000 $
+b1000 )
+b1000 #
+b1000 (
+b100 %
+#50000
+b101 %

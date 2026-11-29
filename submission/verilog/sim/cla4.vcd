@@ -1,0 +1,150 @@
+$date
+	Mon Nov 16 15:24:31 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_cla4 $end
+$var wire 4 ! sum [3:0] $end
+$var wire 1 " cout $end
+$var reg 4 # a [3:0] $end
+$var reg 4 $ b [3:0] $end
+$var reg 1 % cin $end
+$var reg 1 & expected_cout $end
+$var reg 4 ' expected_sum [3:0] $end
+$scope module dut $end
+$var wire 4 ( a [3:0] $end
+$var wire 4 ) b [3:0] $end
+$var wire 1 % cin $end
+$var wire 4 * sum [3:0] $end
+$var wire 1 " cout $end
+$var wire 4 + carry [3:0] $end
+$var wire 4 , P [3:0] $end
+$var wire 4 - G [3:0] $end
+$scope module carry_inst $end
+$var wire 1 % cin $end
+$var wire 4 . cout [3:0] $end
+$var wire 4 / P [3:0] $end
+$var wire 4 0 G [3:0] $end
+$upscope $end
+$scope module pg_inst $end
+$var wire 4 1 G [3:0] $end
+$var wire 4 2 P [3:0] $end
+$var wire 4 3 a [3:0] $end
+$var wire 4 4 b [3:0] $end
+$upscope $end
+$scope module sum_inst $end
+$var wire 4 5 P [3:0] $end
+$var wire 1 % cin $end
+$var wire 3 6 cout [2:0] $end
+$var wire 4 7 sum [3:0] $end
+$upscope $end
+$upscope $end
+$scope begin $ivl_for_loop0 $end
+$var integer 32 8 i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 8
+b1101 7
+b0 6
+b1101 5
+b100 4
+b1001 3
+b1101 2
+b0 1
+b0 0
+b1101 /
+b0 .
+b0 -
+b1101 ,
+b0 +
+b1101 *
+b100 )
+b1001 (
+bx '
+x&
+0%
+b100 $
+b1001 #
+0"
+b1101 !
+$end
+#10000
+b11 6
+b11 +
+b11 .
+b1100 !
+b1100 *
+b1100 7
+b1011 ,
+b1011 /
+b1011 2
+b1011 5
+1%
+b1000 $
+b1000 )
+b1000 4
+b11 #
+b11 (
+b11 3
+b1 8
+0&
+b1101 '
+#20000
+b100 !
+b100 *
+b100 7
+b11 ,
+b11 /
+b11 2
+b11 5
+b0 $
+b0 )
+b0 4
+b10 8
+b1100 '
+#30000
+1"
+b1011 +
+b1011 .
+b1000 -
+b1000 0
+b1000 1
+b1011 $
+b1011 )
+b1011 4
+b1000 #
+b1000 (
+b1000 3
+b11 8
+b100 '
+#40000
+b1100 !
+b1100 *
+b1100 7
+b111 6
+b1111 +
+b1111 .
+b1100 -
+b1100 0
+b1100 1
+b1100 $
+b1100 )
+b1100 4
+b1111 #
+b1111 (
+b1111 3
+b100 8
+1&
+#50000
+b101 8
+b1100 '

@@ -1,0 +1,8 @@
+VCD info: dumpfile sim/sum_gen.vcd opened for output.
+time=0 | P=1001 cout=0100 cin=0 | sum=0001
+time=10000 | P=0011 cout=1000 cin=1 | sum=0010
+time=20000 | P=0011 cout=0000 cin=1 | sum=0010
+time=30000 | P=1000 cout=1011 cin=1 | sum=1111
+time=40000 | P=1111 cout=1100 cin=1 | sum=0110
+PASS: all 5 random input combinations verified.
+tb/tb_sum_gen.v:51: $finish called at 50000 (1ps)
