@@ -1,0 +1,63 @@
+* FO4 Delay Characterization Netlist
+
+.include "TSMC_180nm.txt"
+.include "gates/inv.cir"
+
+* Trial ratio. The sizing parameters below set the actual ratio.
+.param K=2.75
+
+* Sizing parameters (in multiples of LAMBDA = 90n from inv.cir)
+.param WNF=3
+.param WPF=8
+
+* Supply and input stimulus (VDD = 1.8V)
+Vdd vdd 0 1.8
+* PULSE(Vinitial Vpulsed delay rise_time fall_time pulse_width period)
+Vin in 0 PULSE(0 1.8 0.1n 50p 50p 2n 4n)
+
+* Four-stage inverter chain. Xi3 is under test and Xi4 is its 4x load.
+* LF defaults to 2 and LAMBDA defaults to 90n inside gates/inv.cir
+Xi1 A   in  vdd 0 INV WNF={WNF}      WPF={WPF}
+Xi2 B   A   vdd 0 INV WNF={4*WNF}    WPF={4*WPF}
+Xi3 C   B   vdd 0 INV WNF={16*WNF}   WPF={16*WPF}
+Xi4 out C   vdd 0 INV WNF={64*WNF}   WPF={64*WPF}
+
+.tran 1p 2.6n
+
+.control
+    run
+    meas tran tphl TRIG v(B) VAL=0.9 RISE=1
+    + TARG v(C) VAL=0.9 FALL=1
+    meas tran tphl_trig WHEN v(B)=0.9 RISE=1
+    meas tran tphl_targ WHEN v(C)=0.9 FALL=1
+
+    meas tran tplh TRIG v(B) VAL=0.9 FALL=1
+    + TARG v(C) VAL=0.9 RISE=1
+    meas tran tplh_trig WHEN v(B)=0.9 FALL=1
+    meas tran tplh_targ WHEN v(C)=0.9 RISE=1
+
+    let tp = (tphl + tplh) / 2
+    print tp
+
+    meas tran trise TRIG v(C) VAL=0.18 RISE=1
+    + TARG v(C) VAL=1.62 RISE=1
+    meas tran trise_trig WHEN v(C)=0.18 RISE=1
+    meas tran trise_targ WHEN v(C)=1.62 RISE=1
+
+    meas tran tfall TRIG v(C) VAL=1.62 FALL=1
+    + TARG v(C) VAL=0.18 FALL=1
+    meas tran tfall_trig WHEN v(C)=1.62 FALL=1
+    meas tran tfall_targ WHEN v(C)=0.18 FALL=1
+
+    set datadir = "../ngspice_data"
+    set measurements_file = {$datadir}/fo4_delay_measurements.dat
+    echo tphl tplh tp trise tfall tphl_trig tphl_targ tplh_trig tplh_targ trise_trig trise_targ tfall_trig tfall_targ > $measurements_file
+    echo $&tphl $&tplh $&tp $&trise $&tfall $&tphl_trig $&tphl_targ $&tplh_trig $&tplh_targ $&trise_trig $&trise_targ $&tfall_trig $&tfall_targ >> $measurements_file
+
+    set wr_singlescale
+    set wr_vecnames
+    set plot_data_file = {$datadir}/fo4_delay.dat
+    wrdata $plot_data_file v(in) v(A) v(B) v(C) v(out)
+.endc
+
+.end
