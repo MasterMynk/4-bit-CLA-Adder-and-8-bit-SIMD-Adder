@@ -1,0 +1,77 @@
+* NOR2 Propagation Delay Testbench
+
+.include "../TSMC_180nm.txt"
+.include "../gates/not.cir"
+.include "../gates/nor2.cir"
+
+* Starting at 00, visit each other input state in binary order and return to 00.
+* The first transition starts at 1 ns. Subsequent transitions start every 3 ns.
+Vdd vdd 0 1.8
+
+Va a_src 0 PWL(0 0
+    + 7n 0 7.05n 1.8
+    + 10n 1.8 10.05n 0
+    + 13n 0 13.05n 1.8
+    + 16n 1.8 16.05n 0)
+
+Vb b_src 0 PWL(0 0
+    + 1n 0 1.05n 1.8
+    + 4n 1.8 4.05n 0
+    + 13n 0 13.05n 1.8
+    + 16n 1.8 16.05n 0)
+
+Xpre_a a_pre a_src vdd 0 NOT WF=1
+Xa a a_pre vdd 0 NOT WF=4
+
+Xpre_b b_pre b_src vdd 0 NOT WF=1
+Xb b b_pre vdd 0 NOT WF=4
+
+Xgate y a b vdd 0 NOR2 WF=9
+Xload out y vdd 0 NOT WF=48
+
+.tran 1p 19n
+
+.control
+    run
+
+    * The highest input determines when the NOR2 switches.
+    let input_level = max(v(a), v(b))
+    let edge_time = 1n
+    let tphl = -1
+    let tplh = -1
+
+    set datadir = "../../ngspice_data"
+    set measurements_file = {$datadir}/tb_nor2_measurements.dat
+    echo direction from_state to_state trig targ delay > $measurements_file
+
+    foreach state 01 10 11
+        * Leave 00.
+        meas tran trig WHEN input_level=0.9 RISE=1 TD=$&edge_time
+        meas tran targ WHEN v(y)=0.9 FALL=1 TD=$&edge_time
+        let delay = targ - trig
+        let tphl = max(tphl, delay)
+        echo phl 00 $state $&trig $&targ $&delay >> $measurements_file
+        let edge_time = edge_time + 3n
+
+        * Return to 00.
+        meas tran trig WHEN input_level=0.9 FALL=1 TD=$&edge_time
+        meas tran targ WHEN v(y)=0.9 RISE=1 TD=$&edge_time
+        let delay = targ - trig
+        let tplh = max(tplh, delay)
+        echo plh $state 00 $&trig $&targ $&delay >> $measurements_file
+        let edge_time = edge_time + 3n
+    end
+
+    let tp = max(tphl, tplh)
+    print tphl tplh tp
+    echo "# summary tphl tplh tp" >> $measurements_file
+    echo "# values" $&tphl $&tplh $&tp >> $measurements_file
+
+    set wr_singlescale
+    set wr_vecnames
+    set plot_data_file = {$datadir}/tb_nor2.dat
+    wrdata $plot_data_file v(a_src) v(b_src) v(a) v(b) v(y) v(out)
+    quit
+.endc
+
+.end

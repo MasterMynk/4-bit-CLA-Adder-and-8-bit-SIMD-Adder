@@ -1,0 +1,6 @@
+.include "inv.cir"
+
+* WF -- Width Factor -- Scales both transistor widths while keeping WPF/WNF = 2.5
+.subckt NOT out in vdd gnd params: LAMBDA=90n LF=2 WF=1
+    Xinv out in vdd gnd INV LAMBDA={LAMBDA} LF={LF} WNF={4*WF} WPF={10*WF}
+.ends NOT

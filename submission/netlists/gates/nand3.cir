@@ -1,0 +1,24 @@
+* LAMBDA -- Half of minimum feature size
+* LF -- Length Factor -- Channel length in multiples of LAMBDA
+* WF -- Width Factor -- Scales the NMOS and PMOS widths together
+.subckt NAND3 out a b c vdd gnd params: LAMBDA=90n LF=2 WF=1
+    * Scale each series NMOS by the stack depth relative to the unit inverter.
+    .param WN={12*WF*LAMBDA} WP={10*WF*LAMBDA} LCH={LF*LAMBDA}
+
+    .param LD={5*LAMBDA}
+    .param AN={WN*LD} AP={WP*LD} PN={2*(WN+LD)} PP={2*(WP+LD)}
+
+    MPA out a vdd vdd CMOSP W={WP} L={LCH}
+        + AS={AP} PS={PP} AD={AP} PD={PP}
+    MPB out b vdd vdd CMOSP W={WP} L={LCH}
+        + AS={AP} PS={PP} AD={AP} PD={PP}
+    MPC out c vdd vdd CMOSP W={WP} L={LCH}
+        + AS={AP} PS={PP} AD={AP} PD={PP}
+
+    MNA out a n1 gnd CMOSN W={WN} L={LCH}
+        + AS={AN} PS={PN} AD={AN} PD={PN}
+    MNB n1 b n2 gnd CMOSN W={WN} L={LCH}
+        + AS={AN} PS={PN} AD={AN} PD={PN}
+    MNC n2 c gnd gnd CMOSN W={WN} L={LCH}
+        + AS={AN} PS={PN} AD={AN} PD={PN}
+.ends NAND3

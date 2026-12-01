@@ -2,7 +2,7 @@
 * LF -- Length Factor -- The length of the transistor as multiples of LAMBDA
 * WNF -- NMOS Width Factor -- The width of the NMOS transistor as multiples of LAMBDA
 * WPF -- PMOS Width Factor -- The width of the PMOS transistor as multiples of LAMBDA
-.subckt INV out in vdd gnd params: LAMBDA=90n LF=2 WNF WPF
+.subckt INV out in vdd gnd params: LAMBDA=90n LF=2 WNF=4 WPF=10
     MP out in vdd vdd CMOSP W={WPF*LAMBDA} L={LF*LAMBDA}
         + AS={5*LAMBDA*WPF*LAMBDA} PS={2*5*LAMBDA + 2*WPF*LAMBDA}
         + AD={5*LAMBDA*WPF*LAMBDA} PD={2*5*LAMBDA + 2*WPF*LAMBDA}

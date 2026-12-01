@@ -1,0 +1,98 @@
+* NAND3 Propagation Delay Testbench
+
+.include "../TSMC_180nm.txt"
+.include "../gates/not.cir"
+.include "../gates/nand3.cir"
+
+* Starting at 111, visit each other input state in binary order and return to 111.
+* The first transition starts at 1 ns. Subsequent transitions start every 3 ns.
+Vdd vdd 0 1.8
+
+Va a_src 0 PWL(0 1.8
+    + 1n 1.8 1.05n 0
+    + 4n 0 4.05n 1.8
+    + 7n 1.8 7.05n 0
+    + 10n 0 10.05n 1.8
+    + 13n 1.8 13.05n 0
+    + 16n 0 16.05n 1.8
+    + 19n 1.8 19.05n 0
+    + 22n 0 22.05n 1.8)
+
+Vb b_src 0 PWL(0 1.8
+    + 1n 1.8 1.05n 0
+    + 4n 0 4.05n 1.8
+    + 7n 1.8 7.05n 0
+    + 10n 0 10.05n 1.8
+    + 25n 1.8 25.05n 0
+    + 28n 0 28.05n 1.8
+    + 31n 1.8 31.05n 0
+    + 34n 0 34.05n 1.8)
+
+Vc c_src 0 PWL(0 1.8
+    + 1n 1.8 1.05n 0
+    + 4n 0 4.05n 1.8
+    + 13n 1.8 13.05n 0
+    + 16n 0 16.05n 1.8
+    + 25n 1.8 25.05n 0
+    + 28n 0 28.05n 1.8
+    + 37n 1.8 37.05n 0
+    + 40n 0 40.05n 1.8)
+
+Xpre_a a_pre a_src vdd 0 NOT WF=1
+Xa a a_pre vdd 0 NOT WF=4
+
+Xpre_b b_pre b_src vdd 0 NOT WF=1
+Xb b b_pre vdd 0 NOT WF=4
+
+Xpre_c c_pre c_src vdd 0 NOT WF=1
+Xc c c_pre vdd 0 NOT WF=4
+
+Xgate y a b c vdd 0 NAND3 WF=10
+Xload out y vdd 0 NOT WF=48
+
+.tran 1p 43n
+
+.control
+    run
+
+    * The lowest input determines when the NAND3 switches.
+    let input_level = min(min(v(a), v(b)), v(c))
+    let edge_time = 1n
+    let tphl = -1
+    let tplh = -1
+
+    set datadir = "../../ngspice_data"
+    set measurements_file = {$datadir}/tb_nand3_measurements.dat
+    echo direction from_state to_state trig targ delay > $measurements_file
+
+    foreach state 000 001 010 011 100 101 110
+        * Leave 111.
+        meas tran trig WHEN input_level=0.9 FALL=1 TD=$&edge_time
+        meas tran targ WHEN v(y)=0.9 RISE=1 TD=$&edge_time
+        let delay = targ - trig
+        let tplh = max(tplh, delay)
+        echo plh 111 $state $&trig $&targ $&delay >> $measurements_file
+        let edge_time = edge_time + 3n
+
+        * Return to 111.
+        meas tran trig WHEN input_level=0.9 RISE=1 TD=$&edge_time
+        meas tran targ WHEN v(y)=0.9 FALL=1 TD=$&edge_time
+        let delay = targ - trig
+        let tphl = max(tphl, delay)
+        echo phl $state 111 $&trig $&targ $&delay >> $measurements_file
+        let edge_time = edge_time + 3n
+    end
+
+    let tp = max(tphl, tplh)
+    print tphl tplh tp
+    echo "# summary tphl tplh tp" >> $measurements_file
+    echo "# values" $&tphl $&tplh $&tp >> $measurements_file
+
+    set wr_singlescale
+    set wr_vecnames
+    set plot_data_file = {$datadir}/tb_nand3.dat
+    wrdata $plot_data_file v(a_src) v(b_src) v(c_src) v(a) v(b) v(c) v(y) v(out)
+    quit
+.endc
+
+.end

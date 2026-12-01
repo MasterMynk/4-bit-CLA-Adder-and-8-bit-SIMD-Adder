@@ -1,0 +1,84 @@
+* NAND2 Propagation Delay Testbench
+
+.include "../TSMC_180nm.txt"
+.include "../gates/not.cir"
+.include "../gates/nand2.cir"
+
+* Sequence at the NAND2 inputs: 00 -> 11 -> 01 -> 11 -> 10 -> 11 -> 00.
+* Transitions start at 1, 3, 5, 7, 9, and 11 ns, with 50 ps edges.
+Vdd vdd 0 1.8
+Va a_src 0 PWL(0 0 1n 0 1.05n 1.8 3n 1.8 3.05n 0
+    + 5n 0 5.05n 1.8 11n 1.8 11.05n 0)
+Vb b_src 0 PWL(0 0 1n 0 1.05n 1.8 7n 1.8 7.05n 0
+    + 9n 0 9.05n 1.8 11n 1.8 11.05n 0)
+
+Xpre_a a_pre a_src vdd 0 NOT WF=1
+Xpre_b b_pre b_src vdd 0 NOT WF=1
+Xa a a_pre vdd 0 NOT WF=4
+Xb b b_pre vdd 0 NOT WF=4
+Xnand y a b vdd 0 NAND2 WF=12
+Xload out y vdd 0 NOT WF=48
+
+.tran 1p 13n
+
+.control
+    run
+
+    * For two-input changes, use the later rising or earlier falling input.
+    let both_inputs = (v(a) + v(b) - abs(v(a) - v(b))) / 2
+
+    * 00 -> 11
+    meas tran tphl_00_trig WHEN both_inputs=0.9 RISE=1 TD=1n
+    meas tran tphl_00_targ WHEN v(y)=0.9 FALL=1 TD=1n
+    let tphl_00 = tphl_00_targ - tphl_00_trig
+
+    * 11 -> 01
+    meas tran tplh_01_trig WHEN v(a)=0.9 FALL=1 TD=3n
+    meas tran tplh_01_targ WHEN v(y)=0.9 RISE=1 TD=3n
+    let tplh_01 = tplh_01_targ - tplh_01_trig
+
+    * 01 -> 11
+    meas tran tphl_01_trig WHEN v(a)=0.9 RISE=1 TD=5n
+    meas tran tphl_01_targ WHEN v(y)=0.9 FALL=1 TD=5n
+    let tphl_01 = tphl_01_targ - tphl_01_trig
+
+    * 11 -> 10
+    meas tran tplh_10_trig WHEN v(b)=0.9 FALL=1 TD=7n
+    meas tran tplh_10_targ WHEN v(y)=0.9 RISE=1 TD=7n
+    let tplh_10 = tplh_10_targ - tplh_10_trig
+
+    * 10 -> 11
+    meas tran tphl_10_trig WHEN v(b)=0.9 RISE=1 TD=9n
+    meas tran tphl_10_targ WHEN v(y)=0.9 FALL=1 TD=9n
+    let tphl_10 = tphl_10_targ - tphl_10_trig
+
+    * 11 -> 00
+    meas tran tplh_00_trig WHEN both_inputs=0.9 FALL=1 TD=11n
+    meas tran tplh_00_targ WHEN v(y)=0.9 RISE=1 TD=11n
+    let tplh_00 = tplh_00_targ - tplh_00_trig
+
+    let tphl = max(max(tphl_00, tphl_01), tphl_10)
+    let tplh = max(max(tplh_00, tplh_01), tplh_10)
+    let tp = max(tphl, tplh)
+    print tphl tplh tp
+
+    set datadir = "../../ngspice_data"
+    set measurements_file = {$datadir}/tb_nand2_measurements.dat
+    echo direction from_state to_state trig targ delay > $measurements_file
+    echo phl 00 11 $&tphl_00_trig $&tphl_00_targ $&tphl_00 >> $measurements_file
+    echo plh 11 01 $&tplh_01_trig $&tplh_01_targ $&tplh_01 >> $measurements_file
+    echo phl 01 11 $&tphl_01_trig $&tphl_01_targ $&tphl_01 >> $measurements_file
+    echo plh 11 10 $&tplh_10_trig $&tplh_10_targ $&tplh_10 >> $measurements_file
+    echo phl 10 11 $&tphl_10_trig $&tphl_10_targ $&tphl_10 >> $measurements_file
+    echo plh 11 00 $&tplh_00_trig $&tplh_00_targ $&tplh_00 >> $measurements_file
+    echo "# summary tphl tplh tp" >> $measurements_file
+    echo "# values" $&tphl $&tplh $&tp >> $measurements_file
+
+    set wr_singlescale
+    set wr_vecnames
+    set plot_data_file = {$datadir}/tb_nand2.dat
+    wrdata $plot_data_file v(a_src) v(b_src) v(a) v(b) v(y) v(out)
+    quit
+.endc
+
+.end
