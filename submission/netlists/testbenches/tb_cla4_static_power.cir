@@ -40,7 +40,7 @@ Xload_cout load_cout cout vdd_load 0 INV WNF=10 WPF=20
     let t_stop = 2 * t_start
     let t_save = t_start - vector_period
     tran 5p $&t_stop $&t_save 5p
-    set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-Part-I-CLA4-Power"
+    set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-question-11-part-I-CLA4-schematic-power"
 
     * ngspice gives negative current for a supply delivering power.
     let power = -v(vdd_core) * i(Vcore)

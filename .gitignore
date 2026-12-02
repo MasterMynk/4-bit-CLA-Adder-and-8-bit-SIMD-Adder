@@ -7,3 +7,8 @@ submission/.build/
 handwritten/
 Report.md
 style_guide.md
+previous
+*.md
+.gitignore
+*.csv
+*.json

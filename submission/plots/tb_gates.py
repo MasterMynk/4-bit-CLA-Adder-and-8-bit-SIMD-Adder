@@ -4,6 +4,8 @@ from pathlib import Path
 import numpy as np
 from matplotlib import pyplot as plt
 
+from plot_title import spice_plot_title
+
 
 GATE_INPUTS = {
     "nand2": "ab", "nand3": "abc", "nand4": "abcd", "nand5": "abcde",
@@ -82,7 +84,8 @@ def plot_gate(gate):
             ha="left" if align_left else "right", va="bottom", color=guide_color, fontsize=9,
         )
 
-    fig.suptitle(rf"{gate.upper()} -- Transient Response ($t_p$ = {max(worst_delays):.2f} ps)")
+    heading = spice_plot_title(f"testbenches/tb_{gate}.cir")
+    fig.suptitle(heading + "\n" + rf"Transient response ($t_p$ = {max(worst_delays):.2f} ps)")
     fig.savefig(PLOT_DIR / f"tb_{gate}.png")
     plt.close(fig)
 

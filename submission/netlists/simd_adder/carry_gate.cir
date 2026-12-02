@@ -1,0 +1,5 @@
+* cin1 = cout0 AND NOT simd_mode. NOR inputs are ordered for the carry path.
+.subckt CARRY_GATE cin1 cout0 simd_mode vdd gnd params: F_INV=3 F_NOR=3
+    Xinv cout0_b cout0 vdd gnd NOT WF={F_INV}
+    Xnor cin1 cout0_b simd_mode vdd gnd NOR2 WF={F_NOR}
+.ends CARRY_GATE

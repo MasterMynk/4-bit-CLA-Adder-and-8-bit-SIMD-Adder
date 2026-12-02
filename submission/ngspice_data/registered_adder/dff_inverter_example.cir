@@ -1,0 +1,22 @@
+Registered CLA4 schematic simulation
+.include "../../netlists/TSMC_180nm.txt"
+.temp 27
+.include "../../netlists/registered_adder/dff.cir"
+Vcell vcell 0 1.8
+Vload vload 0 1.8
+Xdff d clk q vcell 0 DFF_C2MOS
+.include "../../netlists/gates/inv.cir"
+Xload0 yl0 q vload 0 INV WNF=10 WPF=20
+Vclk clk 0 PULSE(0 1.8 975p 50p 50p 950p 2000p)
+Vd d 0 PWL(0 0
+    + 2375p 0 2425p 1.8)
+.control
+set num_threads=1
+save v(clk) v(d) v(q) i(vcell) i(vclk)
+tran 1p 5000p 0p 1p
+set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-question-4-part-I-C2MOS-DFF"
+set filetype=binary
+write result.raw v(clk) v(d) v(q) i(vcell) i(vclk)
+quit
+.endc
+.end

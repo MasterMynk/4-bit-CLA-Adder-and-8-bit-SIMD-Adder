@@ -4,6 +4,7 @@ from typing import NamedTuple
 import numpy as np
 from matplotlib import pyplot as plt
 
+from plot_title import spice_plot_title
 from tb_cla4_static import (
     DATA_DIR, INPUTS, OUTPUTS, PLOT_DIR, STAGE_NS, THRESHOLD, VDD, bits,
     check_function, crossings, measure_timing, plot_delay, timing_cases, write_timing_results,
@@ -150,7 +151,8 @@ def plot_overlap(time, waveforms, events):
         ax.set_ylabel(label)
         ax.legend(loc="upper right", ncols=len(group))
     axes[-1].set_xlabel("Time from highlighted event (ns)")
-    figure.suptitle(f"Transmission-gate CLA4 — {note}")
+    heading = spice_plot_title("testbenches/tb_cla4_optimized_delay.cir")
+    figure.suptitle(f"{heading}\nTG-only CLA4 — {note}")
     figure.savefig(PLOT_DIR / "tb_cla4_optimized_overlap.png")
     plt.close(figure)
 

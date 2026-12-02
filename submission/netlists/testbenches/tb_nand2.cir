@@ -23,6 +23,7 @@ Xload out y vdd 0 NOT WF=48
 
 .control
     run
+    set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-question-3-part-I-NAND2"
 
     * For two-input changes, use the later rising or earlier falling input.
     let both_inputs = (v(a) + v(b) - abs(v(a) - v(b))) / 2

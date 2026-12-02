@@ -1,0 +1,57 @@
+.include "simd8.cir"
+.include "../registered_adder/dff.cir"
+
+.subckt SIMD8_INPUTS qa0 qa1 qa2 qa3 qa4 qa5 qa6 qa7 qb0 qb1 qb2 qb3 qb4 qb5 qb6 qb7 qm
+    + a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 simd_mode clk vdd gnd
+    Xa0 a0 clk qa0 vdd gnd DFF_C2MOS
+    Xa1 a1 clk qa1 vdd gnd DFF_C2MOS
+    Xa2 a2 clk qa2 vdd gnd DFF_C2MOS
+    Xa3 a3 clk qa3 vdd gnd DFF_C2MOS
+    Xa4 a4 clk qa4 vdd gnd DFF_C2MOS
+    Xa5 a5 clk qa5 vdd gnd DFF_C2MOS
+    Xa6 a6 clk qa6 vdd gnd DFF_C2MOS
+    Xa7 a7 clk qa7 vdd gnd DFF_C2MOS
+    Xb0 b0 clk qb0 vdd gnd DFF_C2MOS
+    Xb1 b1 clk qb1 vdd gnd DFF_C2MOS
+    Xb2 b2 clk qb2 vdd gnd DFF_C2MOS
+    Xb3 b3 clk qb3 vdd gnd DFF_C2MOS
+    Xb4 b4 clk qb4 vdd gnd DFF_C2MOS
+    Xb5 b5 clk qb5 vdd gnd DFF_C2MOS
+    Xb6 b6 clk qb6 vdd gnd DFF_C2MOS
+    Xb7 b7 clk qb7 vdd gnd DFF_C2MOS
+    Xmode simd_mode clk qm vdd gnd DFF_C2MOS
+.ends SIMD8_INPUTS
+
+.subckt SIMD8_OUTPUTS s0 s1 s2 s3 s4 s5 s6 s7 cout0 cout1
+    + d0 d1 d2 d3 d4 d5 d6 d7 dc0 dc1 clk vdd gnd
+    Xs0 d0 clk s0 vdd gnd DFF_C2MOS
+    Xs1 d1 clk s1 vdd gnd DFF_C2MOS
+    Xs2 d2 clk s2 vdd gnd DFF_C2MOS
+    Xs3 d3 clk s3 vdd gnd DFF_C2MOS
+    Xs4 d4 clk s4 vdd gnd DFF_C2MOS
+    Xs5 d5 clk s5 vdd gnd DFF_C2MOS
+    Xs6 d6 clk s6 vdd gnd DFF_C2MOS
+    Xs7 d7 clk s7 vdd gnd DFF_C2MOS
+    Xc0 dc0 clk cout0 vdd gnd DFF_C2MOS
+    Xc1 dc1 clk cout1 vdd gnd DFF_C2MOS
+.ends SIMD8_OUTPUTS
+
+.subckt CLA8_REG_DIRECT s0 s1 s2 s3 s4 s5 s6 s7 cout0 cout1
+    + a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 cin simd_mode clk vdd gnd
+    * Retain the same mode register and clock load for the A/B comparison.
+    Xin qa0 qa1 qa2 qa3 qa4 qa5 qa6 qa7 qb0 qb1 qb2 qb3 qb4 qb5 qb6 qb7 qm
+        + a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 simd_mode clk vdd gnd SIMD8_INPUTS
+    Xcore d0 d1 d2 d3 d4 d5 d6 d7 dc0 dc1
+        + qa0 qa1 qa2 qa3 qa4 qa5 qa6 qa7 qb0 qb1 qb2 qb3 qb4 qb5 qb6 qb7 cin qm vdd gnd CLA8_DIRECT
+    Xout s0 s1 s2 s3 s4 s5 s6 s7 cout0 cout1 d0 d1 d2 d3 d4 d5 d6 d7 dc0 dc1 clk vdd gnd SIMD8_OUTPUTS
+.ends CLA8_REG_DIRECT
+
+.subckt CLA8_REG_SIMD s0 s1 s2 s3 s4 s5 s6 s7 cout0 cout1
+    + a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 cin simd_mode clk vdd gnd
+    + params: F_INV=3 F_NOR=3
+    Xin qa0 qa1 qa2 qa3 qa4 qa5 qa6 qa7 qb0 qb1 qb2 qb3 qb4 qb5 qb6 qb7 qm
+        + a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 simd_mode clk vdd gnd SIMD8_INPUTS
+    Xcore d0 d1 d2 d3 d4 d5 d6 d7 dc0 dc1
+        + qa0 qa1 qa2 qa3 qa4 qa5 qa6 qa7 qb0 qb1 qb2 qb3 qb4 qb5 qb6 qb7 cin qm vdd gnd CLA8_SIMD F_INV={F_INV} F_NOR={F_NOR}
+    Xout s0 s1 s2 s3 s4 s5 s6 s7 cout0 cout1 d0 d1 d2 d3 d4 d5 d6 d7 dc0 dc1 clk vdd gnd SIMD8_OUTPUTS
+.ends CLA8_REG_SIMD

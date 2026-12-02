@@ -54,6 +54,7 @@ Xload out y vdd 0 NOT WF=48
 
 .control
     run
+    set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-question-3-part-I-NAND3"
 
     * The lowest input determines when the NAND3 switches.
     let input_level = min(min(v(a), v(b)), v(c))

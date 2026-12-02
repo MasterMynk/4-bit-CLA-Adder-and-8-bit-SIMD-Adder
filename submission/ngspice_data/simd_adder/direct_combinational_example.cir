@@ -1,0 +1,64 @@
+Registered CLA4 schematic simulation
+.include "../../netlists/TSMC_180nm.txt"
+.temp 27
+.include "../../netlists/simd_adder/simd8.cir"
+Vcore vcore 0 1.8
+Vload vload 0 1.8
+Xdut s0 s1 s2 s3 s4 s5 s6 s7 cout0 cout1 a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 cin simd_mode vcore 0 CLA8_DIRECT
+Xload0 yl0 s0 vload 0 INV WNF=10 WPF=20
+Xload1 yl1 s1 vload 0 INV WNF=10 WPF=20
+Xload2 yl2 s2 vload 0 INV WNF=10 WPF=20
+Xload3 yl3 s3 vload 0 INV WNF=10 WPF=20
+Xload4 yl4 s4 vload 0 INV WNF=10 WPF=20
+Xload5 yl5 s5 vload 0 INV WNF=10 WPF=20
+Xload6 yl6 s6 vload 0 INV WNF=10 WPF=20
+Xload7 yl7 s7 vload 0 INV WNF=10 WPF=20
+Xload8 yl8 cout0 vload 0 INV WNF=10 WPF=20
+Xload9 yl9 cout1 vload 0 INV WNF=10 WPF=20
+Va0 a0 0 PWL(0 1.8
+    + 14475p 1.8 14525p 0)
+Va1 a1 0 PWL(0 1.8
+    + 14475p 1.8 14525p 0)
+Va2 a2 0 PWL(0 1.8
+    + 14475p 1.8 14525p 0)
+Va3 a3 0 PWL(0 1.8
+    + 14475p 1.8 14525p 0)
+Va4 a4 0 PWL(0 1.8
+    + 14475p 1.8 14525p 0)
+Va5 a5 0 PWL(0 1.8
+    + 14475p 1.8 14525p 0)
+Va6 a6 0 PWL(0 1.8
+    + 14475p 1.8 14525p 0)
+Va7 a7 0 PWL(0 1.8
+    + 14475p 1.8 14525p 0)
+Vb0 b0 0 PWL(0 0
+    + 14475p 0 14525p 1.8)
+Vb1 b1 0 PWL(0 0
+    + 14475p 0 14525p 1.8)
+Vb2 b2 0 PWL(0 0
+    + 14475p 0 14525p 1.8)
+Vb3 b3 0 PWL(0 0
+    + 14475p 0 14525p 1.8)
+Vb4 b4 0 PWL(0 0
+    + 14475p 0 14525p 1.8)
+Vb5 b5 0 PWL(0 0
+    + 14475p 0 14525p 1.8)
+Vb6 b6 0 PWL(0 0
+    + 14475p 0 14525p 1.8)
+Vb7 b7 0 PWL(0 0
+    + 14475p 0 14525p 1.8)
+Vcin cin 0 PWL(0 0
+    + 9475p 0 9525p 1.8
+    + 11975p 1.8 12025p 0
+    + 16975p 0 17025p 1.8)
+Vsimd_mode simd_mode 0 PWL(0 0)
+.control
+set num_threads=1
+save v(a0) v(a1) v(a2) v(a3) v(a4) v(a5) v(a6) v(a7) v(b0) v(b1) v(b2) v(b3) v(b4) v(b5) v(b6) v(b7) v(cin) v(simd_mode) v(s0) v(s1) v(s2) v(s3) v(s4) v(s5) v(s6) v(s7) v(cout0) v(cout1)
+tran 2p 21980p 0p 2p
+set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-part-II-SIMD8"
+set filetype=binary
+write result.raw v(a0) v(a1) v(a2) v(a3) v(a4) v(a5) v(a6) v(a7) v(b0) v(b1) v(b2) v(b3) v(b4) v(b5) v(b6) v(b7) v(cin) v(simd_mode) v(s0) v(s1) v(s2) v(s3) v(s4) v(s5) v(s6) v(s7) v(cout0) v(cout1)
+quit
+.endc
+.end

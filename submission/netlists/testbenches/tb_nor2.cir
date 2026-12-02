@@ -33,6 +33,7 @@ Xload out y vdd 0 NOT WF=48
 
 .control
     run
+    set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-question-3-part-I-NOR2"
 
     * The highest input determines when the NOR2 switches.
     let input_level = max(v(a), v(b))

@@ -1,0 +1,79 @@
+* Positive-edge static C2MOS master-slave D flip-flop.
+.subckt DFF_C2MOS d clk q vdd gnd params: LAMBDA=90n
+
+    * Local clock phases. CLKB and XB invert CLK, and XD inverts XB.
+    MPc_clkb clkb clk vdd vdd CMOSP W={30*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(30*LAMBDA)} AD={5*LAMBDA*(30*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(30*LAMBDA)} PD={2*5*LAMBDA+2*(30*LAMBDA)}
+    MNc_clkb clkb clk gnd gnd CMOSN W={15*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(15*LAMBDA)} AD={5*LAMBDA*(15*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(15*LAMBDA)} PD={2*5*LAMBDA+2*(15*LAMBDA)}
+    MPc_xb xb clk vdd vdd CMOSP W={24*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(24*LAMBDA)} AD={5*LAMBDA*(24*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(24*LAMBDA)} PD={2*5*LAMBDA+2*(24*LAMBDA)}
+    MNc_xb xb clk gnd gnd CMOSN W={12*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(12*LAMBDA)} AD={5*LAMBDA*(12*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(12*LAMBDA)} PD={2*5*LAMBDA+2*(12*LAMBDA)}
+    MPc_xd xd xb vdd vdd CMOSP W={40*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(40*LAMBDA)} AD={5*LAMBDA*(40*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(40*LAMBDA)} PD={2*5*LAMBDA+2*(40*LAMBDA)}
+    MNc_xd xd xb gnd gnd CMOSN W={20*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(20*LAMBDA)} AD={5*LAMBDA*(20*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(20*LAMBDA)} PD={2*5*LAMBDA+2*(20*LAMBDA)}
+
+    * Master clocked inverter. The low clock phase enables D to drive M1.
+    MPm1 xp1 d vdd vdd CMOSP W={40*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(40*LAMBDA)} AD={5*LAMBDA*(40*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(40*LAMBDA)} PD={2*5*LAMBDA+2*(40*LAMBDA)}
+    MPm2 m1 xd xp1 vdd CMOSP W={48*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(48*LAMBDA)} AD={5*LAMBDA*(48*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(48*LAMBDA)} PD={2*5*LAMBDA+2*(48*LAMBDA)}
+    MNm2 m1 clkb xn1 gnd CMOSN W={24*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(24*LAMBDA)} AD={5*LAMBDA*(24*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(24*LAMBDA)} PD={2*5*LAMBDA+2*(24*LAMBDA)}
+    MNm1 xn1 d gnd gnd CMOSN W={20*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(20*LAMBDA)} AD={5*LAMBDA*(20*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(20*LAMBDA)} PD={2*5*LAMBDA+2*(20*LAMBDA)}
+
+    * Master inverter and weak feedback keeper.
+    MPi1 mb m1 vdd vdd CMOSP W={30*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(30*LAMBDA)} AD={5*LAMBDA*(30*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(30*LAMBDA)} PD={2*5*LAMBDA+2*(30*LAMBDA)}
+    MNi1 mb m1 gnd gnd CMOSN W={15*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(15*LAMBDA)} AD={5*LAMBDA*(15*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(15*LAMBDA)} PD={2*5*LAMBDA+2*(15*LAMBDA)}
+    MPk1 m1 mb vdd vdd CMOSP W={6*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(6*LAMBDA)} AD={5*LAMBDA*(6*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(6*LAMBDA)} PD={2*5*LAMBDA+2*(6*LAMBDA)}
+    MNk1 m1 mb gnd gnd CMOSN W={3*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(3*LAMBDA)} AD={5*LAMBDA*(3*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(3*LAMBDA)} PD={2*5*LAMBDA+2*(3*LAMBDA)}
+
+    * Slave clocked inverter. The high clock phase enables MB to drive S1.
+    MPs1 xp2 mb vdd vdd CMOSP W={40*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(40*LAMBDA)} AD={5*LAMBDA*(40*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(40*LAMBDA)} PD={2*5*LAMBDA+2*(40*LAMBDA)}
+    MPs2 s1 clkb xp2 vdd CMOSP W={48*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(48*LAMBDA)} AD={5*LAMBDA*(48*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(48*LAMBDA)} PD={2*5*LAMBDA+2*(48*LAMBDA)}
+    MNs2 s1 xd xn2 gnd CMOSN W={24*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(24*LAMBDA)} AD={5*LAMBDA*(24*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(24*LAMBDA)} PD={2*5*LAMBDA+2*(24*LAMBDA)}
+    MNs1 xn2 mb gnd gnd CMOSN W={20*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(20*LAMBDA)} AD={5*LAMBDA*(20*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(20*LAMBDA)} PD={2*5*LAMBDA+2*(20*LAMBDA)}
+
+    * Output inverter and weak feedback keeper.
+    MPi3 q s1 vdd vdd CMOSP W={30*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(30*LAMBDA)} AD={5*LAMBDA*(30*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(30*LAMBDA)} PD={2*5*LAMBDA+2*(30*LAMBDA)}
+    MNi3 q s1 gnd gnd CMOSN W={15*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(15*LAMBDA)} AD={5*LAMBDA*(15*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(15*LAMBDA)} PD={2*5*LAMBDA+2*(15*LAMBDA)}
+    MPk2 s1 q vdd vdd CMOSP W={6*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(6*LAMBDA)} AD={5*LAMBDA*(6*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(6*LAMBDA)} PD={2*5*LAMBDA+2*(6*LAMBDA)}
+    MNk2 s1 q gnd gnd CMOSN W={3*LAMBDA} L={2*LAMBDA}
+        + AS={5*LAMBDA*(3*LAMBDA)} AD={5*LAMBDA*(3*LAMBDA)}
+        + PS={2*5*LAMBDA+2*(3*LAMBDA)} PD={2*5*LAMBDA+2*(3*LAMBDA)}
+.ends DFF_C2MOS

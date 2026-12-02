@@ -1,0 +1,10 @@
+.include "../static_cmos_adder/cla4.cir"
+.include "dff.cir"
+
+.subckt CLA4_REG_V0 s0 s1 s2 s3 cout a0 a1 a2 a3 b0 b1 b2 b3 cin clk vdd gnd
+    .include "register_banks.inc"
+.ends CLA4_REG_V0
+
+.subckt REG_CORE s0 s1 s2 s3 cout a0 a1 a2 a3 b0 b1 b2 b3 cin vdd gnd
+    Xcla s0 s1 s2 s3 cout a0 a1 a2 a3 b0 b1 b2 b3 cin vdd gnd CLA4
+.ends REG_CORE

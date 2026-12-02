@@ -6,6 +6,8 @@ from typing import NamedTuple
 import numpy as np
 from matplotlib import pyplot as plt
 
+from plot_title import spice_plot_title
+
 
 PLOT_DIR = Path(__file__).resolve().parent
 DATA_DIR = PLOT_DIR.parent / "ngspice_data"
@@ -167,7 +169,8 @@ def plot_delay(time, inputs, outputs, worst, stem="tb_cla4_static", title="Stati
     axes[-1].set_xlabel("Time from input crossing (ns)")
     a, b, cin = worst.before
     a_next, b_next, cin_next = worst.after
-    fig.suptitle(f"{title} — {worst.input.upper()} to {worst.output.upper()} ({worst.direction})\n"
+    heading = spice_plot_title(f"testbenches/{stem}_delay.cir")
+    fig.suptitle(f"{heading}\n{title} — {worst.input.upper()} to {worst.output.upper()} ({worst.direction})\n"
                  f"(A, B, Cin): ({a:X}, {b:X}, {cin}) → ({a_next:X}, {b_next:X}, {cin_next})")
     fig.savefig(PLOT_DIR / f"{stem}_delay.png")
     plt.close(fig)
@@ -273,7 +276,7 @@ def check_power():
                label=f"512-vector average = {measurements['pavg_w'] * 1e3:.4f} mW")
     ax.set(xlabel="Time into measurement window (ns)", ylabel="Power (mW)",
            xticks=np.arange(9) * period * 1e9, xlim=(0, 8 * period * 1e9),
-           title="Mayank-Ajay-Shigaonker-2026122004-Part-I-CLA4-Power")
+           title=spice_plot_title("testbenches/tb_cla4_static_power.cir"))
     ax.legend(loc="upper right")
     fig.savefig(PLOT_DIR / f"{stem}.png")
     plt.close(fig)

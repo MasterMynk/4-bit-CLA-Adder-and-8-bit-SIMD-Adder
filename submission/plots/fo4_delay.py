@@ -2,6 +2,8 @@ import numpy as np
 from matplotlib import pyplot as plt
 from pathlib import Path
 
+from plot_title import spice_plot_title
+
 PLOT_DIR = Path(__file__).resolve().parent
 DATA_DIR = PLOT_DIR.parent / "ngspice_data"
 
@@ -35,6 +37,7 @@ def plot_fo4(dataset, output):
                     ha="right" if right_edge else "left", color=color,
                     va="center")
 
+    fig.suptitle(spice_plot_title("fo4_delay.cir"), fontweight="bold")
     ax.set_title(
         rf"FO4 Inverter Chain -- $K = {timing['ratio']:.4g}$, "
         rf"$W_N = {timing['unit_n']:g}\lambda$, $t_p = {timing['tp'] * 1e12:.2f}$ ps"

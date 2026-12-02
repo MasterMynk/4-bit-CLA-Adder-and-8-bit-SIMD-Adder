@@ -1,0 +1,17 @@
+.include "../optimized_adder/cla4.cir"
+.include "../gates/nor2.cir"
+.include "carry_gate.cir"
+
+.subckt CLA8_DIRECT s0 s1 s2 s3 s4 s5 s6 s7 cout0 cout1
+    + a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 cin simd_mode vdd gnd
+    Xlo s0 s1 s2 s3 cout0 a0 a1 a2 a3 b0 b1 b2 b3 cin vdd gnd CLA4_OPT
+    Xhi s4 s5 s6 s7 cout1 a4 a5 a6 a7 b4 b5 b6 b7 cout0 vdd gnd CLA4_OPT
+.ends CLA8_DIRECT
+
+.subckt CLA8_SIMD s0 s1 s2 s3 s4 s5 s6 s7 cout0 cout1
+    + a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 cin simd_mode vdd gnd
+    + params: F_INV=3 F_NOR=3
+    Xlo s0 s1 s2 s3 cout0 a0 a1 a2 a3 b0 b1 b2 b3 cin vdd gnd CLA4_OPT
+    Xgate cin1 cout0 simd_mode vdd gnd CARRY_GATE F_INV={F_INV} F_NOR={F_NOR}
+    Xhi s4 s5 s6 s7 cout1 a4 a5 a6 a7 b4 b5 b6 b7 cin1 vdd gnd CLA4_OPT
+.ends CLA8_SIMD
