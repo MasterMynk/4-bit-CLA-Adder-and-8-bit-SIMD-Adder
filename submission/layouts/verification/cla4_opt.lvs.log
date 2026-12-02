@@ -1,0 +1,37 @@
+
+Class cla4_opt_flat (0):  Merged 22 parallel devices.
+Subcircuit summary:
+Circuit 1: cla4_opt_flat                   |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+pfet (107->85)                             |pfet (85)                                  
+nfet (85)                                  |nfet (85)                                  
+Number of devices: 170                     |Number of devices: 170                     
+Number of nets: 96                         |Number of nets: 96                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cla4_opt_flat                   |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+s1                                         |s1                                         
+s2                                         |s2                                         
+s3                                         |s3                                         
+s0                                         |s0                                         
+gnd                                        |gnd                                        
+a2                                         |a2                                         
+a0                                         |a0                                         
+b0                                         |b0                                         
+b2                                         |b2                                         
+a3                                         |a3                                         
+a1                                         |a1                                         
+b1                                         |b1                                         
+b3                                         |b3                                         
+cout                                       |cout                                       
+cin                                        |cin                                        
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cla4_opt_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+.

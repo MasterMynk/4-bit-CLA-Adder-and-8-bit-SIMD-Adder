@@ -1,0 +1,27 @@
+
+Class pg_bit_flat (0):  Merged 4 parallel devices.
+Subcircuit summary:
+Circuit 1: pg_bit_flat                     |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+pfet (12->8)                               |pfet (8)                                   
+nfet (8)                                   |nfet (8)                                   
+Number of devices: 16                      |Number of devices: 16                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: pg_bit_flat                     |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+gnd                                        |gnd                                        
+gbar                                       |gbar                                       
+vdd                                        |vdd                                        
+p                                          |p                                          
+a                                          |a                                          
+b                                          |b                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pg_bit_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+.

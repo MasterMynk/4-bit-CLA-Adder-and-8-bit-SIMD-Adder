@@ -1,0 +1,3081 @@
+* NGSPICE file created from cla4_reg_v1_flat.ext - technology: scmos
+
+.subckt cla4_reg_v1 s0 s1 s2 s3 cout a0 a1 a2 a3 b0 b1 b2 b3 cin clk vdd gnd
++ vddl
+M1000 vdd core.gbar1 core.carry.g1 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1001 a_15850_38# cout_d vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1002 a_4089_38# a_4022_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1003 vdd core.pg.pg1.xor_bbar core.pg.pg1.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1004 b3_q a_4127_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1005 gnd a3_q core.pg.pg3.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1006 a_1194_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1007 a_14705_6# a_14658_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1008 vdd a2_q core.gbar2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1009 vdd s1_d a_14005_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1010 core.carry.carry1n0_1 core.gbar0 core.c1 gnd CMOSN w=0.63u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+M1011 vdd core.pg.pg3.xor_bbar core.pg.pg3.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1012 core.p3 core.sum.sum3.cb s3_d gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1013 vdd a3 a_1813_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1014 vdd a_2429_6# a_2496_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1015 a_14772_6# a_14705_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1016 vdd cin core.carry.cinbar vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1017 a_2003_6# a_1687_6# a_1965_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1018 b1_q a_3065_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1019 a_13542_6# a_13475_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1020 core.pg.pg1.xorn1_1 core.pg.pg1.xor_abar core.p1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1021 a_903_38# a_836_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1022 a_1472_6# a2_q gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1023 a_3975_6# a_3887_6# a_3937_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1024 gnd core.gbar0 core.carry.g0 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1025 gnd b0_q core.pg.pg0.xorn0_1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1026 load_cout.out cout gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1027 vdd a_1320_6# a_1367_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1028 vdd core.pg.pg0.xor_bbar core.pg.pg0.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1029 vdd a_14705_6# a_14772_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1030 a_14090_6# a_14043_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1031 core.pg.pg2.xorn1_1 core.pg.pg2.xor_abar core.p2 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1032 a_1898_6# a_1851_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1033 vdd a_2003_6# a3_q vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1034 vdd core.gbar2 core.carry.g2 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1035 b0_q a_2534_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1036 a0_q a_410_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1037 vdd a_13580_6# s0 vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1038 vdd core.p3 core.sum.sum3.pb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1039 a_15888_6# a_15724_6# a_15850_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1040 a_132_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1041 a_13390_6# s0_d gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1042 b0_q a_2534_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1043 a_625_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1044 vdd core.p1 core.sum.sum1.pb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1045 a_3356_6# a_3318_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1046 a_14658_6# a_14494_6# a_14620_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1047 a_3849_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1048 a_751_6# a_625_6# a_789_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1049 a_13428_6# a_13264_6# a_13390_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1050 vdd clk a_2218_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1051 vdd clk a_94_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1052 core.carry.carry4p1_1 core.carry.gbar10 cout_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1053 a_3027_6# a_2825_6# a_3065_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1054 a_836_6# a_789_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1055 vdd core.p2 core.carry.pbar32 vdd CMOSP w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1056 a_2749_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1057 vdd b0_q core.pg.pg0.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1058 gnd b3_q core.pg.pg3.xorn0_1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1059 a_625_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1060 b1_q a_3065_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1061 a_3558_6# a_3356_6# a_3596_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1062 vdd b2_q core.pg.pg2.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1063 core.carry.carry4_n1 core.carry.cinbar cout_d gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1064 a_15387_38# a_15320_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1065 a_3356_6# a_3318_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1066 a_15235_6# s3_d gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1067 vdd clk a_2787_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1068 vdd b1_q core.pg.pg1.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1069 load_s2.out s2 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1070 a_15724_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1071 a_15109_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1072 vdd clk a_663_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1073 core.p1 core.c1 s1_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1074 a_14005_6# s1_d gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1075 s1 a_14195_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1076 load_s3.out s3 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1077 vdd a2_q core.pg.pg2.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1078 core.carry.carry3_n1 core.carry.pbar2 core.c3 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1079 vdd a_132_6# a_170_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1080 vdd clk a_15147_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1081 vdd b3_q core.pg.pg3.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1082 a_701_6# a_663_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1083 a_2875_38# a_2825_6# a_2913_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1084 a_3558_38# a_3280_6# a_3596_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1085 vdd core.carry.pbar2 core.carry.carry3p1_1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1086 vdd core.p1 core.carry.pbar10 vdd CMOSP w=0.72u l=0.18u
++  ad=0.5184p pd=2.88u as=0.5184p ps=2.88u
+M1087 vdd clk a_13917_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1088 gnd b0_q core.pg.pg0.xor_bbar gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1089 vdd clk a_13302_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1090 a_14658_6# a_14570_6# a_14620_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1091 a_14043_6# a_13955_6# a_14005_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1092 core.carry.t2n0_1 core.carry.p10 core.carry.t2 gnd CMOSN w=0.63u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+M1093 a_15800_6# a_15762_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1094 gnd core.gbar1 core.carry.g1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1095 a_1851_6# a_1763_6# a_1813_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1096 a_1434_6# a_1232_6# a_1472_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1097 a_2256_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1098 a_2749_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1099 core.pg.pg0.xorp1_1 core.pg.pg0.xor_abar core.p0 vdd CMOSP w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1100 a_14658_6# a_14705_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1101 a_410_6# a_94_6# a_372_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1102 a_14043_6# a_14090_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1103 vdd core.carry.t2 core.c2 vdd CMOSP w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1104 a2_q a_1472_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1105 a_1434_38# a_1367_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1106 vdd core.gbar3 core.carry.g3 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1107 a_903_38# a_625_6# a_941_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1108 a_1851_6# a_1898_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1109 a_13879_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1110 a_2960_6# a_2913_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1111 gnd b2_q core.pg.pg2.genn0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1112 a_2534_6# b0_q vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1113 a_3065_6# a_2749_6# a_3027_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1114 vdd b2 a_3406_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1115 a_1965_6# a_1763_6# a_2003_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1116 load_s0.out s0 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1117 a_4022_6# a_3975_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1118 vdd a_1725_6# a_1763_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1119 a_3937_38# b3 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1120 a_3406_6# a_3280_6# a_3444_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1121 vdd b0_q core.gbar0 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1122 a_2382_6# a_2429_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1123 a_258_6# a_305_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1124 a_3065_6# b1_q gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1125 a_14532_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1126 vdd clk a_1194_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1127 vdd core.carry.gbar32 cout_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1128 core.carry.gg3_p1 core.p3 core.carry.gbar32 vdd CMOSP w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1129 a_15235_38# a_15185_6# a_15273_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1130 a_1763_6# a_1725_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1131 a_94_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1132 a_1725_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1133 vdd a1 a_751_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1134 a_3491_6# a_3444_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1135 a_16040_6# cout gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1136 a_14195_6# a_13879_6# a_14157_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1137 a_258_6# a_170_6# a_220_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1138 a_13390_38# a_13340_6# a_13428_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1139 a_1156_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1140 a_410_6# a0_q vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1141 core.carry.t1n0_1 core.p0 core.carry.t1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1142 core.carry.gg1_p1 core.p1 core.carry.gbar10 vdd CMOSP w=1.98u l=0.18u
++  ad=1.4256p pd=5.4u as=1.4256p ps=5.4u
+M1143 vdd cout_d a_15850_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1144 vdd a_4022_6# a_4089_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1145 core.pg.pg1.genn0_1 a1_q core.gbar1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1146 gnd core.p1 core.sum.sum1.pb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1147 a_16002_6# a_15800_6# a_16040_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1148 core.pg.pg2.xorp0_1 a2_q core.p2 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1149 a_16040_6# a_15724_6# a_16002_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1150 vdd a_14658_6# a_14705_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1151 a_1156_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1152 core.p2 core.c2 s2_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1153 vdd b1_q core.pg.pg1.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1154 core.carry.carry4_n2 core.carry.pbar32 core.carry.carry4_n1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1155 vdd a_1851_6# a_1898_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1156 core.p0 cin s0_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1157 core.pg.pg3.genn0_1 a3_q core.gbar3 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1158 a_15800_6# a_15762_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1159 a_14810_6# a_14494_6# a_14772_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1160 a_1367_6# a_1320_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1161 a_14570_6# a_14532_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1162 s3 a_15425_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1163 a_1813_6# a_1687_6# a_1851_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1164 a_410_6# a_170_6# a_372_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1165 gnd core.gbar2 core.carry.g2 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1166 vdd core.carry.g3 core.carry.gg3_p1 vdd CMOSP w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1167 a_13340_6# a_13302_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1168 s1 a_14195_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1169 a_14043_6# a_13955_6# a_14005_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1170 a_4089_6# a_4022_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1171 vdd b3_q core.pg.pg3.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1172 gnd core.p3 core.sum.sum3.pb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1173 a_1965_38# a_1687_6# a_2003_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1174 a_14810_6# s2 gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1175 vdd a_836_6# a_903_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1176 a_14195_6# s1 gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1177 b2_q a_3596_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1178 a_4127_6# a_3887_6# a_4089_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1179 a_2534_6# a_2218_6# a_2496_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1180 vdd core.p2 core.carry.pbar2 vdd CMOSP w=0.72u l=0.18u
++  ad=0.5184p pd=2.88u as=0.5184p ps=2.88u
+M1181 a_14772_6# a_14570_6# a_14810_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1182 vdd a_14043_6# a_14090_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1183 gnd a2_q core.pg.pg2.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1184 core.carry.carry4p0_2 core.carry.pbar10 core.carry.carry4p0_1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1185 a_15147_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1186 vdd core.carry.g1 core.carry.gg1_p1 vdd CMOSP w=1.98u l=0.18u
++  ad=1.4256p pd=5.4u as=1.4256p ps=5.4u
+M1187 a_14620_38# s2_d vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1188 vdd a_2534_6# b0_q vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1189 vdd a_410_6# a0_q vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1190 a_1434_38# a_1156_6# a_1472_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1191 a_14090_6# a_14043_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1192 vdd core.pg.pg2.xor_bbar core.pg.pg2.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1193 a_372_6# a_305_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1194 a1_q a_941_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1195 a_941_6# a1_q vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1196 a_3596_6# a_3356_6# a_3558_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1197 core.p1 core.sum.sum1.cb s1_d gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1198 a_2344_38# b0 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1199 a_903_6# a_836_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1200 a_3027_38# a_2960_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1201 vdd clk a_2749_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1202 a_3444_6# a_3491_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1203 vdd clk a_625_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1204 vdd a_663_6# a_701_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1205 a_13879_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1206 vdd a_15320_6# a_15387_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1207 vdd a2 a_1282_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1208 vdd a_3318_6# a_3356_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1209 a_16002_38# a_15935_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1210 a_13917_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1211 a_3975_6# a_4022_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1212 vdd a_15762_6# a_15800_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1213 vdd clk a_15724_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1214 vdd clk a_15109_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1215 a_3887_6# a_3849_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1216 gnd core.p0 core.carry.pg1n0_1 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1217 a_258_6# a_94_6# a_220_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1218 load_s3.out s3 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1219 gnd b1_q core.pg.pg1.xorn0_1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1220 a_751_6# a1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1221 vdd a_13475_6# a_13542_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1222 a_13475_6# a_13428_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1223 vdd core.pg.pg1.xor_bbar core.pg.pg1.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1224 a_3318_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1225 gnd core.carry.gbar32 core.carry.carry4_n2 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1226 gnd core.carry.g2 core.carry.gg3n0_1 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1227 a_3027_6# a_2960_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1228 core.carry.carry4p0_1 core.carry.cinbar cout_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1229 a_15724_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1230 core.pg.pg0.xorp0_1 a0_q core.p0 vdd CMOSP w=1.35u l=0.18u
++  ad=0.972p pd=4.14u as=0.972p ps=4.14u
+M1231 a_15850_6# a_15724_6# a_15888_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1232 gnd b2_q core.pg.pg2.xorn0_1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1233 gnd core.gbar3 core.carry.g3 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1234 a_3596_6# a_3280_6# a_3558_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1235 a_14620_6# a_14494_6# a_14658_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1236 a_15935_6# a_15888_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1237 vdd core.pg.pg3.xor_bbar core.pg.pg3.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1238 vdd clk a_132_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1239 a_13390_6# a_13264_6# a_13428_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1240 a_14705_6# a_14658_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1241 gnd core.carry.g0 core.carry.gg1n0_1 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1242 vdd cin core.carry.cinbar vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1243 vdd core.carry.pbar2 core.carry.carry3p0_2 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1244 a2_q a_1472_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1245 a_2496_6# a_2429_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1246 vdd a_1367_6# a_1434_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1247 vdd core.p3 core.carry.pbar32 vdd CMOSP w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1248 a_14772_38# a_14705_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1249 a_14157_38# a_14090_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1250 core.pg.pg3.xorn0_1 a3_q core.p3 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1251 a_2534_6# a_2294_6# a_2496_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1252 a_941_6# a_625_6# a_903_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1253 core.pg.pg0.xorn0_1 a0_q core.p0 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1254 vdd clk a_13879_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1255 gnd b1_q core.pg.pg1.xor_bbar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1256 a_4127_6# b3_q gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1257 a_1965_38# a_1898_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1258 core.p0 core.sum.sum0.cb s0_d gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1259 a_3975_6# a_3811_6# a_3937_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1260 vdd b2_q core.pg.pg2.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1261 load_s0.out s0 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1262 vdd cin core.carry.t2 vdd CMOSP w=0.81u l=0.18u
++  ad=0.5832p pd=3.06u as=0.5832p ps=3.06u
+M1263 vdd b3 a_3937_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1264 a_3444_6# a_3356_6# a_3406_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1265 gnd b3_q core.pg.pg3.xor_bbar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1266 a_2913_6# a_2960_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1267 a_789_6# a_836_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1268 a_4127_6# a_3811_6# a_4089_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1269 a_3596_6# b2_q gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1270 a_15425_6# s3 vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1271 vdd clk a_1725_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1272 core.carry.carry3_n1 core.carry.pbar10 core.c3 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1273 gnd core.p2 core.carry.pbar2 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1274 a_2344_38# a_2294_6# a_2382_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1275 vdd a_3444_6# a_3491_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1276 core.p2 core.sum.sum2.cb s2_d gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1277 a_15273_6# a_15320_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1278 a_15888_6# a_15935_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1279 a_220_38# a_170_6# a_258_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1280 vdd core.p0 core.sum.sum0.pb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1281 a_13428_6# a_13340_6# a_13390_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1282 a_789_6# a_701_6# a_751_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1283 vdd clk a_1156_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1284 vdd a_1194_6# a_1232_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1285 a_14570_6# a_14532_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1286 a_14494_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1287 a_1687_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1288 a_3406_6# b2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1289 core.pg.pg1.xorp1_1 core.pg.pg1.xor_abar core.p1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1290 load_s1.out s1 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1291 a_13428_6# a_13475_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1292 gnd core.carry.g3 core.carry.gbar32 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1293 a_16002_38# a_15724_6# a_16040_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1294 gnd core.pg.pg0.xor_bbar core.pg.pg0.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1295 a_15888_6# a_15800_6# a_15850_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1296 a_2294_6# a_2256_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1297 core.pg.pg0.xorp1_1 core.pg.pg0.xor_abar core.p0 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1298 vdd cin core.carry.t1 vdd CMOSP w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1299 core.pg.pg3.xorp1_1 core.pg.pg3.xor_abar core.p3 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1300 a_1434_6# a_1367_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1301 a_14772_38# a_14494_6# a_14810_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1302 vdd core.p2 core.sum.sum2.pb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1303 vdd b1_q core.gbar1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1304 a_2382_6# a_2218_6# a_2344_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1305 gnd core.carry.g1 core.carry.gbar10 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1306 a_2875_6# b1 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1307 core.carry.carry3p1_1 core.carry.gbar10 core.c3 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1308 a_13302_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1309 a_13580_6# a_13340_6# a_13542_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1310 a_14005_38# a_13955_6# a_14043_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1311 vdd a0_q core.gbar0 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1312 a_2913_6# a_2749_6# a_2875_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1313 a1_q a_941_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1314 vdd a_3596_6# b2_q vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1315 a_2496_38# a_2218_6# a_2534_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1316 vdd b3_q core.gbar3 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1317 gnd core.pg.pg3.xor_bbar core.pg.pg3.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1318 a_1320_6# a_1367_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1319 vdd core.carry.gbar10 core.c2 vdd CMOSP w=0.99u l=0.18u
++  ad=0.7128p pd=3.42u as=0.7128p ps=3.42u
+M1320 a_15387_6# a_15320_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1321 core.carry.carry4_n1 core.carry.pbar32 cout_d gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1322 vdd s2_d a_14620_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1323 a_14157_6# a_14090_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1324 core.pg.pg2.genn0_1 a2_q core.gbar2 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1325 a_1320_6# a_1156_6# a_1282_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1326 a_1472_6# a_1156_6# a_1434_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1327 a_15425_6# a_15185_6# a_15387_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1328 a_170_6# a_132_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1329 vdd core.c3 core.sum.sum3.cb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1330 a_15425_6# a_15109_6# a_15387_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1331 a_94_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1332 a_305_6# a_258_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1333 vdd a_941_6# a1_q vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1334 a_1320_6# a_1232_6# a_1282_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1335 a_2429_6# a_2382_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1336 a_1472_6# a2_q vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1337 vdd b0 a_2344_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1338 vdd b2_q core.pg.pg2.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1339 vdd a_2960_6# a_3027_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1340 a_2875_38# b1 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1341 vdd a_15425_6# s3 vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1342 a_372_6# a_170_6# a_410_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1343 a_3558_38# a_3491_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1344 a_16002_6# a_15935_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1345 a_2003_6# a3_q gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1346 vdd core.gbar2 core.c3 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1347 core.sum.sum3.pb core.sum.sum3.cb s3_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1348 a_13580_6# s0 gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1349 a_15235_38# s3_d vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1350 a_4089_6# a_3887_6# a_4127_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1351 a_1282_6# a2 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1352 core.sum.sum1.pb core.sum.sum1.cb s1_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1353 vdd a_3849_6# a_3887_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1354 vdd a_305_6# a_372_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1355 vdd a_13428_6# a_13475_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1356 vdd clk a_3318_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1357 a_1813_6# a3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1358 a_663_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1359 a_3887_6# a_3849_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1360 vdd core.gbar0 core.c1 vdd CMOSP w=0.81u l=0.18u
++  ad=0.5832p pd=3.06u as=0.5832p ps=3.06u
+M1361 a_3849_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1362 a_13580_6# a_13264_6# a_13542_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1363 core.carry.carry4_n2 core.carry.gbar10 core.carry.carry4_n1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1364 gnd core.p2 core.carry.pg3n0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1365 cout a_16040_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1366 vdd a0_q core.pg.pg0.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1367 a_3280_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1368 b2_q a_3596_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1369 vdd core.gbar0 core.carry.g0 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1370 vdd core.carry.t1 core.c1 vdd CMOSP w=0.81u l=0.18u
++  ad=0.5832p pd=3.06u as=0.5832p ps=3.06u
+M1371 a_15273_6# a_15109_6# a_15235_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1372 vdd a_1472_6# a2_q vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1373 s2 a_14810_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1374 a_14043_6# a_13879_6# a_14005_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1375 vdd a_14090_6# a_14157_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1376 vdd clk a_15762_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1377 a_13390_38# s0_d vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1378 a_3280_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1379 vdd a_1898_6# a_1965_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1380 a_15850_6# cout_d gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1381 a3_q a_2003_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1382 vdd clk a_14494_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1383 a_3318_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1384 a_220_6# a_94_6# a_258_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1385 a_1472_6# a_1156_6# a_1434_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1386 gnd core.p2 core.sum.sum2.pb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1387 a_14620_6# s2_d gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1388 a_3811_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1389 a_3491_6# a_3444_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1390 gnd core.p0 core.sum.sum0.pb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1391 vdd core.pg.pg2.xor_bbar core.pg.pg2.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1392 core.carry.carry3_n2 core.carry.pbar2 core.carry.carry3_n1 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1393 a_305_6# a_258_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1394 a_3406_38# a_3356_6# a_3444_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1395 core.carry.pg1n0_1 core.p1 core.carry.pbar10 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1396 core.pg.pg1.xorn0_1 a1_q core.p1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1397 a_4089_38# a_3811_6# a_4127_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1398 a_3975_6# a_3887_6# a_3937_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1399 core.sum.sum2.pb core.sum.sum2.cb s2_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1400 vdd a_2256_6# a_2294_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1401 core.pg.pg1.xorp0_1 a1_q core.p1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1402 core.carry.gg3n0_1 core.p3 core.carry.gbar32 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1403 core.sum.sum0.pb core.sum.sum0.cb s0_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1404 a_2825_6# a_2787_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1405 a_4022_6# a_3975_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1406 a_2294_6# a_2256_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1407 a_2787_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1408 a_2382_6# a_2294_6# a_2344_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1409 a_258_6# a_170_6# a_220_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1410 gnd core.carry.t2 core.carry.carry2n0_1 gnd CMOSN w=0.99u l=0.18u
++  ad=0.7128p pd=3.42u as=0.7128p ps=3.42u
+M1411 core.pg.pg2.xorn0_1 a2_q core.p2 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1412 a_1282_38# a2 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1413 vdd a_14532_6# a_14570_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1414 a_2825_6# a_2787_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1415 a_751_38# a_701_6# a_789_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1416 core.pg.pg3.xorp0_1 a3_q core.p3 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1417 gnd core.c3 core.sum.sum3.cb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1418 load_s1.out s1 gnd gnd CMOSN w=0.9u l=0.18u
++  ad=0.405p pd=2.7u as=0.405p ps=2.7u
+M1419 vdd clk a_1687_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1420 a_2382_6# a_2429_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1421 core.carry.gg1n0_1 core.p1 core.carry.gbar10 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1422 a_258_6# a_305_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1423 a_3065_6# b1_q vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1424 core.carry.carry3p0_2 core.carry.pbar10 core.carry.carry3p0_1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1425 gnd core.c1 core.sum.sum1.cb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1426 a_2496_6# a_2294_6# a_2534_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1427 vdd cin core.carry.cinbar vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1428 a_13542_38# a_13475_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1429 a_16040_6# a_15724_6# a_16002_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1430 gnd b0_q core.pg.pg0.genn0_1 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1431 a_15850_38# a_15800_6# a_15888_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1432 a_3937_6# a_3811_6# a_3975_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1433 gnd b2_q core.pg.pg2.xor_bbar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1434 a_16040_6# cout vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1435 core.pg.pg0.xorp0_1 a0_q core.p0 vdd CMOSP w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1436 a_14810_6# a_14494_6# a_14772_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1437 vdd core.carry.p10 core.carry.t2 vdd CMOSP w=0.81u l=0.18u
++  ad=0.5832p pd=3.06u as=0.5832p ps=3.06u
+M1438 a_2256_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1439 vdd core.gbar1 core.carry.g1 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1440 a_132_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1441 core.sum.sum3.pb core.c3 s3_d gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1442 vdd core.carry.pbar10 core.carry.p10 vdd CMOSP w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1443 a_2218_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1444 a_15185_6# a_15147_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1445 a_2344_6# a_2218_6# a_2382_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1446 core.sum.sum1.pb core.c1 s1_d gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1447 a_2534_6# a_2218_6# a_2496_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1448 a_2429_6# a_2382_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1449 a_14043_6# a_14090_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1450 a_14658_6# a_14705_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1451 cout a_16040_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1452 a_13955_6# a_13917_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1453 a_13340_6# a_13302_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1454 gnd core.carry.t1 core.carry.carry1n0_1 gnd CMOSN w=0.63u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+M1455 a_1851_6# a_1898_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1456 a_13264_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1457 a_2534_6# b0_q gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1458 a_1194_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1459 a_1687_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1460 core.pg.pg2.xorp1_1 core.pg.pg2.xor_abar core.p2 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1461 gnd core.gbar2 core.carry.carry3_n2 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1462 a_15387_38# a_15109_6# a_15425_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1463 gnd a0_q core.pg.pg0.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1464 a_1232_6# a_1194_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1465 vdd a_2382_6# a_2429_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1466 a_14658_6# a_14570_6# a_14620_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1467 gnd core.pg.pg1.xor_bbar core.pg.pg1.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1468 a_1725_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1469 vdd a_258_6# a_305_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1470 a_1282_38# a_1232_6# a_1320_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1471 a_1898_6# a_1851_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1472 a_2960_6# a_2913_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1473 vdd a_3065_6# b1_q vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1474 core.pg.pg1.xorp1_1 core.pg.pg1.xor_abar core.p1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1475 vdd core.c1 core.sum.sum1.cb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1476 a_941_6# a_701_6# a_903_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1477 a_836_6# a_789_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1478 a_1851_6# a_1763_6# a_1813_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1479 a_14810_6# s2 vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1480 a_14195_6# s1 vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1481 a_410_6# a_94_6# a_372_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1482 vdd b1 a_2875_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1483 vdd b2_q core.gbar2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1484 core.carry.carry3_n1 core.carry.cinbar core.c3 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1485 a_2382_6# a_2294_6# a_2344_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1486 vdd a_3491_6# a_3558_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1487 vdd core.p0 core.carry.t1 vdd CMOSP w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1488 a_13542_6# a_13340_6# a_13580_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1489 a_15935_6# a_15888_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1490 a_15320_6# a_15273_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1491 b3_q a_4127_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1492 core.pg.pg3.xorp1_1 core.pg.pg3.xor_abar core.p3 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1493 s2 a_14810_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1494 a_3065_6# a_2749_6# a_3027_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1495 a_2875_6# a_2749_6# a_2913_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1496 a_1232_6# a_1194_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1497 vdd a1_q core.gbar1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1498 s0 a_13580_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1499 a_15185_6# a_15147_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1500 a_410_6# a0_q gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1501 vdd s3_d a_15235_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1502 a_3811_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1503 vdd core.carry.pbar32 core.carry.carry4p1_1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1504 a_220_38# a0 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1505 vdd a3_q core.gbar3 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1506 core.pg.pg0.xorn1_1 core.pg.pg0.xor_abar core.p0 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1507 vdd clk a_3849_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1508 a_1282_6# a_1156_6# a_1320_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1509 vdd core.pg.pg0.xor_bbar core.pg.pg0.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1510 core.sum.sum0.pb cin s0_d gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1511 a_15387_6# a_15185_6# a_15425_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1512 a_13542_38# a_13264_6# a_13580_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1513 a_14157_6# a_13955_6# a_14195_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1514 vdd core.gbar2 core.carry.g2 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1515 vdd a_16040_6# cout vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1516 vdd clk a_3280_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1517 a_3975_6# a_4022_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1518 a_13955_6# a_13917_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1519 vdd a_14810_6# s2 vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1520 vdd a_14195_6# s1 vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1521 a_15109_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1522 vdd b0_q core.pg.pg0.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1523 core.sum.sum2.pb core.c2 s2_d gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1524 core.pg.pg3.xorn1_1 core.pg.pg3.xor_abar core.p3 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1525 vdd s0_d a_13390_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1526 a_789_6# a_625_6# a_751_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1527 vdd cin core.sum.sum0.cb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1528 a_2913_6# a_2825_6# a_2875_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1529 a_14494_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1530 a_15320_6# a_15273_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1531 a_14005_38# s1_d vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1532 a_789_6# a_701_6# a_751_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1533 core.carry.carry4_n1 core.carry.pbar10 cout_d gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1534 a_3065_6# a_2825_6# a_3027_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1535 a_15762_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1536 a_14195_6# a_13879_6# a_14157_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1537 a_3558_6# a_3491_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1538 a_1813_38# a3 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1539 a_13264_6# clk gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1540 vdd b1_q core.pg.pg1.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1541 a_14532_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1542 a_3444_6# a_3356_6# a_3406_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1543 gnd core.carry.pbar10 core.carry.p10 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1544 a_941_6# a1_q gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1545 a_13302_6# clk gnd gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.5832p ps=3.24u
+M1546 a_15888_6# a_15800_6# a_15850_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1547 a_4127_6# a_3811_6# a_4089_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1548 a_13475_6# a_13428_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1549 a_3937_38# a_3887_6# a_3975_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1550 gnd cin core.carry.cinbar gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1551 vdd a_2787_6# a_2825_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1552 s3 a_15425_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1553 a_3444_6# a_3491_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1554 a_1367_6# a_1320_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1555 vdd b3_q core.pg.pg3.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1556 vdd core.c2 core.sum.sum2.cb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1557 vdd a1_q core.pg.pg1.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1558 load_cout.out cout vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1559 a_4127_6# b3_q vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1560 a3_q a_2003_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1561 core.carry.pg3n0_1 core.p3 core.carry.pbar32 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1562 vdd core.p0 core.carry.pbar10 vdd CMOSP w=0.72u l=0.18u
++  ad=0.5184p pd=2.88u as=0.5184p ps=2.88u
+M1563 a_15235_6# a_15109_6# a_15273_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1564 a_220_6# a0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1565 vdd a_3975_6# a_4022_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1566 s0 a_13580_6# vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1567 a_14005_6# a_13879_6# a_14043_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1568 gnd cin core.carry.t2n0_1 gnd CMOSN w=0.63u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+M1569 a_2496_38# a_2429_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1570 a_372_38# a_305_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1571 core.carry.gg3_p1 core.carry.g2 core.carry.gbar32 vdd CMOSP w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1572 a_789_6# a_836_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1573 a_2913_6# a_2960_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1574 vdd a3_q core.pg.pg3.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1575 vdd clk a_14532_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1576 a_2218_6# clk vdd vdd CMOSP w=1.35u l=0.18u
++  ad=0.4212p pd=1.98u as=0.729p ps=3.78u
+M1577 a_3596_6# b2_q vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1578 a_15273_6# a_15185_6# a_15235_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1579 vdd core.gbar3 core.carry.g3 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1580 a_15888_6# a_15935_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1581 a_15273_6# a_15320_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1582 core.p3 core.c3 s3_d vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1583 vdd clk a_2256_6# vdd CMOSP w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1584 core.carry.gg1_p1 core.carry.g0 core.carry.gbar10 vdd CMOSP w=1.98u l=0.18u
++  ad=1.4256p pd=5.4u as=1.4256p ps=5.4u
+M1585 gnd b1_q core.pg.pg1.genn0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1586 a_663_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1587 a_2787_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1588 core.pg.pg2.xorp0_1 a2_q core.p2 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1589 vdd a_15147_6# a_15185_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1590 core.carry.carry3_n2 core.carry.gbar10 core.carry.carry3_n1 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1591 vdd core.gbar0 core.carry.g0 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1592 load_s2.out s2 vddl vddl CMOSP w=1.8u l=0.18u
++  ad=0.81p pd=4.5u as=0.81p ps=4.5u
+M1593 a_2003_6# a_1763_6# a_1965_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1594 a_3444_6# a_3280_6# a_3406_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1595 a_3937_6# b3 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1596 a_15762_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1597 a_15147_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1598 gnd b3_q core.pg.pg3.genn0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1599 a_170_6# a_132_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1600 vdd a_13917_6# a_13955_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1601 vdd a_13302_6# a_13340_6# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1602 vdd clk a_13264_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1603 a_2913_6# a_2825_6# a_2875_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1604 core.carry.carry2n0_1 core.carry.gbar10 core.c2 gnd CMOSN w=0.99u l=0.18u
++  ad=0.7128p pd=3.42u as=0.7128p ps=3.42u
+M1605 gnd cin core.carry.t1n0_1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1606 a_15425_6# a_15109_6# a_15387_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1607 a_13917_6# clk vdd vdd CMOSP w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1608 a_1472_6# a_1232_6# a_1434_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1609 a_14620_38# a_14570_6# a_14658_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1610 a_1965_6# a_1898_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1611 a_1320_6# a_1232_6# a_1282_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1612 a_2003_6# a_1687_6# a_1965_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1613 vdd a_2913_6# a_2960_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1614 vdd a_789_6# a_836_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1615 a_1813_38# a_1763_6# a_1851_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1616 core.pg.pg0.genn0_1 a0_q core.gbar0 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1617 a_15425_6# s3 gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1618 a_372_38# a_94_6# a_410_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1619 a_1320_6# a_1367_6# vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1620 core.pg.pg1.xorp0_1 a1_q core.p1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1621 a_16040_6# a_15800_6# a_16002_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1622 a_941_6# a_625_6# a_903_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1623 vdd a_15888_6# a_15935_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1624 vdd a_15273_6# a_15320_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1625 a_3027_38# a_2749_6# a_3065_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1626 vdd a_4127_6# b3_q vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1627 vdd b0_q core.pg.pg0.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1628 a_3406_38# b2 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1629 a_3596_6# a_3280_6# a_3558_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1630 a_1763_6# a_1725_6# vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1631 vdd clk a_3811_6# vdd CMOSP w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.4212p ps=1.98u
+M1632 core.pg.pg3.xorp0_1 a3_q core.p3 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1633 a_13428_6# a_13475_6# gnd gnd CMOSN w=0.27u l=0.18u
++  ad=0.1863p pd=1.8u as=0.1863p ps=1.8u
+M1634 a_14195_6# a_13955_6# a_14157_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1635 a_1851_6# a_1687_6# a_1813_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1636 a_701_6# a_663_6# gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1637 core.carry.carry3p0_1 core.carry.cinbar core.c3 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1638 a_15273_6# a_15185_6# a_15235_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1639 vdd a0 a_220_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1640 a_2344_6# b0 gnd gnd CMOSN w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+M1641 a_751_38# a1 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.567p pd=2.43u as=0.972p ps=4.68u
+M1642 a_13580_6# a_13264_6# a_13542_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0.4536p ps=2.07u
+M1643 vdd core.carry.pbar32 core.carry.carry4p0_2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1644 a_2003_6# a3_q vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+M1645 gnd core.c2 core.sum.sum2.cb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1646 a_14157_38# a_13879_6# a_14195_6# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.4536p ps=2.07u
+M1647 gnd a1_q core.pg.pg1.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1648 a_13428_6# a_13340_6# a_13390_38# vdd CMOSP w=1.44u l=0.18u
++  ad=0.4536p pd=2.07u as=0.7776p ps=3.96u
+M1649 gnd core.pg.pg2.xor_bbar core.pg.pg2.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1650 a0_q a_410_6# gnd gnd CMOSN w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1651 gnd cin core.sum.sum0.cb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1652 a_14810_6# a_14570_6# a_14772_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.3402p pd=1.71u as=0.5832p ps=3.24u
+M1653 a_903_6# a_701_6# a_941_6# gnd CMOSN w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.3402p ps=1.71u
+M1654 core.pg.pg2.xorp1_1 core.pg.pg2.xor_abar core.p2 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1655 vdd a_15935_6# a_16002_38# vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.567p ps=2.43u
+M1656 a_13580_6# s0 vdd vdd CMOSP w=0.54u l=0.18u
++  ad=0.2916p pd=2.16u as=0.2916p ps=2.16u
+C0 a0_q b0_q 0.09969f
+C1 a0_q core.pg.pg0.xor_bbar 0.05691f
+C2 a0_q core.pg.pg0.xor_abar 0.14295f
+C3 a0_q a1_q 0.01433f
+C4 a0_q b1_q 0.01433f
+C5 a0_q a2_q 0.01433f
+C6 a0_q b2_q 0.01433f
+C7 a0_q a3_q 0.01433f
+C8 a0_q b3_q 0.01433f
+C9 a0_q core.gbar0 0.35449f
+C10 a0_q core.p0 0.18446f
+C11 a0_q a_410_6# 0.28231f
+C12 a0_q core.pg.pg0.xorp0_1 0.11108f
+C13 a0_q core.pg.pg0.xorp1_1 0.05691f
+C14 a0_q core.pg.pg0.genn0_1 0.1235f
+C15 a0_q core.pg.pg0.xorn0_1 0.05925f
+C16 a0_q vdd 1.33467f
+C17 a0_q gnd 0.58214f
+C18 a0_q clk 0.02866f
+C19 a0_q a1 0.01433f
+C20 a0_q a2 0.01433f
+C21 a0_q a3 0.01433f
+C22 a0_q b0 0.01433f
+C23 a0_q b1 0.01433f
+C24 a0_q b2 0.01433f
+C25 a0_q b3 0.01433f
+C26 b0_q core.pg.pg0.xor_bbar 0.16725f
+C27 b0_q core.pg.pg0.xor_abar 0.05691f
+C28 b0_q a1_q 0.02866f
+C29 b0_q b1_q 0.01433f
+C30 b0_q a2_q 0.02866f
+C31 b0_q b2_q 0.01433f
+C32 b0_q a3_q 0.02866f
+C33 b0_q b3_q 0.01433f
+C34 b0_q core.gbar0 0.09613f
+C35 b0_q core.p0 0.07144f
+C36 b0_q a_2534_6# 0.28231f
+C37 b0_q core.pg.pg0.xorp0_1 0.05711f
+C38 b0_q core.pg.pg0.xorp1_1 0.13495f
+C39 b0_q core.pg.pg0.genn0_1 0.09563f
+C40 b0_q core.pg.pg0.xorn0_1 0.09988f
+C41 b0_q vdd 1.40315f
+C42 b0_q gnd 0.61551f
+C43 b0_q clk 0.02866f
+C44 b0_q b1 0.01433f
+C45 b0_q b2 0.01433f
+C46 b0_q b3 0.01433f
+C47 core.pg.pg0.xor_bbar core.pg.pg0.xor_abar 0.05711f
+C48 core.pg.pg0.xor_bbar core.p0 0.04278f
+C49 core.pg.pg0.xor_bbar core.pg.pg0.xorp0_1 0.20674f
+C50 core.pg.pg0.xor_bbar core.pg.pg0.xorp1_1 0.05731f
+C51 core.pg.pg0.xor_bbar core.pg.pg0.xorn0_1 0.02866f
+C52 core.pg.pg0.xor_bbar core.pg.pg0.xorn1_1 0.05925f
+C53 core.pg.pg0.xor_bbar vdd 0.62554f
+C54 core.pg.pg0.xor_bbar gnd 0.1807f
+C55 core.pg.pg0.xor_abar core.p0 0.2276f
+C56 core.pg.pg0.xor_abar core.pg.pg0.xorp0_1 0.05711f
+C57 core.pg.pg0.xor_abar core.pg.pg0.xorp1_1 0.18287f
+C58 core.pg.pg0.xor_abar core.pg.pg0.xorn0_1 0.02866f
+C59 core.pg.pg0.xor_abar core.pg.pg0.xorn1_1 0.05925f
+C60 core.pg.pg0.xor_abar vdd 0.54765f
+C61 core.pg.pg0.xor_abar gnd 0.12885f
+C62 a1_q b1_q 0.09969f
+C63 a1_q core.pg.pg1.xor_bbar 0.05691f
+C64 a1_q core.pg.pg1.xor_abar 0.14295f
+C65 a1_q a2_q 0.01433f
+C66 a1_q b2_q 0.01433f
+C67 a1_q a3_q 0.01433f
+C68 a1_q b3_q 0.01433f
+C69 a1_q core.gbar0 0.01423f
+C70 a1_q core.gbar1 0.43801f
+C71 a1_q core.p1 0.18446f
+C72 a1_q core.p0 0.01423f
+C73 a1_q a_941_6# 0.28231f
+C74 a1_q core.pg.pg1.xorp0_1 0.11108f
+C75 a1_q core.pg.pg1.xorp1_1 0.05691f
+C76 a1_q core.pg.pg1.genn0_1 0.1235f
+C77 a1_q core.pg.pg1.xorn0_1 0.05925f
+C78 a1_q vdd 1.32052f
+C79 a1_q gnd 0.58197f
+C80 a1_q clk 0.02866f
+C81 a1_q a2 0.01433f
+C82 a1_q a3 0.01433f
+C83 a1_q b0 0.01433f
+C84 a1_q b1 0.01433f
+C85 a1_q b2 0.01433f
+C86 a1_q b3 0.01433f
+C87 b1_q core.pg.pg1.xor_bbar 0.16701f
+C88 b1_q core.pg.pg1.xor_abar 0.05691f
+C89 b1_q a2_q 0.02866f
+C90 b1_q b2_q 0.01433f
+C91 b1_q a3_q 0.02866f
+C92 b1_q b3_q 0.01433f
+C93 b1_q core.gbar0 0.01433f
+C94 b1_q core.gbar1 0.09613f
+C95 b1_q core.p1 0.07144f
+C96 b1_q core.p0 0.01433f
+C97 b1_q a_3065_6# 0.28231f
+C98 b1_q core.pg.pg1.xorp0_1 0.05711f
+C99 b1_q core.pg.pg1.xorp1_1 0.13495f
+C100 b1_q core.pg.pg1.genn0_1 0.09515f
+C101 b1_q core.pg.pg1.xorn0_1 0.09964f
+C102 b1_q vdd 1.40315f
+C103 b1_q gnd 0.58328f
+C104 b1_q clk 0.02866f
+C105 b1_q b2 0.01433f
+C106 b1_q b3 0.01433f
+C107 core.pg.pg1.xor_bbar core.pg.pg1.xor_abar 0.05711f
+C108 core.pg.pg1.xor_bbar core.p1 0.04278f
+C109 core.pg.pg1.xor_bbar core.pg.pg1.xorp0_1 0.20674f
+C110 core.pg.pg1.xor_bbar core.pg.pg1.xorp1_1 0.05731f
+C111 core.pg.pg1.xor_bbar core.pg.pg1.xorn0_1 0.02866f
+C112 core.pg.pg1.xor_bbar core.pg.pg1.xorn1_1 0.05925f
+C113 core.pg.pg1.xor_bbar vdd 0.62554f
+C114 core.pg.pg1.xor_bbar gnd 0.12934f
+C115 core.pg.pg1.xor_abar core.p1 0.2276f
+C116 core.pg.pg1.xor_abar core.pg.pg1.xorp0_1 0.05711f
+C117 core.pg.pg1.xor_abar core.pg.pg1.xorp1_1 0.18287f
+C118 core.pg.pg1.xor_abar core.pg.pg1.xorn0_1 0.02866f
+C119 core.pg.pg1.xor_abar core.pg.pg1.xorn1_1 0.05925f
+C120 core.pg.pg1.xor_abar vdd 0.53366f
+C121 core.pg.pg1.xor_abar gnd 0.12885f
+C122 a2_q b2_q 0.09969f
+C123 a2_q core.pg.pg2.xor_bbar 0.05691f
+C124 a2_q core.pg.pg2.xor_abar 0.14295f
+C125 a2_q a3_q 0.01433f
+C126 a2_q b3_q 0.01433f
+C127 a2_q core.gbar0 0.01423f
+C128 a2_q core.gbar1 0.01423f
+C129 a2_q core.gbar2 0.44994f
+C130 a2_q core.p2 0.18446f
+C131 a2_q core.p1 0.01423f
+C132 a2_q core.p0 0.01423f
+C133 a2_q a_1472_6# 0.28231f
+C134 a2_q core.pg.pg2.xorp0_1 0.11108f
+C135 a2_q core.pg.pg2.xorp1_1 0.05691f
+C136 a2_q core.pg.pg2.genn0_1 0.1235f
+C137 a2_q core.pg.pg2.xorn0_1 0.05925f
+C138 a2_q vdd 1.32052f
+C139 a2_q gnd 0.58197f
+C140 a2_q clk 0.02866f
+C141 a2_q a3 0.01433f
+C142 a2_q b0 0.01433f
+C143 a2_q b1 0.01433f
+C144 a2_q b2 0.01433f
+C145 a2_q b3 0.01433f
+C146 b2_q core.pg.pg2.xor_bbar 0.16701f
+C147 b2_q core.pg.pg2.xor_abar 0.05691f
+C148 b2_q a3_q 0.02866f
+C149 b2_q b3_q 0.01433f
+C150 b2_q core.gbar0 0.01433f
+C151 b2_q core.gbar1 0.01433f
+C152 b2_q core.gbar2 0.09613f
+C153 b2_q core.p2 0.07144f
+C154 b2_q core.p1 0.01433f
+C155 b2_q core.p0 0.01433f
+C156 b2_q a_3596_6# 0.28231f
+C157 b2_q core.pg.pg2.xorp0_1 0.05711f
+C158 b2_q core.pg.pg2.xorp1_1 0.13495f
+C159 b2_q core.pg.pg2.genn0_1 0.09515f
+C160 b2_q core.pg.pg2.xorn0_1 0.09964f
+C161 b2_q vdd 1.40315f
+C162 b2_q gnd 0.58328f
+C163 b2_q clk 0.02866f
+C164 b2_q b3 0.01433f
+C165 core.pg.pg2.xor_bbar core.pg.pg2.xor_abar 0.05711f
+C166 core.pg.pg2.xor_bbar core.p2 0.04278f
+C167 core.pg.pg2.xor_bbar core.pg.pg2.xorp0_1 0.20674f
+C168 core.pg.pg2.xor_bbar core.pg.pg2.xorp1_1 0.05731f
+C169 core.pg.pg2.xor_bbar core.pg.pg2.xorn0_1 0.02866f
+C170 core.pg.pg2.xor_bbar core.pg.pg2.xorn1_1 0.05925f
+C171 core.pg.pg2.xor_bbar vdd 0.62554f
+C172 core.pg.pg2.xor_bbar gnd 0.12934f
+C173 core.pg.pg2.xor_abar core.p2 0.2276f
+C174 core.pg.pg2.xor_abar core.pg.pg2.xorp0_1 0.05711f
+C175 core.pg.pg2.xor_abar core.pg.pg2.xorp1_1 0.18287f
+C176 core.pg.pg2.xor_abar core.pg.pg2.xorn0_1 0.02866f
+C177 core.pg.pg2.xor_abar core.pg.pg2.xorn1_1 0.05925f
+C178 core.pg.pg2.xor_abar vdd 0.53366f
+C179 core.pg.pg2.xor_abar gnd 0.12885f
+C180 a3_q b3_q 0.09969f
+C181 a3_q core.pg.pg3.xor_bbar 0.05691f
+C182 a3_q core.pg.pg3.xor_abar 0.14295f
+C183 a3_q core.gbar0 0.01423f
+C184 a3_q core.gbar1 0.01423f
+C185 a3_q core.gbar2 0.01423f
+C186 a3_q core.gbar3 0.46187f
+C187 a3_q core.p2 0.01423f
+C188 a3_q core.p1 0.01423f
+C189 a3_q core.p0 0.01423f
+C190 a3_q core.p3 0.18446f
+C191 a3_q a_2003_6# 0.28231f
+C192 a3_q core.pg.pg3.xorp0_1 0.11108f
+C193 a3_q core.pg.pg3.xorp1_1 0.05691f
+C194 a3_q core.pg.pg3.genn0_1 0.1235f
+C195 a3_q core.pg.pg3.xorn0_1 0.05925f
+C196 a3_q vdd 1.29809f
+C197 a3_q gnd 0.55954f
+C198 a3_q clk 0.02866f
+C199 a3_q b0 0.01433f
+C200 a3_q b1 0.01433f
+C201 a3_q b2 0.01433f
+C202 a3_q b3 0.01433f
+C203 b3_q core.pg.pg3.xor_bbar 0.16701f
+C204 b3_q core.pg.pg3.xor_abar 0.05691f
+C205 b3_q core.gbar0 0.01433f
+C206 b3_q core.gbar1 0.01433f
+C207 b3_q core.gbar2 0.01433f
+C208 b3_q core.gbar3 0.09613f
+C209 b3_q core.p2 0.01433f
+C210 b3_q core.p1 0.01433f
+C211 b3_q core.p0 0.01433f
+C212 b3_q core.p3 0.07144f
+C213 b3_q a_4127_6# 0.28231f
+C214 b3_q core.pg.pg3.xorp0_1 0.05711f
+C215 b3_q core.pg.pg3.xorp1_1 0.13495f
+C216 b3_q core.pg.pg3.genn0_1 0.09515f
+C217 b3_q core.pg.pg3.xorn0_1 0.09964f
+C218 b3_q vdd 1.34928f
+C219 b3_q gnd 0.52941f
+C220 core.pg.pg3.xor_bbar core.pg.pg3.xor_abar 0.05711f
+C221 core.pg.pg3.xor_bbar core.p3 0.04278f
+C222 core.pg.pg3.xor_bbar core.pg.pg3.xorp0_1 0.20674f
+C223 core.pg.pg3.xor_bbar core.pg.pg3.xorp1_1 0.05731f
+C224 core.pg.pg3.xor_bbar core.pg.pg3.xorn0_1 0.02866f
+C225 core.pg.pg3.xor_bbar core.pg.pg3.xorn1_1 0.05925f
+C226 core.pg.pg3.xor_bbar vdd 0.62554f
+C227 core.pg.pg3.xor_bbar gnd 0.12934f
+C228 core.pg.pg3.xor_abar core.p3 0.2276f
+C229 core.pg.pg3.xor_abar core.pg.pg3.xorp0_1 0.05711f
+C230 core.pg.pg3.xor_abar core.pg.pg3.xorp1_1 0.18287f
+C231 core.pg.pg3.xor_abar core.pg.pg3.xorn0_1 0.02866f
+C232 core.pg.pg3.xor_abar core.pg.pg3.xorn1_1 0.05925f
+C233 core.pg.pg3.xor_abar vdd 0.53366f
+C234 core.pg.pg3.xor_abar gnd 0.12885f
+C235 core.gbar0 core.gbar1 0.02845f
+C236 core.gbar0 core.gbar2 0.05691f
+C237 core.gbar0 core.gbar3 0.02845f
+C238 core.gbar0 core.p2 0.02856f
+C239 core.gbar0 core.p1 0.02845f
+C240 core.gbar0 core.p0 0.02856f
+C241 core.gbar0 core.carry.g0 0.32764f
+C242 core.gbar0 core.carry.g1 0.07134f
+C243 core.gbar0 core.p3 0.02845f
+C244 core.gbar0 core.carry.g2 0.07114f
+C245 core.gbar0 core.carry.g3 0.07144f
+C246 core.gbar0 core.carry.pbar10 0.07154f
+C247 core.gbar0 core.carry.t1 0.05711f
+C248 core.gbar0 core.carry.p10 0.02845f
+C249 core.gbar0 core.carry.gbar10 0.05711f
+C250 core.gbar0 core.carry.cinbar 0.05691f
+C251 core.gbar0 core.carry.pbar2 0.02856f
+C252 core.gbar0 core.carry.pbar32 0.04288f
+C253 core.gbar0 core.carry.gbar32 0.02845f
+C254 core.gbar0 core.c1 0.16462f
+C255 core.gbar0 core.carry.gg1_p1 0.04278f
+C256 core.gbar0 core.carry.gg3_p1 0.04278f
+C257 core.gbar0 core.pg.pg0.genn0_1 0.04921f
+C258 core.gbar0 core.carry.pg1n0_1 0.02845f
+C259 core.gbar0 core.carry.gg1n0_1 0.02856f
+C260 core.gbar0 core.carry.pg3n0_1 0.02856f
+C261 core.gbar0 core.carry.gg3n0_1 0.02856f
+C262 core.gbar0 core.carry.t1n0_1 0.02856f
+C263 core.gbar0 core.carry.carry1n0_1 0.1234f
+C264 core.gbar0 vdd 1.06719f
+C265 core.gbar0 gnd 0.27014f
+C266 core.gbar0 cin 0.08536f
+C267 core.gbar1 core.gbar2 0.01423f
+C268 core.gbar1 core.gbar3 0.01423f
+C269 core.gbar1 core.p2 0.01433f
+C270 core.gbar1 core.p1 0.01433f
+C271 core.gbar1 core.p0 0.02856f
+C272 core.gbar1 core.carry.g0 0.01423f
+C273 core.gbar1 core.carry.g1 0.23963f
+C274 core.gbar1 core.p3 0.01433f
+C275 core.gbar1 core.pg.pg1.genn0_1 0.04921f
+C276 core.gbar1 vdd 0.8107f
+C277 core.gbar1 gnd 0.21797f
+C278 core.gbar2 core.gbar3 0.02845f
+C279 core.gbar2 core.p2 0.02856f
+C280 core.gbar2 core.p1 0.04268f
+C281 core.gbar2 core.p0 0.04278f
+C282 core.gbar2 core.carry.g0 0.04258f
+C283 core.gbar2 core.carry.g1 0.04268f
+C284 core.gbar2 core.p3 0.02845f
+C285 core.gbar2 core.carry.g2 0.37547f
+C286 core.gbar2 core.carry.g3 0.07144f
+C287 core.gbar2 core.carry.pbar10 0.1002f
+C288 core.gbar2 core.carry.t1 0.07144f
+C289 core.gbar2 core.carry.gbar10 0.11433f
+C290 core.gbar2 core.carry.cinbar 0.08547f
+C291 core.gbar2 core.carry.pbar2 0.08587f
+C292 core.gbar2 core.carry.pbar32 0.04288f
+C293 core.gbar2 core.carry.gbar32 0.02856f
+C294 core.gbar2 core.c1 0.01433f
+C295 core.gbar2 core.c2 0.01423f
+C296 core.gbar2 core.c3 0.05564f
+C297 core.gbar2 core.carry.gg1_p1 0.04278f
+C298 core.gbar2 core.carry.gg3_p1 0.04278f
+C299 core.gbar2 core.pg.pg2.genn0_1 0.04921f
+C300 core.gbar2 core.carry.pg1n0_1 0.02845f
+C301 core.gbar2 core.carry.gg1n0_1 0.02856f
+C302 core.gbar2 core.carry.pg3n0_1 0.02856f
+C303 core.gbar2 core.carry.gg3n0_1 0.02856f
+C304 core.gbar2 core.carry.t1n0_1 0.02856f
+C305 core.gbar2 core.carry.carry1n0_1 0.02856f
+C306 core.gbar2 core.carry.carry3_n2 0.09505f
+C307 core.gbar2 vdd 1.06658f
+C308 core.gbar2 gnd 0.29582f
+C309 core.gbar2 cin 0.11402f
+C310 core.gbar3 core.p2 0.02856f
+C311 core.gbar3 core.p1 0.02856f
+C312 core.gbar3 core.p0 0.02856f
+C313 core.gbar3 core.carry.g0 0.01423f
+C314 core.gbar3 core.carry.g1 0.01423f
+C315 core.gbar3 core.p3 0.01433f
+C316 core.gbar3 core.carry.g2 0.01423f
+C317 core.gbar3 core.carry.g3 0.26349f
+C318 core.gbar3 core.pg.pg3.genn0_1 0.04921f
+C319 core.gbar3 vdd 0.78321f
+C320 core.gbar3 gnd 0.19555f
+C321 core.p2 core.p1 0.04278f
+C322 core.p2 core.p0 0.07134f
+C323 core.p2 core.carry.g0 0.04258f
+C324 core.p2 core.carry.g1 0.04268f
+C325 core.p2 core.p3 0.07124f
+C326 core.p2 core.carry.g2 0.01423f
+C327 core.p2 core.carry.g3 0.01423f
+C328 core.p2 core.carry.pbar10 0.04288f
+C329 core.p2 core.carry.gbar10 0.05711f
+C330 core.p2 core.carry.cinbar 0.05691f
+C331 core.p2 core.carry.pbar2 0.25797f
+C332 core.p2 core.carry.pbar32 0.09422f
+C333 core.p2 core.c1 0.02866f
+C334 core.p2 core.c2 0.09603f
+C335 core.p2 core.sum.sum2.cb 0.11415f
+C336 core.p2 core.c3 0.01433f
+C337 core.p2 core.pg.pg2.xorp0_1 0.09862f
+C338 core.p2 core.pg.pg2.xorp1_1 0.09862f
+C339 core.p2 core.carry.gg1_p1 0.04278f
+C340 core.p2 cout_d 0.01433f
+C341 core.p2 s0_d 0.01433f
+C342 core.p2 s1_d 0.01433f
+C343 core.p2 core.sum.sum2.pb 0.16301f
+C344 core.p2 s2_d 0.08415f
+C345 core.p2 core.pg.pg2.xorn0_1 0.04941f
+C346 core.p2 core.pg.pg2.xorn1_1 0.02076f
+C347 core.p2 core.carry.pg1n0_1 0.02845f
+C348 core.p2 core.carry.gg1n0_1 0.02856f
+C349 core.p2 core.carry.pg3n0_1 0.11147f
+C350 core.p2 vdd 1.56241f
+C351 core.p2 gnd 0.5164f
+C352 core.p2 cin 0.07124f
+C353 core.p1 core.p0 0.08536f
+C354 core.p1 core.carry.g0 0.02835f
+C355 core.p1 core.carry.g1 0.01413f
+C356 core.p1 core.p3 0.02866f
+C357 core.p1 core.carry.g2 0.01413f
+C358 core.p1 core.carry.g3 0.01413f
+C359 core.p1 core.carry.pbar10 0.28413f
+C360 core.p1 core.carry.gbar10 0.13858f
+C361 core.p1 core.carry.cinbar 0.01413f
+C362 core.p1 core.carry.pbar2 0.01413f
+C363 core.p1 core.c1 0.09603f
+C364 core.p1 core.sum.sum1.cb 0.11415f
+C365 core.p1 core.c2 0.01433f
+C366 core.p1 core.c3 0.01433f
+C367 core.p1 core.pg.pg1.xorp0_1 0.09862f
+C368 core.p1 core.pg.pg1.xorp1_1 0.09862f
+C369 core.p1 core.carry.gg1_p1 0.03914f
+C370 core.p1 cout_d 0.01433f
+C371 core.p1 s0_d 0.01433f
+C372 core.p1 core.sum.sum1.pb 0.16301f
+C373 core.p1 s1_d 0.08415f
+C374 core.p1 core.pg.pg1.xorn0_1 0.04941f
+C375 core.p1 core.pg.pg1.xorn1_1 0.02076f
+C376 core.p1 core.carry.pg1n0_1 0.24282f
+C377 core.p1 core.carry.gg1n0_1 0.09954f
+C378 core.p1 vdd 1.48184f
+C379 core.p1 gnd 0.50162f
+C380 core.p1 cin 0.04278f
+C381 core.p0 core.carry.g0 0.04258f
+C382 core.p0 core.carry.g1 0.04268f
+C383 core.p0 core.p3 0.08526f
+C384 core.p0 core.carry.g2 0.04258f
+C385 core.p0 core.carry.g3 0.04268f
+C386 core.p0 core.carry.pbar10 0.09822f
+C387 core.p0 core.carry.t1 0.11494f
+C388 core.p0 core.carry.p10 0.02845f
+C389 core.p0 core.carry.gbar10 0.05691f
+C390 core.p0 core.carry.cinbar 0.01423f
+C391 core.p0 core.carry.pbar2 0.01423f
+C392 core.p0 core.carry.pbar32 0.04268f
+C393 core.p0 core.carry.gbar32 0.05691f
+C394 core.p0 core.sum.sum0.cb 0.11415f
+C395 core.p0 core.c1 0.01433f
+C396 core.p0 core.c2 0.01433f
+C397 core.p0 core.c3 0.01433f
+C398 core.p0 core.pg.pg0.xorp0_1 0.09862f
+C399 core.p0 core.pg.pg0.xorp1_1 0.09862f
+C400 core.p0 core.carry.gg1_p1 0.04268f
+C401 core.p0 core.carry.gg3_p1 0.04268f
+C402 core.p0 cout_d 0.01433f
+C403 core.p0 core.sum.sum0.pb 0.16301f
+C404 core.p0 s0_d 0.08415f
+C405 core.p0 core.pg.pg0.xorn0_1 0.04941f
+C406 core.p0 core.pg.pg0.xorn1_1 0.02076f
+C407 core.p0 core.carry.pg1n0_1 0.21446f
+C408 core.p0 core.carry.gg1n0_1 0.02845f
+C409 core.p0 core.carry.pg3n0_1 0.02845f
+C410 core.p0 core.carry.gg3n0_1 0.02845f
+C411 core.p0 core.carry.t1n0_1 0.08785f
+C412 core.p0 vdd 1.56991f
+C413 core.p0 gnd 0.51782f
+C414 core.p0 cin 0.15314f
+C415 core.carry.g0 core.carry.g1 0.04288f
+C416 core.carry.g0 core.carry.g2 0.04288f
+C417 core.carry.g0 core.carry.g3 0.04288f
+C418 core.carry.g0 core.carry.pbar10 0.04288f
+C419 core.carry.g0 core.carry.gbar10 0.14158f
+C420 core.carry.g0 core.carry.cinbar 0.05721f
+C421 core.carry.g0 core.carry.pbar2 0.02856f
+C422 core.carry.g0 core.carry.gg1_p1 0.11313f
+C423 core.carry.g0 core.carry.pg1n0_1 0.02845f
+C424 core.carry.g0 core.carry.gg1n0_1 0.1593f
+C425 core.carry.g0 vdd 0.48284f
+C426 core.carry.g0 gnd 0.13274f
+C427 core.carry.g0 cin 0.04258f
+C428 core.carry.g1 core.carry.g2 0.04288f
+C429 core.carry.g1 core.carry.g3 0.04288f
+C430 core.carry.g1 core.carry.pbar10 0.04288f
+C431 core.carry.g1 core.carry.gbar10 0.19989f
+C432 core.carry.g1 core.carry.cinbar 0.05721f
+C433 core.carry.g1 core.carry.pbar2 0.02856f
+C434 core.carry.g1 core.carry.gg1_p1 0.15351f
+C435 core.carry.g1 core.carry.pg1n0_1 0.02845f
+C436 core.carry.g1 core.carry.gg1n0_1 0.02866f
+C437 core.carry.g1 vdd 0.52607f
+C438 core.carry.g1 gnd 0.13274f
+C439 core.carry.g1 cin 0.04268f
+C440 core.p3 core.carry.g2 0.02856f
+C441 core.p3 core.carry.g3 0.01433f
+C442 core.p3 core.carry.pbar10 0.01433f
+C443 core.p3 core.carry.gbar10 0.01433f
+C444 core.p3 core.carry.cinbar 0.01433f
+C445 core.p3 core.carry.pbar2 0.01433f
+C446 core.p3 core.carry.pbar32 0.21293f
+C447 core.p3 core.carry.gbar32 0.13904f
+C448 core.p3 core.c1 0.02866f
+C449 core.p3 core.c2 0.02866f
+C450 core.p3 core.c3 0.09603f
+C451 core.p3 core.sum.sum3.cb 0.11415f
+C452 core.p3 core.pg.pg3.xorp0_1 0.09862f
+C453 core.p3 core.pg.pg3.xorp1_1 0.09862f
+C454 core.p3 core.carry.gg3_p1 0.03912f
+C455 core.p3 cout_d 0.01433f
+C456 core.p3 s0_d 0.01433f
+C457 core.p3 s1_d 0.01433f
+C458 core.p3 s2_d 0.01433f
+C459 core.p3 core.sum.sum3.pb 0.16301f
+C460 core.p3 s3_d 0.08415f
+C461 core.p3 core.pg.pg3.xorn0_1 0.04941f
+C462 core.p3 core.pg.pg3.xorn1_1 0.02076f
+C463 core.p3 core.carry.pg3n0_1 0.17123f
+C464 core.p3 core.carry.gg3n0_1 0.10002f
+C465 core.p3 vdd 1.47659f
+C466 core.p3 gnd 0.48787f
+C467 core.p3 cin 0.04278f
+C468 core.carry.g2 core.carry.g3 0.04288f
+C469 core.carry.g2 core.carry.pbar10 0.04288f
+C470 core.carry.g2 core.carry.gbar10 0.05731f
+C471 core.carry.g2 core.carry.cinbar 0.05721f
+C472 core.carry.g2 core.carry.pbar2 0.02856f
+C473 core.carry.g2 core.carry.pbar32 0.02845f
+C474 core.carry.g2 core.carry.gbar32 0.0793f
+C475 core.carry.g2 core.carry.gg1_p1 0.04299f
+C476 core.carry.g2 core.carry.gg3_p1 0.12483f
+C477 core.carry.g2 core.carry.pg1n0_1 0.02845f
+C478 core.carry.g2 core.carry.gg1n0_1 0.02866f
+C479 core.carry.g2 core.carry.gg3n0_1 0.14326f
+C480 core.carry.g2 vdd 0.50959f
+C481 core.carry.g2 gnd 0.15086f
+C482 core.carry.g2 cin 0.04268f
+C483 core.carry.g3 core.carry.pbar10 0.04288f
+C484 core.carry.g3 core.carry.gbar10 0.05731f
+C485 core.carry.g3 core.carry.cinbar 0.05721f
+C486 core.carry.g3 core.carry.pbar2 0.02856f
+C487 core.carry.g3 core.carry.pbar32 0.02856f
+C488 core.carry.g3 core.carry.gbar32 0.11195f
+C489 core.carry.g3 core.carry.gg1_p1 0.04299f
+C490 core.carry.g3 core.carry.gg3_p1 0.12504f
+C491 core.carry.g3 core.carry.pg1n0_1 0.02845f
+C492 core.carry.g3 core.carry.gg1n0_1 0.02866f
+C493 core.carry.g3 vdd 0.56308f
+C494 core.carry.g3 gnd 0.15086f
+C495 core.carry.g3 cin 0.04278f
+C496 core.carry.pbar10 core.carry.p10 0.1388f
+C497 core.carry.pbar10 core.carry.gbar10 0.11453f
+C498 core.carry.pbar10 core.carry.cinbar 0.11453f
+C499 core.carry.pbar10 core.carry.pbar2 0.1002f
+C500 core.carry.pbar10 core.carry.pbar32 0.08597f
+C501 core.carry.pbar10 core.carry.gbar32 0.08557f
+C502 core.carry.pbar10 core.c1 0.01433f
+C503 core.carry.pbar10 core.c2 0.01423f
+C504 core.carry.pbar10 core.c3 0.10173f
+C505 core.carry.pbar10 core.carry.gg1_p1 0.04299f
+C506 core.carry.pbar10 core.carry.carry3p0_1 0.06298f
+C507 core.carry.pbar10 core.carry.carry3p0_2 0.06298f
+C508 core.carry.pbar10 cout_d 0.10198f
+C509 core.carry.pbar10 core.carry.carry4p0_1 0.06298f
+C510 core.carry.pbar10 core.carry.carry4p0_2 0.06298f
+C511 core.carry.pbar10 core.carry.pg1n0_1 0.04921f
+C512 core.carry.pbar10 core.carry.gg1n0_1 0.02866f
+C513 core.carry.pbar10 core.carry.carry3_n1 0.09944f
+C514 core.carry.pbar10 core.carry.carry4_n1 0.09968f
+C515 core.carry.pbar10 vdd 1.02162f
+C516 core.carry.pbar10 gnd 0.29256f
+C517 core.carry.pbar10 cin 0.07154f
+C518 core.carry.t1 core.carry.p10 0.07144f
+C519 core.carry.t1 core.carry.pbar32 0.07154f
+C520 core.carry.t1 core.carry.gbar32 0.07144f
+C521 core.carry.t1 core.c1 0.05574f
+C522 core.carry.t1 core.carry.t1n0_1 0.04939f
+C523 core.carry.t1 core.carry.carry1n0_1 0.17123f
+C524 core.carry.t1 vdd 0.56148f
+C525 core.carry.t1 gnd 0.17791f
+C526 core.carry.t1 cin 0.15818f
+C527 core.carry.p10 core.carry.t2 0.13856f
+C528 core.carry.p10 core.c1 0.01423f
+C529 core.carry.p10 core.carry.t1n0_1 0.02856f
+C530 core.carry.p10 core.carry.carry1n0_1 0.02845f
+C531 core.carry.p10 core.carry.t2n0_1 0.05925f
+C532 core.carry.p10 vdd 0.46846f
+C533 core.carry.p10 gnd 0.18874f
+C534 core.carry.p10 cin 0.04278f
+C535 core.carry.gbar10 core.carry.t2 0.02856f
+C536 core.carry.gbar10 core.carry.cinbar 0.11453f
+C537 core.carry.gbar10 core.carry.pbar2 0.11453f
+C538 core.carry.gbar10 core.carry.pbar32 0.08587f
+C539 core.carry.gbar10 core.carry.gbar32 0.08567f
+C540 core.carry.gbar10 core.c1 0.01433f
+C541 core.carry.gbar10 core.c2 0.28393f
+C542 core.carry.gbar10 core.c3 0.06967f
+C543 core.carry.gbar10 core.carry.gg1_p1 0.0845f
+C544 core.carry.gbar10 core.carry.carry3p1_1 0.03912f
+C545 core.carry.gbar10 cout_d 0.06967f
+C546 core.carry.gbar10 core.carry.carry4p1_1 0.03912f
+C547 core.carry.gbar10 core.carry.gg1n0_1 0.04941f
+C548 core.carry.gbar10 core.carry.carry2n0_1 0.07119f
+C549 core.carry.gbar10 core.carry.carry3_n1 0.08521f
+C550 core.carry.gbar10 core.carry.carry3_n2 0.10938f
+C551 core.carry.gbar10 core.carry.carry4_n1 0.08545f
+C552 core.carry.gbar10 core.carry.carry4_n2 0.10962f
+C553 core.carry.gbar10 vdd 1.03352f
+C554 core.carry.gbar10 gnd 0.34547f
+C555 core.carry.gbar10 cin 0.05711f
+C556 core.carry.t2 core.carry.gbar32 0.07154f
+C557 core.carry.t2 core.c2 0.05564f
+C558 core.carry.t2 core.carry.t2n0_1 0.02076f
+C559 core.carry.t2 core.carry.carry2n0_1 0.07119f
+C560 core.carry.t2 vdd 0.55311f
+C561 core.carry.t2 gnd 0.16024f
+C562 core.carry.t2 cin 0.09144f
+C563 core.carry.cinbar core.carry.pbar2 0.08577f
+C564 core.carry.cinbar core.carry.pbar32 0.05711f
+C565 core.carry.cinbar core.carry.gbar32 0.05691f
+C566 core.carry.cinbar core.c1 0.01433f
+C567 core.carry.cinbar core.c2 0.01423f
+C568 core.carry.cinbar core.c3 0.25997f
+C569 core.carry.cinbar core.carry.gg1_p1 0.04299f
+C570 core.carry.cinbar core.carry.carry3p0_1 0.06298f
+C571 core.carry.cinbar cout_d 0.26021f
+C572 core.carry.cinbar core.carry.carry4p0_1 0.06298f
+C573 core.carry.cinbar core.carry.pg1n0_1 0.02845f
+C574 core.carry.cinbar core.carry.gg1n0_1 0.02866f
+C575 core.carry.cinbar core.carry.carry3_n1 0.08541f
+C576 core.carry.cinbar core.carry.carry4_n1 0.08565f
+C577 core.carry.cinbar vdd 0.80121f
+C578 core.carry.cinbar gnd 0.2697f
+C579 core.carry.cinbar cin 0.50764f
+C580 core.carry.pbar2 core.carry.pbar32 0.05731f
+C581 core.carry.pbar2 core.carry.gbar32 0.05711f
+C582 core.carry.pbar2 core.c1 0.01433f
+C583 core.carry.pbar2 core.c2 0.01423f
+C584 core.carry.pbar2 core.c3 0.13009f
+C585 core.carry.pbar2 core.carry.gg1_p1 0.04299f
+C586 core.carry.pbar2 core.carry.carry3p0_2 0.06298f
+C587 core.carry.pbar2 core.carry.carry3p1_1 0.03912f
+C588 core.carry.pbar2 core.carry.pg1n0_1 0.02845f
+C589 core.carry.pbar2 core.carry.gg1n0_1 0.02866f
+C590 core.carry.pbar2 core.carry.carry3_n1 0.17072f
+C591 core.carry.pbar2 core.carry.carry3_n2 0.1235f
+C592 core.carry.pbar2 vdd 0.70784f
+C593 core.carry.pbar2 gnd 0.21793f
+C594 core.carry.pbar2 cin 0.01423f
+C595 core.carry.pbar32 core.carry.gbar32 0.05711f
+C596 core.carry.pbar32 core.c1 0.01433f
+C597 core.carry.pbar32 core.c2 0.01423f
+C598 core.carry.pbar32 core.c3 0.01423f
+C599 core.carry.pbar32 core.carry.gg3_p1 0.04278f
+C600 core.carry.pbar32 cout_d 0.13033f
+C601 core.carry.pbar32 core.carry.carry4p0_2 0.06298f
+C602 core.carry.pbar32 core.carry.carry4p1_1 0.03912f
+C603 core.carry.pbar32 core.carry.pg3n0_1 0.04931f
+C604 core.carry.pbar32 core.carry.gg3n0_1 0.02856f
+C605 core.carry.pbar32 core.carry.t1n0_1 0.02866f
+C606 core.carry.pbar32 core.carry.carry1n0_1 0.02856f
+C607 core.carry.pbar32 core.carry.carry4_n1 0.17121f
+C608 core.carry.pbar32 core.carry.carry4_n2 0.12375f
+C609 core.carry.pbar32 vdd 0.85879f
+C610 core.carry.pbar32 gnd 0.25912f
+C611 core.carry.pbar32 cin 0.04288f
+C612 core.carry.gbar32 core.c1 0.01423f
+C613 core.carry.gbar32 core.c2 0.01423f
+C614 core.carry.gbar32 core.c3 0.01423f
+C615 core.carry.gbar32 core.carry.gg3_p1 0.08429f
+C616 core.carry.gbar32 core.carry.carry3p0_1 0.02845f
+C617 core.carry.gbar32 core.carry.carry3p0_2 0.02845f
+C618 core.carry.gbar32 cout_d 0.05564f
+C619 core.carry.gbar32 core.carry.carry4p0_1 0.02845f
+C620 core.carry.gbar32 core.carry.carry4p0_2 0.02845f
+C621 core.carry.gbar32 core.carry.gg3n0_1 0.04927f
+C622 core.carry.gbar32 core.carry.t1n0_1 0.02856f
+C623 core.carry.gbar32 core.carry.carry1n0_1 0.02845f
+C624 core.carry.gbar32 core.carry.carry3_n2 0.04268f
+C625 core.carry.gbar32 core.carry.carry4_n2 0.12594f
+C626 core.carry.gbar32 vdd 0.59573f
+C627 core.carry.gbar32 gnd 0.30045f
+C628 core.carry.gbar32 cin 0.05701f
+C629 core.sum.sum0.cb core.sum.sum0.pb 0.11989f
+C630 core.sum.sum0.cb s0_d 0.1629f
+C631 core.sum.sum0.cb vdd 0.40781f
+C632 core.sum.sum0.cb gnd 0.20556f
+C633 core.sum.sum0.cb cin 0.20109f
+C634 core.c1 core.sum.sum1.cb 0.20109f
+C635 core.c1 core.c2 0.01433f
+C636 core.c1 core.c3 0.01433f
+C637 core.c1 cout_d 0.01433f
+C638 core.c1 s0_d 0.01433f
+C639 core.c1 core.sum.sum1.pb 0.09783f
+C640 core.c1 s1_d 0.1292f
+C641 core.c1 core.carry.carry1n0_1 0.04921f
+C642 core.c1 vdd 0.83946f
+C643 core.c1 gnd 0.30855f
+C644 core.c1 cin 0.02866f
+C645 core.sum.sum1.cb core.sum.sum1.pb 0.11989f
+C646 core.sum.sum1.cb s1_d 0.1629f
+C647 core.sum.sum1.cb vdd 0.40781f
+C648 core.sum.sum1.cb gnd 0.20556f
+C649 core.c2 core.sum.sum2.cb 0.20109f
+C650 core.c2 core.c3 0.01433f
+C651 core.c2 cout_d 0.01433f
+C652 core.c2 s0_d 0.01433f
+C653 core.c2 s1_d 0.01433f
+C654 core.c2 core.sum.sum2.pb 0.09783f
+C655 core.c2 s2_d 0.1292f
+C656 core.c2 core.carry.carry2n0_1 0.04921f
+C657 core.c2 vdd 0.83593f
+C658 core.c2 gnd 0.26782f
+C659 core.c2 cin 0.01433f
+C660 core.sum.sum2.cb core.sum.sum2.pb 0.11989f
+C661 core.sum.sum2.cb s2_d 0.1629f
+C662 core.sum.sum2.cb vdd 0.40781f
+C663 core.sum.sum2.cb gnd 0.20556f
+C664 core.c3 core.sum.sum3.cb 0.20109f
+C665 core.c3 core.carry.carry3p0_1 0.04921f
+C666 core.c3 core.carry.carry3p0_2 0.02845f
+C667 core.c3 core.carry.carry3p1_1 0.04921f
+C668 core.c3 cout_d 0.01433f
+C669 core.c3 s0_d 0.01433f
+C670 core.c3 s1_d 0.01433f
+C671 core.c3 s2_d 0.01433f
+C672 core.c3 core.sum.sum3.pb 0.09783f
+C673 core.c3 s3_d 0.1292f
+C674 core.c3 core.carry.carry3_n1 0.1334f
+C675 core.c3 core.carry.carry3_n2 0.04268f
+C676 core.c3 vdd 1.00865f
+C677 core.c3 gnd 0.33283f
+C678 core.c3 cin 0.01433f
+C679 core.sum.sum3.cb core.sum.sum3.pb 0.11989f
+C680 core.sum.sum3.cb s3_d 0.1629f
+C681 core.sum.sum3.cb vdd 0.40781f
+C682 core.sum.sum3.cb gnd 0.20556f
+C683 a_132_6# a_170_6# 0.07402f
+C684 a_132_6# a_94_6# 0.00852f
+C685 a_132_6# vdd 0.29866f
+C686 a_132_6# gnd 0.18052f
+C687 a_132_6# clk 0.15112f
+C688 a_170_6# a_258_6# 0.01232f
+C689 a_170_6# a_305_6# 0.00498f
+C690 a_170_6# a_94_6# 0.03053f
+C691 a_170_6# a_410_6# 0.01043f
+C692 a_170_6# a_220_38# 0.00314f
+C693 a_170_6# a_220_6# 0.01977f
+C694 a_170_6# a_372_6# 0.03343f
+C695 a_170_6# vdd 0.36694f
+C696 a_170_6# gnd 0.36392f
+C697 a_170_6# a0 0
+C698 a_258_6# a_305_6# 0.30519f
+C699 a_258_6# a_94_6# 0.01859f
+C700 a_258_6# a_220_38# 0.12261f
+C701 a_258_6# a_220_6# 0.10889f
+C702 a_258_6# vdd 0.42122f
+C703 a_258_6# gnd 0.20055f
+C704 a_305_6# a_94_6# 0.01556f
+C705 a_305_6# a_372_38# 0.00589f
+C706 a_305_6# a_372_6# 0.06081f
+C707 a_305_6# vdd 0.44724f
+C708 a_305_6# gnd 0.32074f
+C709 a_94_6# a_410_6# 0.01775f
+C710 a_94_6# a_372_38# 0.00223f
+C711 a_94_6# a_220_6# 0.09611f
+C712 a_94_6# a_372_6# 0.08299f
+C713 a_94_6# vdd 0.32362f
+C714 a_94_6# gnd 0.33166f
+C715 a_94_6# clk 0.13046f
+C716 a_94_6# a0 0.00757f
+C717 a_410_6# a_372_38# 0.10376f
+C718 a_410_6# a_372_6# 0.12606f
+C719 a_410_6# vdd 0.3694f
+C720 a_410_6# gnd 0.20055f
+C721 a_220_38# a_220_6# 0.0816f
+C722 a_220_38# vdd 0.19318f
+C723 a_220_38# a0 0.03807f
+C724 a_372_38# a_372_6# 0
+C725 a_372_38# vdd 0.22002f
+C726 a_663_6# a_701_6# 0.07402f
+C727 a_663_6# a_625_6# 0.00852f
+C728 a_663_6# vdd 0.29866f
+C729 a_663_6# gnd 0.18052f
+C730 a_663_6# clk 0.15112f
+C731 a_701_6# a_789_6# 0.01232f
+C732 a_701_6# a_836_6# 0.00498f
+C733 a_701_6# a_625_6# 0.03053f
+C734 a_701_6# a_941_6# 0.01043f
+C735 a_701_6# a_751_38# 0.00314f
+C736 a_701_6# a_751_6# 0.01977f
+C737 a_701_6# a_903_6# 0.03343f
+C738 a_701_6# vdd 0.36694f
+C739 a_701_6# gnd 0.36392f
+C740 a_701_6# a1 0
+C741 a_789_6# a_836_6# 0.30519f
+C742 a_789_6# a_625_6# 0.01859f
+C743 a_789_6# a_751_38# 0.12261f
+C744 a_789_6# a_751_6# 0.10889f
+C745 a_789_6# vdd 0.42122f
+C746 a_789_6# gnd 0.20055f
+C747 a_836_6# a_625_6# 0.01556f
+C748 a_836_6# a_903_38# 0.00589f
+C749 a_836_6# a_903_6# 0.06081f
+C750 a_836_6# vdd 0.44724f
+C751 a_836_6# gnd 0.32074f
+C752 a_625_6# a_941_6# 0.01775f
+C753 a_625_6# a_903_38# 0.00223f
+C754 a_625_6# a_751_6# 0.09611f
+C755 a_625_6# a_903_6# 0.08299f
+C756 a_625_6# vdd 0.32362f
+C757 a_625_6# gnd 0.33166f
+C758 a_625_6# clk 0.13046f
+C759 a_625_6# a1 0.00757f
+C760 a_941_6# a_903_38# 0.10376f
+C761 a_941_6# a_903_6# 0.12606f
+C762 a_941_6# vdd 0.3694f
+C763 a_941_6# gnd 0.20055f
+C764 a_751_38# a_751_6# 0.0816f
+C765 a_751_38# vdd 0.19318f
+C766 a_751_38# a1 0.03807f
+C767 a_903_38# a_903_6# 0
+C768 a_903_38# vdd 0.22002f
+C769 a_1194_6# a_1232_6# 0.07402f
+C770 a_1194_6# a_1156_6# 0.00852f
+C771 a_1194_6# vdd 0.29866f
+C772 a_1194_6# gnd 0.18052f
+C773 a_1194_6# clk 0.15112f
+C774 a_1232_6# a_1320_6# 0.01232f
+C775 a_1232_6# a_1367_6# 0.00498f
+C776 a_1232_6# a_1156_6# 0.03053f
+C777 a_1232_6# a_1472_6# 0.01043f
+C778 a_1232_6# a_1282_38# 0.00314f
+C779 a_1232_6# a_1282_6# 0.01977f
+C780 a_1232_6# a_1434_6# 0.03343f
+C781 a_1232_6# vdd 0.36694f
+C782 a_1232_6# gnd 0.36392f
+C783 a_1232_6# a2 0
+C784 a_1320_6# a_1367_6# 0.30519f
+C785 a_1320_6# a_1156_6# 0.01859f
+C786 a_1320_6# a_1282_38# 0.12261f
+C787 a_1320_6# a_1282_6# 0.10889f
+C788 a_1320_6# vdd 0.42122f
+C789 a_1320_6# gnd 0.20055f
+C790 a_1367_6# a_1156_6# 0.01556f
+C791 a_1367_6# a_1434_38# 0.00589f
+C792 a_1367_6# a_1434_6# 0.06081f
+C793 a_1367_6# vdd 0.44724f
+C794 a_1367_6# gnd 0.32074f
+C795 a_1156_6# a_1472_6# 0.01775f
+C796 a_1156_6# a_1434_38# 0.00223f
+C797 a_1156_6# a_1282_6# 0.09611f
+C798 a_1156_6# a_1434_6# 0.08299f
+C799 a_1156_6# vdd 0.32362f
+C800 a_1156_6# gnd 0.33166f
+C801 a_1156_6# clk 0.13046f
+C802 a_1156_6# a2 0.00757f
+C803 a_1472_6# a_1434_38# 0.10376f
+C804 a_1472_6# a_1434_6# 0.12606f
+C805 a_1472_6# vdd 0.3694f
+C806 a_1472_6# gnd 0.20055f
+C807 a_1282_38# a_1282_6# 0.0816f
+C808 a_1282_38# vdd 0.19318f
+C809 a_1282_38# a2 0.03807f
+C810 a_1434_38# a_1434_6# 0
+C811 a_1434_38# vdd 0.22002f
+C812 a_1725_6# a_1763_6# 0.07402f
+C813 a_1725_6# a_1687_6# 0.00852f
+C814 a_1725_6# vdd 0.29866f
+C815 a_1725_6# gnd 0.18052f
+C816 a_1725_6# clk 0.15112f
+C817 a_1763_6# a_1851_6# 0.01232f
+C818 a_1763_6# a_1898_6# 0.00498f
+C819 a_1763_6# a_1687_6# 0.03053f
+C820 a_1763_6# a_2003_6# 0.01043f
+C821 a_1763_6# a_1813_38# 0.00314f
+C822 a_1763_6# a_1813_6# 0.01977f
+C823 a_1763_6# a_1965_6# 0.03343f
+C824 a_1763_6# vdd 0.36694f
+C825 a_1763_6# gnd 0.36392f
+C826 a_1763_6# a3 0
+C827 a_1851_6# a_1898_6# 0.30519f
+C828 a_1851_6# a_1687_6# 0.01859f
+C829 a_1851_6# a_1813_38# 0.12261f
+C830 a_1851_6# a_1813_6# 0.10889f
+C831 a_1851_6# vdd 0.42122f
+C832 a_1851_6# gnd 0.20055f
+C833 a_1898_6# a_1687_6# 0.01556f
+C834 a_1898_6# a_1965_38# 0.00589f
+C835 a_1898_6# a_1965_6# 0.06081f
+C836 a_1898_6# vdd 0.44724f
+C837 a_1898_6# gnd 0.32074f
+C838 a_1687_6# a_2003_6# 0.01775f
+C839 a_1687_6# a_1965_38# 0.00223f
+C840 a_1687_6# a_1813_6# 0.09611f
+C841 a_1687_6# a_1965_6# 0.08299f
+C842 a_1687_6# vdd 0.32362f
+C843 a_1687_6# gnd 0.33166f
+C844 a_1687_6# clk 0.13046f
+C845 a_1687_6# a3 0.00757f
+C846 a_2003_6# a_1965_38# 0.10376f
+C847 a_2003_6# a_1965_6# 0.12606f
+C848 a_2003_6# vdd 0.3694f
+C849 a_2003_6# gnd 0.20055f
+C850 a_1813_38# a_1813_6# 0.0816f
+C851 a_1813_38# vdd 0.19318f
+C852 a_1813_38# a3 0.03807f
+C853 a_1965_38# a_1965_6# 0
+C854 a_1965_38# vdd 0.22002f
+C855 a_2256_6# a_2294_6# 0.07402f
+C856 a_2256_6# a_2218_6# 0.00852f
+C857 a_2256_6# vdd 0.29866f
+C858 a_2256_6# gnd 0.18052f
+C859 a_2256_6# clk 0.15112f
+C860 a_2294_6# a_2382_6# 0.01232f
+C861 a_2294_6# a_2429_6# 0.00498f
+C862 a_2294_6# a_2218_6# 0.03053f
+C863 a_2294_6# a_2534_6# 0.01043f
+C864 a_2294_6# a_2344_38# 0.00314f
+C865 a_2294_6# a_2344_6# 0.01977f
+C866 a_2294_6# a_2496_6# 0.03343f
+C867 a_2294_6# vdd 0.36694f
+C868 a_2294_6# gnd 0.36392f
+C869 a_2294_6# b0 0
+C870 a_2382_6# a_2429_6# 0.30519f
+C871 a_2382_6# a_2218_6# 0.01859f
+C872 a_2382_6# a_2344_38# 0.12261f
+C873 a_2382_6# a_2344_6# 0.10889f
+C874 a_2382_6# vdd 0.42122f
+C875 a_2382_6# gnd 0.20055f
+C876 a_2429_6# a_2218_6# 0.01556f
+C877 a_2429_6# a_2496_38# 0.00589f
+C878 a_2429_6# a_2496_6# 0.06081f
+C879 a_2429_6# vdd 0.44724f
+C880 a_2429_6# gnd 0.32074f
+C881 a_2218_6# a_2534_6# 0.01775f
+C882 a_2218_6# a_2496_38# 0.00223f
+C883 a_2218_6# a_2344_6# 0.09611f
+C884 a_2218_6# a_2496_6# 0.08299f
+C885 a_2218_6# vdd 0.32362f
+C886 a_2218_6# gnd 0.33166f
+C887 a_2218_6# clk 0.13046f
+C888 a_2218_6# b0 0.00757f
+C889 a_2534_6# a_2496_38# 0.10376f
+C890 a_2534_6# a_2496_6# 0.12606f
+C891 a_2534_6# vdd 0.3694f
+C892 a_2534_6# gnd 0.20055f
+C893 a_2344_38# a_2344_6# 0.0816f
+C894 a_2344_38# vdd 0.19318f
+C895 a_2344_38# b0 0.03807f
+C896 a_2496_38# a_2496_6# 0
+C897 a_2496_38# vdd 0.22002f
+C898 a_2787_6# a_2825_6# 0.07402f
+C899 a_2787_6# a_2749_6# 0.00852f
+C900 a_2787_6# vdd 0.29866f
+C901 a_2787_6# gnd 0.18052f
+C902 a_2787_6# clk 0.15112f
+C903 a_2825_6# a_2913_6# 0.01232f
+C904 a_2825_6# a_2960_6# 0.00498f
+C905 a_2825_6# a_2749_6# 0.03053f
+C906 a_2825_6# a_3065_6# 0.01043f
+C907 a_2825_6# a_2875_38# 0.00314f
+C908 a_2825_6# a_2875_6# 0.01977f
+C909 a_2825_6# a_3027_6# 0.03343f
+C910 a_2825_6# vdd 0.36694f
+C911 a_2825_6# gnd 0.36392f
+C912 a_2825_6# b1 0
+C913 a_2913_6# a_2960_6# 0.30519f
+C914 a_2913_6# a_2749_6# 0.01859f
+C915 a_2913_6# a_2875_38# 0.12261f
+C916 a_2913_6# a_2875_6# 0.10889f
+C917 a_2913_6# vdd 0.42122f
+C918 a_2913_6# gnd 0.20055f
+C919 a_2960_6# a_2749_6# 0.01556f
+C920 a_2960_6# a_3027_38# 0.00589f
+C921 a_2960_6# a_3027_6# 0.06081f
+C922 a_2960_6# vdd 0.44724f
+C923 a_2960_6# gnd 0.32074f
+C924 a_2749_6# a_3065_6# 0.01775f
+C925 a_2749_6# a_3027_38# 0.00223f
+C926 a_2749_6# a_2875_6# 0.09611f
+C927 a_2749_6# a_3027_6# 0.08299f
+C928 a_2749_6# vdd 0.32362f
+C929 a_2749_6# gnd 0.33166f
+C930 a_2749_6# clk 0.13046f
+C931 a_2749_6# b1 0.00757f
+C932 a_3065_6# a_3027_38# 0.10376f
+C933 a_3065_6# a_3027_6# 0.12606f
+C934 a_3065_6# vdd 0.3694f
+C935 a_3065_6# gnd 0.20055f
+C936 a_2875_38# a_2875_6# 0.0816f
+C937 a_2875_38# vdd 0.19318f
+C938 a_2875_38# b1 0.03807f
+C939 a_3027_38# a_3027_6# 0
+C940 a_3027_38# vdd 0.22002f
+C941 a_3318_6# a_3356_6# 0.07402f
+C942 a_3318_6# a_3280_6# 0.00852f
+C943 a_3318_6# vdd 0.29866f
+C944 a_3318_6# gnd 0.18052f
+C945 a_3318_6# clk 0.15112f
+C946 a_3356_6# a_3444_6# 0.01232f
+C947 a_3356_6# a_3491_6# 0.00498f
+C948 a_3356_6# a_3280_6# 0.03053f
+C949 a_3356_6# a_3596_6# 0.01043f
+C950 a_3356_6# a_3406_38# 0.00314f
+C951 a_3356_6# a_3406_6# 0.01977f
+C952 a_3356_6# a_3558_6# 0.03343f
+C953 a_3356_6# vdd 0.36694f
+C954 a_3356_6# gnd 0.36392f
+C955 a_3356_6# b2 0
+C956 a_3444_6# a_3491_6# 0.30519f
+C957 a_3444_6# a_3280_6# 0.01859f
+C958 a_3444_6# a_3406_38# 0.12261f
+C959 a_3444_6# a_3406_6# 0.10889f
+C960 a_3444_6# vdd 0.42122f
+C961 a_3444_6# gnd 0.20055f
+C962 a_3491_6# a_3280_6# 0.01556f
+C963 a_3491_6# a_3558_38# 0.00589f
+C964 a_3491_6# a_3558_6# 0.06081f
+C965 a_3491_6# vdd 0.44724f
+C966 a_3491_6# gnd 0.32074f
+C967 a_3280_6# a_3596_6# 0.01775f
+C968 a_3280_6# a_3558_38# 0.00223f
+C969 a_3280_6# a_3406_6# 0.09611f
+C970 a_3280_6# a_3558_6# 0.08299f
+C971 a_3280_6# vdd 0.32362f
+C972 a_3280_6# gnd 0.33166f
+C973 a_3280_6# clk 0.13046f
+C974 a_3280_6# b2 0.00757f
+C975 a_3596_6# a_3558_38# 0.10376f
+C976 a_3596_6# a_3558_6# 0.12606f
+C977 a_3596_6# vdd 0.3694f
+C978 a_3596_6# gnd 0.20055f
+C979 a_3406_38# a_3406_6# 0.0816f
+C980 a_3406_38# vdd 0.19318f
+C981 a_3406_38# b2 0.03807f
+C982 a_3558_38# a_3558_6# 0
+C983 a_3558_38# vdd 0.22002f
+C984 a_3849_6# a_3887_6# 0.07402f
+C985 a_3849_6# a_3811_6# 0.00852f
+C986 a_3849_6# vdd 0.29866f
+C987 a_3849_6# gnd 0.18052f
+C988 a_3849_6# clk 0.15112f
+C989 a_3887_6# a_3975_6# 0.01232f
+C990 a_3887_6# a_4022_6# 0.00498f
+C991 a_3887_6# a_3811_6# 0.03053f
+C992 a_3887_6# a_4127_6# 0.01043f
+C993 a_3887_6# a_3937_38# 0.00314f
+C994 a_3887_6# a_3937_6# 0.01977f
+C995 a_3887_6# a_4089_6# 0.03343f
+C996 a_3887_6# vdd 0.36694f
+C997 a_3887_6# gnd 0.36392f
+C998 a_3887_6# b3 0
+C999 a_3975_6# a_4022_6# 0.30519f
+C1000 a_3975_6# a_3811_6# 0.01859f
+C1001 a_3975_6# a_3937_38# 0.12261f
+C1002 a_3975_6# a_3937_6# 0.10889f
+C1003 a_3975_6# vdd 0.42122f
+C1004 a_3975_6# gnd 0.20055f
+C1005 a_4022_6# a_3811_6# 0.01556f
+C1006 a_4022_6# a_4089_38# 0.00589f
+C1007 a_4022_6# a_4089_6# 0.06081f
+C1008 a_4022_6# vdd 0.44724f
+C1009 a_4022_6# gnd 0.32074f
+C1010 a_3811_6# a_4127_6# 0.01775f
+C1011 a_3811_6# a_4089_38# 0.00223f
+C1012 a_3811_6# a_3937_6# 0.09611f
+C1013 a_3811_6# a_4089_6# 0.08299f
+C1014 a_3811_6# vdd 0.32362f
+C1015 a_3811_6# gnd 0.33166f
+C1016 a_3811_6# clk 0.13046f
+C1017 a_3811_6# b3 0.00757f
+C1018 a_4127_6# a_4089_38# 0.10376f
+C1019 a_4127_6# a_4089_6# 0.12606f
+C1020 a_4127_6# vdd 0.3694f
+C1021 a_4127_6# gnd 0.20055f
+C1022 a_3937_38# a_3937_6# 0.0816f
+C1023 a_3937_38# vdd 0.19318f
+C1024 a_3937_38# b3 0.03807f
+C1025 a_4089_38# a_4089_6# 0
+C1026 a_4089_38# vdd 0.22002f
+C1027 core.pg.pg0.xorp0_1 vdd 0.33732f
+C1028 core.pg.pg0.xorp1_1 vdd 0.33732f
+C1029 core.pg.pg1.xorp0_1 vdd 0.33361f
+C1030 core.pg.pg1.xorp1_1 vdd 0.33361f
+C1031 core.pg.pg2.xorp0_1 vdd 0.33361f
+C1032 core.pg.pg2.xorp1_1 vdd 0.33361f
+C1033 core.pg.pg3.xorp0_1 vdd 0.33361f
+C1034 core.pg.pg3.xorp1_1 vdd 0.33361f
+C1035 core.carry.gg1_p1 vdd 0.23106f
+C1036 core.carry.gg1_p1 cin 0.04278f
+C1037 core.carry.gg3_p1 vdd 0.25969f
+C1038 core.carry.gg3_p1 gnd 0
+C1039 core.carry.gg3_p1 cin 0.04278f
+C1040 core.carry.carry3p0_1 core.carry.carry3p0_2 0.02076f
+C1041 core.carry.carry3p0_1 core.carry.carry3_n1 0.02845f
+C1042 core.carry.carry3p0_1 vdd 0.14262f
+C1043 core.carry.carry3p0_2 core.carry.carry3_n1 0.02845f
+C1044 core.carry.carry3p0_2 vdd 0.16338f
+C1045 core.carry.carry3p1_1 vdd 0.16338f
+C1046 cout_d core.carry.carry4p0_1 0.04921f
+C1047 cout_d core.carry.carry4p0_2 0.02845f
+C1048 cout_d core.carry.carry4p1_1 0.04921f
+C1049 cout_d core.carry.carry4_n1 0.13333f
+C1050 cout_d core.carry.carry4_n2 0.04268f
+C1051 cout_d a_15800_6# 0
+C1052 cout_d a_15724_6# 0.00757f
+C1053 cout_d a_15850_38# 0.03807f
+C1054 cout_d a_15850_6# 0.03165f
+C1055 cout_d vdd 0.80997f
+C1056 cout_d gnd 0.43136f
+C1057 cout_d vddl 0.03692f
+C1058 cout_d cin 0.01433f
+C1059 cout_d clk 0.01433f
+C1060 cout_d s0 0.01433f
+C1061 cout_d s1 0.01433f
+C1062 cout_d s2 0.01433f
+C1063 cout_d s3 0.01433f
+C1064 core.carry.carry4p0_1 core.carry.carry4p0_2 0.02076f
+C1065 core.carry.carry4p0_1 core.carry.carry4_n1 0.02845f
+C1066 core.carry.carry4p0_1 vdd 0.15469f
+C1067 core.carry.carry4p0_2 core.carry.carry4_n1 0.02845f
+C1068 core.carry.carry4p0_2 vdd 0.17544f
+C1069 core.carry.carry4p1_1 vdd 0.17544f
+C1070 core.sum.sum0.pb s0_d 0.06992f
+C1071 core.sum.sum0.pb vdd 0.33096f
+C1072 core.sum.sum0.pb gnd 0.2124f
+C1073 core.sum.sum0.pb cin 0.09783f
+C1074 s0_d s1_d 0.01433f
+C1075 s0_d s2_d 0.01433f
+C1076 s0_d s3_d 0.01433f
+C1077 s0_d a_13340_6# 0
+C1078 s0_d a_13264_6# 0.00757f
+C1079 s0_d a_13390_38# 0.03807f
+C1080 s0_d a_13390_6# 0.03165f
+C1081 s0_d vdd 0.62564f
+C1082 s0_d gnd 0.31018f
+C1083 s0_d cin 0.1292f
+C1084 s0_d clk 0.01433f
+C1085 core.sum.sum1.pb s1_d 0.06992f
+C1086 core.sum.sum1.pb vdd 0.33096f
+C1087 core.sum.sum1.pb gnd 0.2124f
+C1088 s1_d s2_d 0.01433f
+C1089 s1_d s3_d 0.01433f
+C1090 s1_d a_13955_6# 0
+C1091 s1_d a_13879_6# 0.00757f
+C1092 s1_d a_14005_38# 0.03807f
+C1093 s1_d a_14005_6# 0.03165f
+C1094 s1_d vdd 0.65671f
+C1095 s1_d gnd 0.34105f
+C1096 s1_d vddl 0.03692f
+C1097 s1_d clk 0.02866f
+C1098 s1_d s0 0.01433f
+C1099 core.sum.sum2.pb s2_d 0.06992f
+C1100 core.sum.sum2.pb vdd 0.33096f
+C1101 core.sum.sum2.pb gnd 0.2124f
+C1102 s2_d s3_d 0.01433f
+C1103 s2_d a_14570_6# 0
+C1104 s2_d a_14494_6# 0.00757f
+C1105 s2_d a_14620_38# 0.03807f
+C1106 s2_d a_14620_6# 0.03165f
+C1107 s2_d vdd 0.65671f
+C1108 s2_d gnd 0.34105f
+C1109 s2_d vddl 0.03692f
+C1110 s2_d clk 0.02866f
+C1111 s2_d s0 0.01433f
+C1112 s2_d s1 0.01433f
+C1113 core.sum.sum3.pb s3_d 0.06992f
+C1114 core.sum.sum3.pb vdd 0.33096f
+C1115 core.sum.sum3.pb gnd 0.2124f
+C1116 s3_d a_15185_6# 0
+C1117 s3_d a_15109_6# 0.00757f
+C1118 s3_d a_15235_38# 0.03807f
+C1119 s3_d a_15235_6# 0.03165f
+C1120 s3_d vdd 0.63412f
+C1121 s3_d gnd 0.31845f
+C1122 s3_d vddl 0.03692f
+C1123 s3_d clk 0.02866f
+C1124 s3_d s0 0.01433f
+C1125 s3_d s1 0.01433f
+C1126 s3_d s2 0.01433f
+C1127 a_13302_6# a_13340_6# 0.07402f
+C1128 a_13302_6# a_13264_6# 0.00852f
+C1129 a_13302_6# vdd 0.29866f
+C1130 a_13302_6# gnd 0.18052f
+C1131 a_13302_6# clk 0.15112f
+C1132 a_13340_6# a_13428_6# 0.01232f
+C1133 a_13340_6# a_13475_6# 0.00498f
+C1134 a_13340_6# a_13264_6# 0.03053f
+C1135 a_13340_6# a_13580_6# 0.01043f
+C1136 a_13340_6# a_13390_38# 0.00314f
+C1137 a_13340_6# a_13390_6# 0.01977f
+C1138 a_13340_6# a_13542_6# 0.03343f
+C1139 a_13340_6# vdd 0.36694f
+C1140 a_13340_6# gnd 0.36392f
+C1141 a_13428_6# a_13475_6# 0.30519f
+C1142 a_13428_6# a_13264_6# 0.01859f
+C1143 a_13428_6# a_13390_38# 0.12261f
+C1144 a_13428_6# a_13390_6# 0.10889f
+C1145 a_13428_6# vdd 0.42122f
+C1146 a_13428_6# gnd 0.20055f
+C1147 a_13475_6# a_13264_6# 0.01556f
+C1148 a_13475_6# a_13542_38# 0.00589f
+C1149 a_13475_6# a_13542_6# 0.06081f
+C1150 a_13475_6# vdd 0.44724f
+C1151 a_13475_6# gnd 0.32074f
+C1152 a_13264_6# a_13580_6# 0.01775f
+C1153 a_13264_6# a_13542_38# 0.00223f
+C1154 a_13264_6# a_13390_6# 0.09611f
+C1155 a_13264_6# a_13542_6# 0.08299f
+C1156 a_13264_6# vdd 0.32362f
+C1157 a_13264_6# gnd 0.33166f
+C1158 a_13264_6# clk 0.13046f
+C1159 a_13580_6# a_13542_38# 0.10376f
+C1160 a_13580_6# a_13542_6# 0.12606f
+C1161 a_13580_6# vdd 0.3694f
+C1162 a_13580_6# gnd 0.20055f
+C1163 a_13580_6# s0 0.28231f
+C1164 a_220_6# vdd 0.01959f
+C1165 a_220_6# gnd 0.17212f
+C1166 a_220_6# a0 0.03165f
+C1167 a_372_6# vdd 0.02021f
+C1168 a_372_6# gnd 0.17211f
+C1169 a_751_6# vdd 0.01959f
+C1170 a_751_6# gnd 0.17212f
+C1171 a_751_6# a1 0.03165f
+C1172 a_903_6# vdd 0.02021f
+C1173 a_903_6# gnd 0.17211f
+C1174 a_1282_6# vdd 0.01959f
+C1175 a_1282_6# gnd 0.17212f
+C1176 a_1282_6# a2 0.03165f
+C1177 a_1434_6# vdd 0.02021f
+C1178 a_1434_6# gnd 0.17211f
+C1179 a_1813_6# vdd 0.01959f
+C1180 a_1813_6# gnd 0.17212f
+C1181 a_1813_6# a3 0.03165f
+C1182 a_1965_6# vdd 0.02021f
+C1183 a_1965_6# gnd 0.17211f
+C1184 a_2344_6# vdd 0.01959f
+C1185 a_2344_6# gnd 0.17212f
+C1186 a_2344_6# b0 0.03165f
+C1187 a_2496_6# vdd 0.02021f
+C1188 a_2496_6# gnd 0.17211f
+C1189 a_2875_6# vdd 0.01959f
+C1190 a_2875_6# gnd 0.17212f
+C1191 a_2875_6# b1 0.03165f
+C1192 a_3027_6# vdd 0.02021f
+C1193 a_3027_6# gnd 0.17211f
+C1194 a_3406_6# vdd 0.01959f
+C1195 a_3406_6# gnd 0.17212f
+C1196 a_3406_6# b2 0.03165f
+C1197 a_3558_6# vdd 0.02021f
+C1198 a_3558_6# gnd 0.17211f
+C1199 a_3937_6# vdd 0.01959f
+C1200 a_3937_6# gnd 0.17212f
+C1201 a_3937_6# b3 0.03165f
+C1202 a_4089_6# vdd 0.02021f
+C1203 a_4089_6# gnd 0.17211f
+C1204 core.pg.pg0.genn0_1 vdd 0.15552f
+C1205 core.pg.pg0.genn0_1 gnd 0.20105f
+C1206 core.pg.pg0.xorn0_1 vdd 0.15552f
+C1207 core.pg.pg0.xorn0_1 gnd 0.15722f
+C1208 core.pg.pg0.xorn1_1 vdd 0.15552f
+C1209 core.pg.pg0.xorn1_1 gnd 0.10103f
+C1210 core.pg.pg1.genn0_1 vdd 0.15552f
+C1211 core.pg.pg1.genn0_1 gnd 0.18974f
+C1212 core.pg.pg1.xorn0_1 vdd 0.15552f
+C1213 core.pg.pg1.xorn0_1 gnd 0.10586f
+C1214 core.pg.pg1.xorn1_1 vdd 0.15552f
+C1215 core.pg.pg1.xorn1_1 gnd 0.10103f
+C1216 core.pg.pg2.genn0_1 vdd 0.15552f
+C1217 core.pg.pg2.genn0_1 gnd 0.18974f
+C1218 core.pg.pg2.xorn0_1 vdd 0.15552f
+C1219 core.pg.pg2.xorn0_1 gnd 0.10586f
+C1220 core.pg.pg2.xorn1_1 vdd 0.15552f
+C1221 core.pg.pg2.xorn1_1 gnd 0.10103f
+C1222 core.pg.pg3.genn0_1 vdd 0.15552f
+C1223 core.pg.pg3.genn0_1 gnd 0.18974f
+C1224 core.pg.pg3.xorn0_1 vdd 0.15552f
+C1225 core.pg.pg3.xorn0_1 gnd 0.10586f
+C1226 core.pg.pg3.xorn1_1 vdd 0.15552f
+C1227 core.pg.pg3.xorn1_1 gnd 0.10103f
+C1228 core.carry.pg1n0_1 vdd 0.15552f
+C1229 core.carry.pg1n0_1 gnd 0.10566f
+C1230 core.carry.pg1n0_1 cin 0.02845f
+C1231 core.carry.gg1n0_1 vdd 0.15552f
+C1232 core.carry.gg1n0_1 gnd 0.10566f
+C1233 core.carry.gg1n0_1 cin 0.02856f
+C1234 core.carry.pg3n0_1 vdd 0.15552f
+C1235 core.carry.pg3n0_1 gnd 0.18974f
+C1236 core.carry.pg3n0_1 cin 0.02856f
+C1237 core.carry.gg3n0_1 vdd 0.15552f
+C1238 core.carry.gg3n0_1 gnd 0.2124f
+C1239 core.carry.gg3n0_1 cin 0.02856f
+C1240 core.carry.t1n0_1 vdd 0.15552f
+C1241 core.carry.t1n0_1 gnd 0.2086f
+C1242 core.carry.t1n0_1 cin 0.14761f
+C1243 core.carry.carry1n0_1 vdd 0.15552f
+C1244 core.carry.carry1n0_1 gnd 0.18955f
+C1245 core.carry.carry1n0_1 cin 0.02856f
+C1246 core.carry.t2n0_1 vdd 0.15552f
+C1247 core.carry.t2n0_1 gnd 0.18955f
+C1248 core.carry.t2n0_1 cin 0.05925f
+C1249 core.carry.carry2n0_1 vdd 0.15552f
+C1250 core.carry.carry2n0_1 gnd 0.10808f
+C1251 core.carry.carry3_n1 core.carry.carry3_n2 0.05574f
+C1252 core.carry.carry3_n1 vdd 0.3888f
+C1253 core.carry.carry3_n1 gnd 0.21879f
+C1254 core.carry.carry3_n2 vdd 0.23328f
+C1255 core.carry.carry3_n2 gnd 0.15203f
+C1256 core.carry.carry4_n1 core.carry.carry4_n2 0.05569f
+C1257 core.carry.carry4_n1 vdd 0.3888f
+C1258 core.carry.carry4_n1 gnd 0.46968f
+C1259 core.carry.carry4_n2 vdd 0.23328f
+C1260 core.carry.carry4_n2 gnd 0.30254f
+C1261 a_13390_38# a_13390_6# 0.0816f
+C1262 a_13390_38# vdd 0.19318f
+C1263 a_13542_38# a_13542_6# 0
+C1264 a_13542_38# vdd 0.22002f
+C1265 load_s0.out gnd 0.03188f
+C1266 load_s0.out vddl 0.0092f
+C1267 load_s0.out s0 0.08251f
+C1268 a_13917_6# a_13955_6# 0.07402f
+C1269 a_13917_6# a_13879_6# 0.00852f
+C1270 a_13917_6# vdd 0.29866f
+C1271 a_13917_6# gnd 0.18052f
+C1272 a_13917_6# clk 0.15112f
+C1273 a_13955_6# a_14043_6# 0.01232f
+C1274 a_13955_6# a_14090_6# 0.00498f
+C1275 a_13955_6# a_13879_6# 0.03053f
+C1276 a_13955_6# a_14195_6# 0.01043f
+C1277 a_13955_6# a_14005_38# 0.00314f
+C1278 a_13955_6# a_14005_6# 0.01977f
+C1279 a_13955_6# a_14157_6# 0.03343f
+C1280 a_13955_6# vdd 0.36694f
+C1281 a_13955_6# gnd 0.36392f
+C1282 a_14043_6# a_14090_6# 0.30519f
+C1283 a_14043_6# a_13879_6# 0.01859f
+C1284 a_14043_6# a_14005_38# 0.12261f
+C1285 a_14043_6# a_14005_6# 0.10889f
+C1286 a_14043_6# vdd 0.42122f
+C1287 a_14043_6# gnd 0.20055f
+C1288 a_14090_6# a_13879_6# 0.01556f
+C1289 a_14090_6# a_14157_38# 0.00589f
+C1290 a_14090_6# a_14157_6# 0.06081f
+C1291 a_14090_6# vdd 0.44724f
+C1292 a_14090_6# gnd 0.32074f
+C1293 a_13879_6# a_14195_6# 0.01775f
+C1294 a_13879_6# a_14157_38# 0.00223f
+C1295 a_13879_6# a_14005_6# 0.09611f
+C1296 a_13879_6# a_14157_6# 0.08299f
+C1297 a_13879_6# vdd 0.32362f
+C1298 a_13879_6# gnd 0.33166f
+C1299 a_13879_6# clk 0.13046f
+C1300 a_14195_6# a_14157_38# 0.10376f
+C1301 a_14195_6# a_14157_6# 0.12606f
+C1302 a_14195_6# vdd 0.3694f
+C1303 a_14195_6# gnd 0.20055f
+C1304 a_14195_6# s1 0.28231f
+C1305 a_14005_38# a_14005_6# 0.0816f
+C1306 a_14005_38# vdd 0.19318f
+C1307 a_14157_38# a_14157_6# 0
+C1308 a_14157_38# vdd 0.22002f
+C1309 load_s1.out gnd 0.03188f
+C1310 load_s1.out vddl 0.0092f
+C1311 load_s1.out s1 0.08251f
+C1312 a_14532_6# a_14570_6# 0.07402f
+C1313 a_14532_6# a_14494_6# 0.00852f
+C1314 a_14532_6# vdd 0.29866f
+C1315 a_14532_6# gnd 0.18052f
+C1316 a_14532_6# clk 0.15112f
+C1317 a_14570_6# a_14658_6# 0.01232f
+C1318 a_14570_6# a_14705_6# 0.00498f
+C1319 a_14570_6# a_14494_6# 0.03053f
+C1320 a_14570_6# a_14810_6# 0.01043f
+C1321 a_14570_6# a_14620_38# 0.00314f
+C1322 a_14570_6# a_14620_6# 0.01977f
+C1323 a_14570_6# a_14772_6# 0.03343f
+C1324 a_14570_6# vdd 0.36694f
+C1325 a_14570_6# gnd 0.36392f
+C1326 a_14658_6# a_14705_6# 0.30519f
+C1327 a_14658_6# a_14494_6# 0.01859f
+C1328 a_14658_6# a_14620_38# 0.12261f
+C1329 a_14658_6# a_14620_6# 0.10889f
+C1330 a_14658_6# vdd 0.42122f
+C1331 a_14658_6# gnd 0.20055f
+C1332 a_14705_6# a_14494_6# 0.01556f
+C1333 a_14705_6# a_14772_38# 0.00589f
+C1334 a_14705_6# a_14772_6# 0.06081f
+C1335 a_14705_6# vdd 0.44724f
+C1336 a_14705_6# gnd 0.32074f
+C1337 a_14494_6# a_14810_6# 0.01775f
+C1338 a_14494_6# a_14772_38# 0.00223f
+C1339 a_14494_6# a_14620_6# 0.09611f
+C1340 a_14494_6# a_14772_6# 0.08299f
+C1341 a_14494_6# vdd 0.32362f
+C1342 a_14494_6# gnd 0.33166f
+C1343 a_14494_6# clk 0.13046f
+C1344 a_14810_6# a_14772_38# 0.10376f
+C1345 a_14810_6# a_14772_6# 0.12606f
+C1346 a_14810_6# vdd 0.3694f
+C1347 a_14810_6# gnd 0.20055f
+C1348 a_14810_6# s2 0.28231f
+C1349 a_14620_38# a_14620_6# 0.0816f
+C1350 a_14620_38# vdd 0.19318f
+C1351 a_14772_38# a_14772_6# 0
+C1352 a_14772_38# vdd 0.22002f
+C1353 load_s2.out gnd 0.03188f
+C1354 load_s2.out vddl 0.0092f
+C1355 load_s2.out s2 0.08251f
+C1356 a_15147_6# a_15185_6# 0.07402f
+C1357 a_15147_6# a_15109_6# 0.00852f
+C1358 a_15147_6# vdd 0.29866f
+C1359 a_15147_6# gnd 0.18052f
+C1360 a_15147_6# clk 0.15112f
+C1361 a_15185_6# a_15273_6# 0.01232f
+C1362 a_15185_6# a_15320_6# 0.00498f
+C1363 a_15185_6# a_15109_6# 0.03053f
+C1364 a_15185_6# a_15425_6# 0.01043f
+C1365 a_15185_6# a_15235_38# 0.00314f
+C1366 a_15185_6# a_15235_6# 0.01977f
+C1367 a_15185_6# a_15387_6# 0.03343f
+C1368 a_15185_6# vdd 0.36694f
+C1369 a_15185_6# gnd 0.36392f
+C1370 a_15273_6# a_15320_6# 0.30519f
+C1371 a_15273_6# a_15109_6# 0.01859f
+C1372 a_15273_6# a_15235_38# 0.12261f
+C1373 a_15273_6# a_15235_6# 0.10889f
+C1374 a_15273_6# vdd 0.42122f
+C1375 a_15273_6# gnd 0.20055f
+C1376 a_15320_6# a_15109_6# 0.01556f
+C1377 a_15320_6# a_15387_38# 0.00589f
+C1378 a_15320_6# a_15387_6# 0.06081f
+C1379 a_15320_6# vdd 0.44724f
+C1380 a_15320_6# gnd 0.32074f
+C1381 a_15109_6# a_15425_6# 0.01775f
+C1382 a_15109_6# a_15387_38# 0.00223f
+C1383 a_15109_6# a_15235_6# 0.09611f
+C1384 a_15109_6# a_15387_6# 0.08299f
+C1385 a_15109_6# vdd 0.32362f
+C1386 a_15109_6# gnd 0.33166f
+C1387 a_15109_6# clk 0.13046f
+C1388 a_15425_6# a_15387_38# 0.10376f
+C1389 a_15425_6# a_15387_6# 0.12606f
+C1390 a_15425_6# vdd 0.3694f
+C1391 a_15425_6# gnd 0.20055f
+C1392 a_15425_6# s3 0.28231f
+C1393 a_15235_38# a_15235_6# 0.0816f
+C1394 a_15235_38# vdd 0.19318f
+C1395 a_15387_38# a_15387_6# 0
+C1396 a_15387_38# vdd 0.22002f
+C1397 load_s3.out gnd 0.03188f
+C1398 load_s3.out vddl 0.0092f
+C1399 load_s3.out s3 0.08251f
+C1400 a_15762_6# a_15800_6# 0.07402f
+C1401 a_15762_6# a_15724_6# 0.00852f
+C1402 a_15762_6# vdd 0.29866f
+C1403 a_15762_6# gnd 0.18052f
+C1404 a_15762_6# clk 0.15112f
+C1405 a_15800_6# a_15888_6# 0.01232f
+C1406 a_15800_6# a_15935_6# 0.00498f
+C1407 a_15800_6# a_15724_6# 0.03053f
+C1408 a_15800_6# a_16040_6# 0.01043f
+C1409 a_15800_6# a_15850_38# 0.00314f
+C1410 a_15800_6# a_15850_6# 0.01977f
+C1411 a_15800_6# a_16002_6# 0.03343f
+C1412 a_15800_6# vdd 0.36694f
+C1413 a_15800_6# gnd 0.36392f
+C1414 a_15888_6# a_15935_6# 0.30519f
+C1415 a_15888_6# a_15724_6# 0.01859f
+C1416 a_15888_6# a_15850_38# 0.12261f
+C1417 a_15888_6# a_15850_6# 0.10889f
+C1418 a_15888_6# vdd 0.42122f
+C1419 a_15888_6# gnd 0.20055f
+C1420 a_15935_6# a_15724_6# 0.01556f
+C1421 a_15935_6# a_16002_38# 0.00589f
+C1422 a_15935_6# a_16002_6# 0.06081f
+C1423 a_15935_6# vdd 0.44724f
+C1424 a_15935_6# gnd 0.32074f
+C1425 a_15724_6# a_16040_6# 0.01775f
+C1426 a_15724_6# a_16002_38# 0.00223f
+C1427 a_15724_6# a_15850_6# 0.09611f
+C1428 a_15724_6# a_16002_6# 0.08299f
+C1429 a_15724_6# vdd 0.32362f
+C1430 a_15724_6# gnd 0.33166f
+C1431 a_15724_6# clk 0.13046f
+C1432 a_16040_6# a_16002_38# 0.10376f
+C1433 a_16040_6# a_16002_6# 0.12606f
+C1434 a_16040_6# vdd 0.3694f
+C1435 a_16040_6# gnd 0.20055f
+C1436 a_16040_6# cout 0.28231f
+C1437 a_15850_38# a_15850_6# 0.0816f
+C1438 a_15850_38# vdd 0.19318f
+C1439 a_16002_38# a_16002_6# 0
+C1440 a_16002_38# vdd 0.22002f
+C1441 load_cout.out gnd 0.03188f
+C1442 load_cout.out vddl 0.0092f
+C1443 load_cout.out cout 0.08251f
+C1444 a_13390_6# vdd 0.01959f
+C1445 a_13390_6# gnd 0.17212f
+C1446 a_13542_6# vdd 0.02021f
+C1447 a_13542_6# gnd 0.17211f
+C1448 a_14005_6# vdd 0.01959f
+C1449 a_14005_6# gnd 0.17212f
+C1450 a_14157_6# vdd 0.02021f
+C1451 a_14157_6# gnd 0.17211f
+C1452 a_14620_6# vdd 0.01959f
+C1453 a_14620_6# gnd 0.17212f
+C1454 a_14772_6# vdd 0.02021f
+C1455 a_14772_6# gnd 0.17211f
+C1456 a_15235_6# vdd 0.01959f
+C1457 a_15235_6# gnd 0.17212f
+C1458 a_15387_6# vdd 0.02021f
+C1459 a_15387_6# gnd 0.17211f
+C1460 a_15850_6# vdd 0.01959f
+C1461 a_15850_6# gnd 0.17212f
+C1462 a_16002_6# vdd 0.02021f
+C1463 a_16002_6# gnd 0.17211f
+C1464 vdd gnd 32.0001f
+C1465 vdd vddl 0.08903f
+C1466 vdd cin 1.79702f
+C1467 vdd clk 6.36068f
+C1468 vdd a0 0.30131f
+C1469 vdd a1 0.30131f
+C1470 vdd a2 0.30131f
+C1471 vdd a3 0.30131f
+C1472 vdd b0 0.30131f
+C1473 vdd b1 0.30131f
+C1474 vdd b2 0.30131f
+C1475 vdd b3 0.30131f
+C1476 vdd s0 0.33726f
+C1477 vdd s1 0.33726f
+C1478 vdd s2 0.33726f
+C1479 vdd s3 0.33726f
+C1480 vdd cout 0.31466f
+C1481 gnd vddl 4.61133f
+C1482 gnd cin 0.51825f
+C1483 gnd clk 3.41372f
+C1484 gnd a0 0.10436f
+C1485 gnd a1 0.10436f
+C1486 gnd a2 0.10436f
+C1487 gnd a3 0.10436f
+C1488 gnd b0 0.10436f
+C1489 gnd b1 0.10436f
+C1490 gnd b2 0.10436f
+C1491 gnd b3 0.10436f
+C1492 gnd s0 0.34992f
+C1493 gnd s1 0.34972f
+C1494 gnd s2 0.34972f
+C1495 gnd s3 0.34972f
+C1496 gnd cout 0.34992f
+C1497 vddl clk 0.0565f
+C1498 vddl s0 0.15407f
+C1499 vddl s1 0.17666f
+C1500 vddl s2 0.17666f
+C1501 vddl s3 0.17666f
+C1502 vddl cout 0.17666f
+C1503 cin clk 0.01433f
+C1504 clk a0 0.01433f
+C1505 clk a1 0.01433f
+C1506 clk a2 0.01433f
+C1507 clk a3 0.01433f
+C1508 clk b0 0.01433f
+C1509 clk b1 0.01433f
+C1510 clk b2 0.01433f
+C1511 clk b3 0.01433f
+C1512 clk s0 0.01433f
+C1513 clk s1 0.01433f
+C1514 clk s2 0.01433f
+C1515 clk s3 0.01433f
+C1516 cout 0 16.4421f
+C1517 s3 0 16.4421f
+C1518 s2 0 16.4421f
+C1519 s1 0 16.4421f
+C1520 s0 0 16.4421f
+C1521 b3 0 8.94932f
+C1522 b2 0 8.94932f
+C1523 b1 0 8.94932f
+C1524 b0 0 8.94932f
+C1525 a3 0 8.94932f
+C1526 a2 0 8.94932f
+C1527 a1 0 8.94932f
+C1528 a0 0 8.94932f
+C1529 clk 0 0.12662p
+C1530 cin 0 24.3565f
+C1531 vddl 0 31.5818f
+C1532 gnd 0 0.17168p
+C1533 vdd 0 0.85811p
+C1534 a_16002_6# 0 0.61842f ; **FLOATING
+C1535 a_15850_6# 0 0.61209f ; **FLOATING
+C1536 a_15387_6# 0 0.61842f ; **FLOATING
+C1537 a_15235_6# 0 0.61209f ; **FLOATING
+C1538 a_14772_6# 0 0.61842f ; **FLOATING
+C1539 a_14620_6# 0 0.61209f ; **FLOATING
+C1540 a_14157_6# 0 0.61842f ; **FLOATING
+C1541 a_14005_6# 0 0.61209f ; **FLOATING
+C1542 a_13542_6# 0 0.61842f ; **FLOATING
+C1543 a_13390_6# 0 0.61209f ; **FLOATING
+C1544 load_cout.out 0 0.04073f ; **FLOATING
+C1545 a_16002_38# 0 0.29949f ; **FLOATING
+C1546 a_15850_38# 0 0.21894f ; **FLOATING
+C1547 a_16040_6# 0 0.92459f ; **FLOATING
+C1548 a_15724_6# 0 1.07724f ; **FLOATING
+C1549 a_15935_6# 0 1.16774f ; **FLOATING
+C1550 a_15888_6# 0 1.145f ; **FLOATING
+C1551 a_15800_6# 0 1.38099f ; **FLOATING
+C1552 a_15762_6# 0 0.58191f ; **FLOATING
+C1553 load_s3.out 0 0.04073f ; **FLOATING
+C1554 a_15387_38# 0 0.29949f ; **FLOATING
+C1555 a_15235_38# 0 0.21894f ; **FLOATING
+C1556 a_15425_6# 0 0.92459f ; **FLOATING
+C1557 a_15109_6# 0 1.07724f ; **FLOATING
+C1558 a_15320_6# 0 1.16774f ; **FLOATING
+C1559 a_15273_6# 0 1.145f ; **FLOATING
+C1560 a_15185_6# 0 1.38099f ; **FLOATING
+C1561 a_15147_6# 0 0.58191f ; **FLOATING
+C1562 load_s2.out 0 0.04073f ; **FLOATING
+C1563 a_14772_38# 0 0.29949f ; **FLOATING
+C1564 a_14620_38# 0 0.21894f ; **FLOATING
+C1565 a_14810_6# 0 0.92459f ; **FLOATING
+C1566 a_14494_6# 0 1.07724f ; **FLOATING
+C1567 a_14705_6# 0 1.16774f ; **FLOATING
+C1568 a_14658_6# 0 1.145f ; **FLOATING
+C1569 a_14570_6# 0 1.38099f ; **FLOATING
+C1570 a_14532_6# 0 0.58191f ; **FLOATING
+C1571 load_s1.out 0 0.04073f ; **FLOATING
+C1572 a_14157_38# 0 0.29949f ; **FLOATING
+C1573 a_14005_38# 0 0.21894f ; **FLOATING
+C1574 a_14195_6# 0 0.92459f ; **FLOATING
+C1575 a_13879_6# 0 1.07724f ; **FLOATING
+C1576 a_14090_6# 0 1.16774f ; **FLOATING
+C1577 a_14043_6# 0 1.145f ; **FLOATING
+C1578 a_13955_6# 0 1.38099f ; **FLOATING
+C1579 a_13917_6# 0 0.58191f ; **FLOATING
+C1580 load_s0.out 0 0.04073f ; **FLOATING
+C1581 a_13542_38# 0 0.29949f ; **FLOATING
+C1582 a_13390_38# 0 0.21894f ; **FLOATING
+C1583 core.carry.carry4_n2 0 3.73595f ; **FLOATING
+C1584 core.carry.carry4_n1 0 5.14837f ; **FLOATING
+C1585 core.carry.carry3_n2 0 3.70198f ; **FLOATING
+C1586 core.carry.carry3_n1 0 5.17985f ; **FLOATING
+C1587 core.carry.carry2n0_1 0 1.99858f ; **FLOATING
+C1588 core.carry.t2n0_1 0 1.76653f ; **FLOATING
+C1589 core.carry.carry1n0_1 0 3.79277f ; **FLOATING
+C1590 core.carry.t1n0_1 0 4.22522f ; **FLOATING
+C1591 core.carry.gg3n0_1 0 3.64409f ; **FLOATING
+C1592 core.carry.pg3n0_1 0 3.54104f ; **FLOATING
+C1593 core.carry.gg1n0_1 0 6.23417f ; **FLOATING
+C1594 core.carry.pg1n0_1 0 4.36446f ; **FLOATING
+C1595 core.pg.pg3.xorn1_1 0 1.73792f ; **FLOATING
+C1596 core.pg.pg3.xorn0_1 0 3.45588f ; **FLOATING
+C1597 core.pg.pg3.genn0_1 0 2.36317f ; **FLOATING
+C1598 core.pg.pg2.xorn1_1 0 1.73792f ; **FLOATING
+C1599 core.pg.pg2.xorn0_1 0 3.45588f ; **FLOATING
+C1600 core.pg.pg2.genn0_1 0 2.36317f ; **FLOATING
+C1601 core.pg.pg1.xorn1_1 0 1.73792f ; **FLOATING
+C1602 core.pg.pg1.xorn0_1 0 3.45588f ; **FLOATING
+C1603 core.pg.pg1.genn0_1 0 2.36317f ; **FLOATING
+C1604 core.pg.pg0.xorn1_1 0 1.73792f ; **FLOATING
+C1605 core.pg.pg0.xorn0_1 0 3.45986f ; **FLOATING
+C1606 core.pg.pg0.genn0_1 0 2.37351f ; **FLOATING
+C1607 a_4089_6# 0 0.61842f ; **FLOATING
+C1608 a_3937_6# 0 0.61209f ; **FLOATING
+C1609 a_3558_6# 0 0.61842f ; **FLOATING
+C1610 a_3406_6# 0 0.61209f ; **FLOATING
+C1611 a_3027_6# 0 0.61842f ; **FLOATING
+C1612 a_2875_6# 0 0.61209f ; **FLOATING
+C1613 a_2496_6# 0 0.61842f ; **FLOATING
+C1614 a_2344_6# 0 0.61209f ; **FLOATING
+C1615 a_1965_6# 0 0.61842f ; **FLOATING
+C1616 a_1813_6# 0 0.61209f ; **FLOATING
+C1617 a_1434_6# 0 0.61842f ; **FLOATING
+C1618 a_1282_6# 0 0.61209f ; **FLOATING
+C1619 a_903_6# 0 0.61842f ; **FLOATING
+C1620 a_751_6# 0 0.61209f ; **FLOATING
+C1621 a_372_6# 0 0.61842f ; **FLOATING
+C1622 a_220_6# 0 0.61209f ; **FLOATING
+C1623 a_13580_6# 0 0.92459f ; **FLOATING
+C1624 a_13264_6# 0 1.07724f ; **FLOATING
+C1625 a_13475_6# 0 1.16774f ; **FLOATING
+C1626 a_13428_6# 0 1.145f ; **FLOATING
+C1627 a_13340_6# 0 1.38099f ; **FLOATING
+C1628 a_13302_6# 0 0.58191f ; **FLOATING
+C1629 s3_d 0 20.1871f ; **FLOATING
+C1630 core.sum.sum3.pb 0 4.8355f ; **FLOATING
+C1631 s2_d 0 19.6167f ; **FLOATING
+C1632 core.sum.sum2.pb 0 4.8355f ; **FLOATING
+C1633 s1_d 0 19.0464f ; **FLOATING
+C1634 core.sum.sum1.pb 0 4.8355f ; **FLOATING
+C1635 s0_d 0 17.0138f ; **FLOATING
+C1636 core.sum.sum0.pb 0 4.8355f ; **FLOATING
+C1637 core.carry.carry4p1_1 0 1.5978f ; **FLOATING
+C1638 core.carry.carry4p0_2 0 1.99556f ; **FLOATING
+C1639 core.carry.carry4p0_1 0 1.99556f ; **FLOATING
+C1640 cout_d 0 24.7537f ; **FLOATING
+C1641 core.carry.carry3p1_1 0 1.49504f ; **FLOATING
+C1642 core.carry.carry3p0_2 0 1.8928f ; **FLOATING
+C1643 core.carry.carry3p0_1 0 1.8928f ; **FLOATING
+C1644 core.carry.gg3_p1 0 4.78055f ; **FLOATING
+C1645 core.carry.gg1_p1 0 8.38286f ; **FLOATING
+C1646 core.pg.pg3.xorp1_1 0 5.57592f ; **FLOATING
+C1647 core.pg.pg3.xorp0_1 0 5.57592f ; **FLOATING
+C1648 core.pg.pg2.xorp1_1 0 5.57592f ; **FLOATING
+C1649 core.pg.pg2.xorp0_1 0 5.57592f ; **FLOATING
+C1650 core.pg.pg1.xorp1_1 0 5.57592f ; **FLOATING
+C1651 core.pg.pg1.xorp0_1 0 5.57592f ; **FLOATING
+C1652 core.pg.pg0.xorp1_1 0 5.60675f ; **FLOATING
+C1653 core.pg.pg0.xorp0_1 0 5.60675f ; **FLOATING
+C1654 a_4089_38# 0 0.29949f ; **FLOATING
+C1655 a_3937_38# 0 0.21894f ; **FLOATING
+C1656 a_4127_6# 0 0.92459f ; **FLOATING
+C1657 a_3811_6# 0 1.07724f ; **FLOATING
+C1658 a_4022_6# 0 1.16774f ; **FLOATING
+C1659 a_3975_6# 0 1.145f ; **FLOATING
+C1660 a_3887_6# 0 1.38099f ; **FLOATING
+C1661 a_3849_6# 0 0.58191f ; **FLOATING
+C1662 a_3558_38# 0 0.29949f ; **FLOATING
+C1663 a_3406_38# 0 0.21894f ; **FLOATING
+C1664 a_3596_6# 0 0.92459f ; **FLOATING
+C1665 a_3280_6# 0 1.07724f ; **FLOATING
+C1666 a_3491_6# 0 1.16774f ; **FLOATING
+C1667 a_3444_6# 0 1.145f ; **FLOATING
+C1668 a_3356_6# 0 1.38099f ; **FLOATING
+C1669 a_3318_6# 0 0.58191f ; **FLOATING
+C1670 a_3027_38# 0 0.29949f ; **FLOATING
+C1671 a_2875_38# 0 0.21894f ; **FLOATING
+C1672 a_3065_6# 0 0.92459f ; **FLOATING
+C1673 a_2749_6# 0 1.07724f ; **FLOATING
+C1674 a_2960_6# 0 1.16774f ; **FLOATING
+C1675 a_2913_6# 0 1.145f ; **FLOATING
+C1676 a_2825_6# 0 1.38099f ; **FLOATING
+C1677 a_2787_6# 0 0.58191f ; **FLOATING
+C1678 a_2496_38# 0 0.29949f ; **FLOATING
+C1679 a_2344_38# 0 0.21894f ; **FLOATING
+C1680 a_2534_6# 0 0.92459f ; **FLOATING
+C1681 a_2218_6# 0 1.07724f ; **FLOATING
+C1682 a_2429_6# 0 1.16774f ; **FLOATING
+C1683 a_2382_6# 0 1.145f ; **FLOATING
+C1684 a_2294_6# 0 1.38099f ; **FLOATING
+C1685 a_2256_6# 0 0.58191f ; **FLOATING
+C1686 a_1965_38# 0 0.29949f ; **FLOATING
+C1687 a_1813_38# 0 0.21894f ; **FLOATING
+C1688 a_2003_6# 0 0.92459f ; **FLOATING
+C1689 a_1687_6# 0 1.07724f ; **FLOATING
+C1690 a_1898_6# 0 1.16774f ; **FLOATING
+C1691 a_1851_6# 0 1.145f ; **FLOATING
+C1692 a_1763_6# 0 1.38099f ; **FLOATING
+C1693 a_1725_6# 0 0.58191f ; **FLOATING
+C1694 a_1434_38# 0 0.29949f ; **FLOATING
+C1695 a_1282_38# 0 0.21894f ; **FLOATING
+C1696 a_1472_6# 0 0.92459f ; **FLOATING
+C1697 a_1156_6# 0 1.07724f ; **FLOATING
+C1698 a_1367_6# 0 1.16774f ; **FLOATING
+C1699 a_1320_6# 0 1.145f ; **FLOATING
+C1700 a_1232_6# 0 1.38099f ; **FLOATING
+C1701 a_1194_6# 0 0.58191f ; **FLOATING
+C1702 a_903_38# 0 0.29949f ; **FLOATING
+C1703 a_751_38# 0 0.21894f ; **FLOATING
+C1704 a_941_6# 0 0.92459f ; **FLOATING
+C1705 a_625_6# 0 1.07724f ; **FLOATING
+C1706 a_836_6# 0 1.16774f ; **FLOATING
+C1707 a_789_6# 0 1.145f ; **FLOATING
+C1708 a_701_6# 0 1.38099f ; **FLOATING
+C1709 a_663_6# 0 0.58191f ; **FLOATING
+C1710 a_372_38# 0 0.29949f ; **FLOATING
+C1711 a_220_38# 0 0.21894f ; **FLOATING
+C1712 a_410_6# 0 0.92459f ; **FLOATING
+C1713 a_94_6# 0 1.07724f ; **FLOATING
+C1714 a_305_6# 0 1.16774f ; **FLOATING
+C1715 a_258_6# 0 1.145f ; **FLOATING
+C1716 a_170_6# 0 1.38099f ; **FLOATING
+C1717 a_132_6# 0 0.58191f ; **FLOATING
+C1718 core.sum.sum3.cb 0 4.04757f ; **FLOATING
+C1719 core.c3 0 18.6015f ; **FLOATING
+C1720 core.sum.sum2.cb 0 4.04757f ; **FLOATING
+C1721 core.c2 0 15.1904f ; **FLOATING
+C1722 core.sum.sum1.cb 0 4.04757f ; **FLOATING
+C1723 core.c1 0 15.5488f ; **FLOATING
+C1724 core.sum.sum0.cb 0 4.04757f ; **FLOATING
+C1725 core.carry.gbar32 0 7.49709f ; **FLOATING
+C1726 core.carry.pbar32 0 11.6363f ; **FLOATING
+C1727 core.carry.pbar2 0 14.0694f ; **FLOATING
+C1728 core.carry.cinbar 0 17.4855f ; **FLOATING
+C1729 core.carry.t2 0 5.75243f ; **FLOATING
+C1730 core.carry.gbar10 0 27.2008f ; **FLOATING
+C1731 core.carry.p10 0 3.13794f ; **FLOATING
+C1732 core.carry.t1 0 8.94437f ; **FLOATING
+C1733 core.carry.pbar10 0 23.7065f ; **FLOATING
+C1734 core.carry.g3 0 11.0109f ; **FLOATING
+C1735 core.carry.g2 0 8.84198f ; **FLOATING
+C1736 core.p3 0 28.1585f ; **FLOATING
+C1737 core.carry.g1 0 8.7273f ; **FLOATING
+C1738 core.carry.g0 0 7.00179f ; **FLOATING
+C1739 core.p0 0 29.0279f ; **FLOATING
+C1740 core.p1 0 27.0034f ; **FLOATING
+C1741 core.p2 0 30.1436f ; **FLOATING
+C1742 core.gbar3 0 12.7271f ; **FLOATING
+C1743 core.gbar2 0 18.6305f ; **FLOATING
+C1744 core.gbar1 0 14.0207f ; **FLOATING
+C1745 core.gbar0 0 16.4752f ; **FLOATING
+C1746 core.pg.pg3.xor_abar 0 4.47729f ; **FLOATING
+C1747 core.pg.pg3.xor_bbar 0 6.2057f ; **FLOATING
+C1748 b3_q 0 20.7061f ; **FLOATING
+C1749 a3_q 0 21.7932f ; **FLOATING
+C1750 core.pg.pg2.xor_abar 0 4.47729f ; **FLOATING
+C1751 core.pg.pg2.xor_bbar 0 6.2057f ; **FLOATING
+C1752 b2_q 0 23.9628f ; **FLOATING
+C1753 a2_q 0 21.0979f ; **FLOATING
+C1754 core.pg.pg1.xor_abar 0 4.47729f ; **FLOATING
+C1755 core.pg.pg1.xor_bbar 0 6.2057f ; **FLOATING
+C1756 b1_q 0 23.1814f ; **FLOATING
+C1757 a1_q 0 20.4027f ; **FLOATING
+C1758 core.pg.pg0.xor_abar 0 4.50398f ; **FLOATING
+C1759 core.pg.pg0.xor_bbar 0 6.20968f ; **FLOATING
+C1760 b0_q 0 22.4457f ; **FLOATING
+C1761 a0_q 0 20.2284f ; **FLOATING
+.ends

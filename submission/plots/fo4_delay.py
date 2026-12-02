@@ -37,7 +37,7 @@ def plot_fo4(dataset, output):
                     ha="right" if right_edge else "left", color=color,
                     va="center")
 
-    fig.suptitle(spice_plot_title("fo4_delay.cir"), fontweight="bold")
+    fig.suptitle(spice_plot_title(2, "FO4"), fontweight="bold")
     ax.set_title(
         rf"FO4 Inverter Chain -- $K = {timing['ratio']:.4g}$, "
         rf"$W_N = {timing['unit_n']:g}\lambda$, $t_p = {timing['tp'] * 1e12:.2f}$ ps"
@@ -57,7 +57,7 @@ plt.style.use("dark_background")
 with plt.rc_context({
     "axes.grid": True,
     "axes.titlepad": 12,
-    "grid.alpha": 0.2,
+    "grid.alpha": 0.5,
     "savefig.format": "png",
     "savefig.bbox": "tight",
     "savefig.pad_inches": 0.3,

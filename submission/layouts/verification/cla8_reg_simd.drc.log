@@ -1,0 +1,52 @@
+
+Magic 8.3 revision 709 - Compiled on Friday 27 November 2026 10:33:20 PM UTC.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=524288]
+Using NULL graphics device.
+Input style lambda=0.09(p): scaleFactor=9, multiplier=1
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+The following types are not handled by extraction and will be treated as non-electrical types:
+    n_field_implant p_field_implant nselect pselect glass filln filla fillb xp m1p m2p m3p m4p m5p m6p comment bb 
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Loading "cla8_reg_simd" from command line.
+Cell cla8_reg_simd read from current working directory
+Using technology "scmos", version 2001a
+LAYOUT_BBOX 23 0 33671 1034
+Cell dff_c2mos read from current working directory
+Cell load_inv read from current working directory
+Cell cla8_simd read from current working directory
+Cell cla4_opt read from current working directory
+Cell sum_gen_opt read from current working directory
+Cell sum_bit read from current working directory
+Cell pg_gen_opt read from current working directory
+Cell pg_bit read from current working directory
+Cell pg_bit0 read from current working directory
+Cell carry_gen_opt read from current working directory
+Cell carry_gate read from current working directory
+No errors found.
+DRC_COUNT 0
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+Contact size value ignored (using GDS generation rules).
+The following types are not handled by extraction and will be treated as non-electrical types:
+    n_field_implant p_field_implant nselect pselect glass filln filla fillb xp m1p m2p m3p m4p m5p m6p comment bb 
+Extraction style is now "TSMC0.18um(tsmc18)from:t11b"
+Extracting cla8_reg_simd_flat into cla8_reg_simd_flat.ext:
+Processing cla8_reg_simd_flat
+exttospice finished.
+submission/layouts/SCN6M_DEEP.09.tech27: line 13178: section drc:
+	OK types "space" in more than one plane.
+	Assuming same plane (active) as edge.

@@ -1,8 +1,0 @@
-VCD info: dumpfile sim/pg_gen.vcd opened for output.
-time=0 | a=1001 b=0100 | P=1101 G=0000
-time=10000 | a=0000 b=0011 | P=0011 G=0000
-time=20000 | a=1000 b=1100 | P=0100 G=1000
-time=30000 | a=0011 b=0000 | P=0011 G=0000
-time=40000 | a=1000 b=1000 | P=0000 G=1000
-PASS: all 5 random input combinations verified.
-tb/tb_pg_gen.v:33: $finish called at 50000 (1ps)

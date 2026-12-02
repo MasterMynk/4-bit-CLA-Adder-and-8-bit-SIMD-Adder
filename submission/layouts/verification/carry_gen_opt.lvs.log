@@ -1,0 +1,36 @@
+
+Class carry_gen_opt_flat (0):  Merged 6 parallel devices.
+Subcircuit summary:
+Circuit 1: carry_gen_opt_flat              |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+nfet (37)                                  |nfet (37)                                  
+pfet (43->37)                              |pfet (37)                                  
+Number of devices: 74                      |Number of devices: 74                      
+Number of nets: 48                         |Number of nets: 48                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: carry_gen_opt_flat              |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+c1                                         |c1                                         
+c2                                         |c2                                         
+gbar3                                      |gbar3                                      
+gbar1                                      |gbar1                                      
+cin                                        |cin                                        
+c3                                         |c3                                         
+c4                                         |c4                                         
+gbar0                                      |gbar0                                      
+gbar2                                      |gbar2                                      
+p2                                         |p2                                         
+p1                                         |p1                                         
+p0                                         |p0                                         
+p3                                         |p3                                         
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes carry_gen_opt_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+.

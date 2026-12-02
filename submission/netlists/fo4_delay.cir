@@ -60,7 +60,6 @@ Xi4 out C   vdd 0 INV WNF={64*UNIT_N}   WPF={64*UNIT_P}
         echo tphl tplh tp trise tfall tphl_trig tphl_targ tplh_trig tplh_targ trise_trig trise_targ tfall_trig tfall_targ ratio unit_n > $measurements_file
         echo $&tphl $&tplh $&tp $&trise $&tfall $&tphl_trig $&tphl_targ $&tplh_trig $&tplh_targ $&trise_trig $&trise_targ $&tfall_trig $&tfall_targ $&ratio $unit_n >> $measurements_file
 
-        set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-question-2-part-I-FO4"
         set wr_singlescale
         set wr_vecnames
         set plot_data_file = {$datadir}/{$case}.dat

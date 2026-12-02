@@ -1,0 +1,26 @@
+
+Class carry_gate_flat (0):  Merged 5 parallel devices.
+Subcircuit summary:
+Circuit 1: carry_gate_flat                 |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+pfet (8->3)                                |pfet (3)                                   
+nfet (3)                                   |nfet (3)                                   
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: carry_gate_flat                 |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+cin1                                       |cin1                                       
+cout0                                      |cout0                                      
+simd_mode                                  |simd_mode                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes carry_gate_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+.

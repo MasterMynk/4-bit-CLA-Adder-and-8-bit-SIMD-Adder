@@ -1,0 +1,41 @@
+
+Class pg_gen_opt_flat (0):  Merged 16 parallel devices.
+Subcircuit summary:
+Circuit 1: pg_gen_opt_flat                 |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+pfet (48->32)                              |pfet (32)                                  
+nfet (32)                                  |nfet (32)                                  
+Number of devices: 64                      |Number of devices: 64                      
+Number of nets: 46                         |Number of nets: 46                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: pg_gen_opt_flat                 |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+gnd                                        |gnd                                        
+p1                                         |p1                                         
+p2                                         |p2                                         
+p3                                         |p3                                         
+p0                                         |p0                                         
+gbar0                                      |gbar0                                      
+gbar1                                      |gbar1                                      
+gbar2                                      |gbar2                                      
+gbar3                                      |gbar3                                      
+a1                                         |a1                                         
+a2                                         |a2                                         
+a3                                         |a3                                         
+a0                                         |a0                                         
+b1                                         |b1                                         
+b2                                         |b2                                         
+b3                                         |b3                                         
+b0                                         |b0                                         
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes pg_gen_opt_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+.

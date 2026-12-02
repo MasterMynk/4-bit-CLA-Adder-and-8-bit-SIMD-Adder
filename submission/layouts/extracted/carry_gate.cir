@@ -1,0 +1,50 @@
+* NGSPICE file created from carry_gate_flat.ext - technology: scmos
+
+.subckt carry_gate cin1 cout0 simd_mode vdd gnd
+M1000 p1 cout0_b cin1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1001 vdd simd_mode p1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1002 vdd cout0 cout0_b vdd CMOSP w=1.35u l=0.18u
++  ad=0.972p pd=4.14u as=0.972p ps=4.14u
+M1003 p1 cout0_b cin1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1004 vdd simd_mode p1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1005 gnd simd_mode cin1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1006 p1 cout0_b cin1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1007 vdd simd_mode p1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1008 gnd cout0_b cin1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1009 vdd cout0 cout0_b vdd CMOSP w=1.35u l=0.18u
++  ad=0.972p pd=4.14u as=0.972p ps=4.14u
+M1010 gnd cout0 cout0_b gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+C0 cout0_b p1 0.1814f
+C1 cout0_b vdd 0.74354f
+C2 cout0_b gnd 0.1375f
+C3 cout0_b cout0 0.17997f
+C4 cout0_b simd_mode 0.05701f
+C5 cout0_b cin1 0.22108f
+C6 p1 vdd 0.49012f
+C7 p1 simd_mode 0.20242f
+C8 p1 cin1 0.09072f
+C9 vdd gnd 0.20501f
+C10 vdd cout0 0.46545f
+C11 vdd simd_mode 0.62479f
+C12 vdd cin1 0.36945f
+C13 gnd cout0 0.07402f
+C14 gnd simd_mode 0.07419f
+C15 gnd cin1 0.12661f
+C16 simd_mode cin1 0.07338f
+C17 cin1 0 4.47635f
+C18 simd_mode 0 3.05477f
+C19 cout0 0 2.15714f
+C20 gnd 0 2.77013f
+C21 vdd 0 33.7965f
+C22 p1 0 6.36835f ; **FLOATING
+C23 cout0_b 0 5.49924f ; **FLOATING
+.ends

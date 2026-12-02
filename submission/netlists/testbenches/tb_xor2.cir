@@ -33,7 +33,6 @@ Xload out y vdd 0 NOT WF=48
 
 .control
     run
-    set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-question-3-part-I-XOR2"
 
     * Each row in these lists describes one output-changing transition.
     set from_states = ( "00" "01" "11" "10" "00" "10" "11" "01" )

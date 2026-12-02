@@ -1,0 +1,111 @@
+* NGSPICE file created from pg_bit_flat.ext - technology: scmos
+
+.subckt pg_bit a b p gbar vdd gnd
+M1000 xorp0_1 a p vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1001 xorp1_1 xor_abar p vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1002 vdd a gbar vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1003 xorn1_1 xor_abar p gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1004 vdd b xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1005 vdd a xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1006 xorp0_1 a p vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1007 gnd a xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1008 vdd xor_bbar xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1009 gnd b xorn0_1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1010 vdd b xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1011 vdd b xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1012 gnd b genn0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1013 vdd xor_bbar xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1014 xorn0_1 a p gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1015 gnd b xor_bbar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1016 vdd b gbar vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1017 xorp1_1 xor_abar p vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1018 gnd xor_bbar xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1019 genn0_1 a gbar gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+C0 xor_bbar xor_abar 0.05711f
+C1 xor_bbar xorp0_1 0.20674f
+C2 xor_bbar xorp1_1 0.05731f
+C3 xor_bbar xorn0_1 0.02866f
+C4 xor_bbar xorn1_1 0.05925f
+C5 xor_bbar vdd 0.62554f
+C6 xor_bbar gnd 0.12934f
+C7 xor_bbar a 0.05691f
+C8 xor_bbar b 0.16701f
+C9 xor_bbar p 0.04278f
+C10 xor_abar xorp0_1 0.05711f
+C11 xor_abar xorp1_1 0.18287f
+C12 xor_abar xorn0_1 0.02866f
+C13 xor_abar xorn1_1 0.05925f
+C14 xor_abar vdd 0.53366f
+C15 xor_abar gnd 0.12885f
+C16 xor_abar a 0.14295f
+C17 xor_abar b 0.05691f
+C18 xor_abar p 0.2276f
+C19 xorp0_1 vdd 0.33361f
+C20 xorp0_1 a 0.11108f
+C21 xorp0_1 b 0.05711f
+C22 xorp0_1 p 0.09862f
+C23 xorp1_1 vdd 0.33361f
+C24 xorp1_1 a 0.05691f
+C25 xorp1_1 b 0.13495f
+C26 xorp1_1 p 0.09862f
+C27 genn0_1 vdd 0.15552f
+C28 genn0_1 gnd 0.18974f
+C29 genn0_1 a 0.1235f
+C30 genn0_1 b 0.09515f
+C31 genn0_1 gbar 0.04921f
+C32 xorn0_1 vdd 0.15552f
+C33 xorn0_1 gnd 0.10586f
+C34 xorn0_1 a 0.05925f
+C35 xorn0_1 b 0.09964f
+C36 xorn0_1 p 0.04941f
+C37 xorn1_1 vdd 0.15552f
+C38 xorn1_1 gnd 0.10103f
+C39 xorn1_1 p 0.02076f
+C40 vdd gnd 0.24678f
+C41 vdd a 0.91581f
+C42 vdd b 0.9981f
+C43 vdd gbar 0.27396f
+C44 vdd p 0.44762f
+C45 gnd a 0.23256f
+C46 gnd b 0.23353f
+C47 gnd gbar 0.08449f
+C48 gnd p 0.08269f
+C49 a b 0.08536f
+C50 a gbar 0.20648f
+C51 a p 0.18446f
+C52 b gbar 0.0818f
+C53 b p 0.07144f
+C54 p 0 7.14911f
+C55 gbar 0 3.60259f
+C56 b 0 5.66358f
+C57 a 0 3.53346f
+C58 gnd 0 3.70106f
+C59 vdd 0 57.7094f
+C60 xorn1_1 0 1.73792f ; **FLOATING
+C61 xorn0_1 0 3.45588f ; **FLOATING
+C62 genn0_1 0 2.36317f ; **FLOATING
+C63 xorp1_1 0 5.57592f ; **FLOATING
+C64 xorp0_1 0 5.57592f ; **FLOATING
+C65 xor_abar 0 4.47729f ; **FLOATING
+C66 xor_bbar 0 6.2057f ; **FLOATING
+.ends

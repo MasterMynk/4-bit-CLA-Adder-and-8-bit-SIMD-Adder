@@ -1,0 +1,53 @@
+
+Class cla8_reg_direct_flat (0):  Merged 395 parallel devices.
+Subcircuit summary:
+Circuit 1: cla8_reg_direct_flat            |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+nfet (531->477)                            |nfet (477)                                 
+pfet (818->477)                            |pfet (477)                                 
+Number of devices: 954                     |Number of devices: 954                     
+Number of nets: 499                        |Number of nets: 499                        
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cla8_reg_direct_flat            |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+vddl                                       |vddl                                       
+clk                                        |clk                                        
+simd_mode                                  |simd_mode                                  
+a0                                         |a0                                         
+a4                                         |a4                                         
+a2                                         |a2                                         
+a6                                         |a6                                         
+a1                                         |a1                                         
+a5                                         |a5                                         
+a3                                         |a3                                         
+a7                                         |a7                                         
+b0                                         |b0                                         
+b4                                         |b4                                         
+b2                                         |b2                                         
+b6                                         |b6                                         
+b1                                         |b1                                         
+b5                                         |b5                                         
+b7                                         |b7                                         
+b3                                         |b3                                         
+vdd                                        |vdd                                        
+cout0                                      |cout0                                      
+cout1                                      |cout1                                      
+s4                                         |s4                                         
+s2                                         |s2                                         
+s6                                         |s6                                         
+s1                                         |s1                                         
+s5                                         |s5                                         
+s3                                         |s3                                         
+s7                                         |s7                                         
+s0                                         |s0                                         
+cin                                        |cin                                        
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cla8_reg_direct_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+.

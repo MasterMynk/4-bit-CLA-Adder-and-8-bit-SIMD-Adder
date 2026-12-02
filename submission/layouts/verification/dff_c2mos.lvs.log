@@ -1,0 +1,26 @@
+
+Class dff_c2mos_flat (0):  Merged 13 parallel devices.
+Subcircuit summary:
+Circuit 1: dff_c2mos_flat                  |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+pfet (22->11)                              |pfet (11)                                  
+nfet (13->11)                              |nfet (11)                                  
+Number of devices: 22                      |Number of devices: 22                      
+Number of nets: 15                         |Number of nets: 15                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: dff_c2mos_flat                  |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+d                                          |d                                          
+clk                                        |clk                                        
+q                                          |q                                          
+vdd                                        |vdd                                        
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes dff_c2mos_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+.

@@ -1,0 +1,1215 @@
+* NGSPICE file created from cla4_opt_flat.ext - technology: scmos
+
+.subckt cla4_opt s0 s1 s2 s3 cout a0 a1 a2 a3 b0 b1 b2 b3 cin vdd gnd
+M1000 vdd cin carry.cinbar vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1001 vdd cin carry.t2 vdd CMOSP w=0.81u l=0.18u
++  ad=0.5832p pd=3.06u as=0.5832p ps=3.06u
+M1002 carry.carry3_n1 carry.pbar2 c3 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1003 vdd carry.pbar2 carry.carry3p1_1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1004 vdd gbar2 carry.g2 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1005 pg.pg2.xorn1_1 pg.pg2.xor_abar p2 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1006 gnd b1 pg.pg1.xorn0_1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1007 vdd carry.t2 c2 vdd CMOSP w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1008 gnd a0 pg.pg0.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1009 vdd p2 carry.pbar32 vdd CMOSP w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1010 gnd b3 pg.pg3.xorn0_1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1011 vdd b2 pg.pg2.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1012 gnd carry.g0 carry.gg1n0_1 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1013 vdd b1 pg.pg1.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1014 vdd a2 pg.pg2.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1015 vdd b3 pg.pg3.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1016 vdd pg.pg0.xor_bbar pg.pg0.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1017 gnd p1 sum.sum1.pb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1018 vdd p1 carry.pbar10 vdd CMOSP w=0.72u l=0.18u
++  ad=0.5184p pd=2.88u as=0.5184p ps=2.88u
+M1019 vdd carry.gbar10 c2 vdd CMOSP w=0.99u l=0.18u
++  ad=0.7128p pd=3.42u as=0.7128p ps=3.42u
+M1020 p2 c2 s2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1021 p0 cin s0 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1022 gnd b0 pg.pg0.xorn0_1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1023 vdd gbar3 carry.g3 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1024 gnd b2 pg.pg2.genn0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1025 gnd p3 sum.sum3.pb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1026 carry.gg3_p1 p3 carry.gbar32 vdd CMOSP w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1027 sum.sum3.pb sum.sum3.cb s3 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1028 vdd b0 pg.pg0.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1029 sum.sum1.pb sum.sum1.cb s1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1030 gnd carry.g1 carry.gbar10 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1031 carry.t1n0_1 p0 carry.t1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1032 vdd b3 gbar3 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1033 carry.carry4_n2 carry.gbar10 carry.carry4_n1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1034 pg.pg1.genn0_1 a1 gbar1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1035 pg.pg2.xorp0_1 a2 p2 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1036 vdd carry.t1 c1 vdd CMOSP w=0.81u l=0.18u
++  ad=0.5832p pd=3.06u as=0.5832p ps=3.06u
+M1037 vdd b1 pg.pg1.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1038 pg.pg2.genn0_1 a2 gbar2 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1039 vdd b3 pg.pg3.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1040 vdd carry.g3 carry.gg3_p1 vdd CMOSP w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1041 gnd gbar2 carry.g2 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1042 carry.carry4p0_1 carry.cinbar cout vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1043 vdd p2 carry.pbar2 vdd CMOSP w=0.72u l=0.18u
++  ad=0.5184p pd=2.88u as=0.5184p ps=2.88u
+M1044 gnd a2 pg.pg2.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1045 vdd pg.pg2.xor_bbar pg.pg2.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1046 vdd carry.pbar2 carry.carry3p0_2 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1047 gnd carry.t2 carry.carry2n0_1 gnd CMOSN w=0.99u l=0.18u
++  ad=0.7128p pd=3.42u as=0.7128p ps=3.42u
+M1048 p0 sum.sum0.cb s0 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1049 pg.pg0.genn0_1 a0 gbar0 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1050 gnd p2 carry.pg3n0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1051 vdd b0 pg.pg0.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1052 vdd gbar0 carry.g0 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1053 carry.carry3_n1 carry.pbar10 c3 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1054 vdd carry.p10 carry.t2 vdd CMOSP w=0.81u l=0.18u
++  ad=0.5832p pd=3.06u as=0.5832p ps=3.06u
+M1055 p2 sum.sum2.cb s2 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1056 gnd p0 carry.pg1n0_1 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1057 vdd pg.pg1.xor_bbar pg.pg1.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1058 vdd p0 sum.sum0.pb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1059 sum.sum3.pb c3 s3 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1060 sum.sum1.pb c1 s1 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1061 gnd carry.g2 carry.gg3n0_1 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1062 gnd b2 pg.pg2.xorn0_1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1063 vdd pg.pg3.xor_bbar pg.pg3.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1064 gnd gbar3 carry.g3 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1065 pg.pg1.xorn0_1 a1 p1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1066 vdd cin carry.cinbar vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1067 vdd p2 sum.sum2.pb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1068 vdd p3 carry.pbar32 vdd CMOSP w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1069 carry.carry3p1_1 carry.gbar10 c3 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1070 pg.pg3.xorn0_1 a3 p3 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1071 gnd b1 pg.pg1.xor_bbar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1072 vdd c1 sum.sum1.cb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1073 vdd b2 pg.pg2.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1074 carry.gg1n0_1 p1 carry.gbar10 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1075 carry.carry4_n1 carry.pbar32 cout gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1076 gnd b3 pg.pg3.xor_bbar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1077 gnd p2 carry.pbar2 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1078 vdd pg.pg0.xor_bbar pg.pg0.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1079 vdd carry.pbar32 carry.carry4p1_1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1080 vdd c3 sum.sum3.cb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1081 pg.pg1.xorp1_1 pg.pg1.xor_abar p1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1082 vdd gbar2 c3 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1083 gnd carry.g3 carry.gbar32 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1084 pg.pg3.xorp1_1 pg.pg3.xor_abar p3 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1085 vdd cin carry.t1 vdd CMOSP w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1086 gnd pg.pg1.xor_bbar pg.pg1.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1087 vdd b1 gbar1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1088 gnd pg.pg3.xor_bbar pg.pg3.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1089 pg.pg0.xorn0_1 a0 p0 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1090 gnd b0 pg.pg0.xor_bbar gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1091 vdd b2 pg.pg2.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1092 vdd a3 gbar3 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1093 pg.pg0.xorp1_1 pg.pg0.xor_abar p0 vdd CMOSP w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1094 gnd p2 sum.sum2.pb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1095 gnd cin carry.t2n0_1 gnd CMOSN w=0.63u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+M1096 gnd p0 sum.sum0.pb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1097 carry.carry3_n2 carry.pbar2 carry.carry3_n1 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1098 sum.sum2.pb sum.sum2.cb s2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1099 vdd b0 gbar0 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1100 sum.sum0.pb sum.sum0.cb s0 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1101 gnd pg.pg0.xor_bbar pg.pg0.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1102 vdd gbar0 c1 vdd CMOSP w=0.81u l=0.18u
++  ad=0.5832p pd=3.06u as=0.5832p ps=3.06u
+M1103 gnd c3 sum.sum3.cb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1104 carry.carry3p0_2 carry.pbar10 carry.carry3p0_1 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1105 gnd c1 sum.sum1.cb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1106 carry.carry2n0_1 carry.gbar10 c2 gnd CMOSN w=0.99u l=0.18u
++  ad=0.7128p pd=3.42u as=0.7128p ps=3.42u
+M1107 carry.pg3n0_1 p3 carry.pbar32 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1108 vdd pg.pg2.xor_bbar pg.pg2.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1109 carry.pg1n0_1 p1 carry.pbar10 gnd CMOSN w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1110 pg.pg1.xorp0_1 a1 p1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1111 carry.gg1_p1 carry.g0 carry.gbar10 vdd CMOSP w=1.98u l=0.18u
++  ad=1.4256p pd=5.4u as=1.4256p ps=5.4u
+M1112 gnd gbar2 carry.carry3_n2 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1113 carry.gg3n0_1 p3 carry.gbar32 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1114 pg.pg2.xorn0_1 a2 p2 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1115 pg.pg3.xorp0_1 a3 p3 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1116 vdd gbar0 carry.g0 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1117 vdd carry.pbar32 carry.carry4p0_2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1118 vdd cin carry.cinbar vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1119 carry.carry3_n1 carry.cinbar c3 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1120 gnd b3 pg.pg3.genn0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1121 gnd b2 pg.pg2.xor_bbar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1122 vdd gbar1 carry.g1 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1123 vdd carry.pbar10 carry.p10 vdd CMOSP w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1124 sum.sum0.pb cin s0 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1125 pg.pg0.xorp0_1 a0 p0 vdd CMOSP w=1.35u l=0.18u
++  ad=0.972p pd=4.14u as=0.972p ps=4.14u
+M1126 gnd carry.t1 carry.carry1n0_1 gnd CMOSN w=0.63u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+M1127 pg.pg2.xorp1_1 pg.pg2.xor_abar p2 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1128 pg.pg1.xorp1_1 pg.pg1.xor_abar p1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1129 sum.sum2.pb c2 s2 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1130 vdd cin sum.sum0.cb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1131 carry.carry4_n1 carry.pbar10 cout gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1132 vdd b2 gbar2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1133 gnd pg.pg2.xor_bbar pg.pg2.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1134 vdd a1 gbar1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1135 pg.pg3.xorp1_1 pg.pg3.xor_abar p3 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1136 vdd gbar1 carry.g1 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1137 vdd p0 carry.t1 vdd CMOSP w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1138 carry.carry4p1_1 carry.gbar10 cout vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1139 vdd c2 sum.sum2.cb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1140 p1 c1 s1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1141 vdd gbar2 carry.g2 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1142 pg.pg1.xorn1_1 pg.pg1.xor_abar p1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1143 gnd gbar0 carry.g0 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1144 p3 c3 s3 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1145 pg.pg0.xorp1_1 pg.pg0.xor_abar p0 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1146 carry.t2n0_1 carry.p10 carry.t2 gnd CMOSN w=0.63u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+M1147 pg.pg3.xorn1_1 pg.pg3.xor_abar p3 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1148 carry.carry3_n2 carry.gbar10 carry.carry3_n1 gnd CMOSN w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1149 vdd b1 pg.pg1.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1150 vdd a0 gbar0 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1151 gnd carry.pbar10 carry.p10 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1152 gnd cin carry.cinbar gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1153 vdd a1 pg.pg1.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1154 vdd b3 pg.pg3.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1155 vdd carry.gbar32 cout vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1156 vdd p0 carry.pbar10 vdd CMOSP w=0.72u l=0.18u
++  ad=0.5184p pd=2.88u as=0.5184p ps=2.88u
+M1157 carry.gg3_p1 carry.g2 carry.gbar32 vdd CMOSP w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1158 vdd a3 pg.pg3.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1159 pg.pg0.xorn1_1 pg.pg0.xor_abar p0 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1160 vdd gbar3 carry.g3 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1161 carry.carry3p0_1 carry.cinbar c3 vdd CMOSP w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1162 carry.carry4_n2 carry.pbar32 carry.carry4_n1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1163 gnd gbar1 carry.g1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1164 gnd b1 pg.pg1.genn0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1165 pg.pg2.xorp0_1 a2 p2 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1166 vdd b0 pg.pg0.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1167 gnd c2 sum.sum2.cb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1168 gnd cin sum.sum0.cb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1169 gnd cin carry.t1n0_1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1170 vdd a0 pg.pg0.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1171 carry.carry4p0_2 carry.pbar10 carry.carry4p0_1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1172 pg.pg1.xorp0_1 a1 p1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1173 p3 sum.sum3.cb s3 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1174 carry.gg1_p1 p1 carry.gbar10 vdd CMOSP w=1.98u l=0.18u
++  ad=1.4256p pd=5.4u as=1.4256p ps=5.4u
+M1175 p1 sum.sum1.cb s1 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1176 pg.pg3.xorp0_1 a3 p3 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1177 pg.pg3.genn0_1 a3 gbar3 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1178 vdd p3 sum.sum3.pb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1179 vdd p1 sum.sum1.pb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1180 gnd carry.gbar32 carry.carry4_n2 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1181 gnd a1 pg.pg1.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1182 pg.pg2.xorp1_1 pg.pg2.xor_abar p2 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1183 vdd pg.pg1.xor_bbar pg.pg1.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1184 vdd carry.g1 carry.gg1_p1 vdd CMOSP w=1.98u l=0.18u
++  ad=1.4256p pd=5.4u as=1.4256p ps=5.4u
+M1185 carry.carry4_n1 carry.cinbar cout gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1186 gnd a3 pg.pg3.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1187 gnd b0 pg.pg0.genn0_1 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1188 vdd a2 gbar2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1189 carry.carry1n0_1 gbar0 c1 gnd CMOSN w=0.63u l=0.18u
++  ad=0.4536p pd=2.7u as=0.4536p ps=2.7u
+M1190 pg.pg0.xorp0_1 a0 p0 vdd CMOSP w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1191 vdd pg.pg3.xor_bbar pg.pg3.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+C0 pg.pg0.xor_bbar pg.pg0.xor_abar 0.05711f
+C1 pg.pg0.xor_bbar p0 0.04278f
+C2 pg.pg0.xor_bbar pg.pg0.xorp0_1 0.20674f
+C3 pg.pg0.xor_bbar pg.pg0.xorp1_1 0.05731f
+C4 pg.pg0.xor_bbar pg.pg0.xorn0_1 0.02866f
+C5 pg.pg0.xor_bbar pg.pg0.xorn1_1 0.05925f
+C6 pg.pg0.xor_bbar vdd 0.62554f
+C7 pg.pg0.xor_bbar gnd 0.1807f
+C8 pg.pg0.xor_bbar a0 0.05691f
+C9 pg.pg0.xor_bbar b0 0.16725f
+C10 pg.pg0.xor_abar p0 0.2276f
+C11 pg.pg0.xor_abar pg.pg0.xorp0_1 0.05711f
+C12 pg.pg0.xor_abar pg.pg0.xorp1_1 0.18287f
+C13 pg.pg0.xor_abar pg.pg0.xorn0_1 0.02866f
+C14 pg.pg0.xor_abar pg.pg0.xorn1_1 0.05925f
+C15 pg.pg0.xor_abar vdd 0.54765f
+C16 pg.pg0.xor_abar gnd 0.12885f
+C17 pg.pg0.xor_abar a0 0.14295f
+C18 pg.pg0.xor_abar b0 0.05691f
+C19 pg.pg1.xor_bbar pg.pg1.xor_abar 0.05711f
+C20 pg.pg1.xor_bbar p1 0.04278f
+C21 pg.pg1.xor_bbar pg.pg1.xorp0_1 0.20674f
+C22 pg.pg1.xor_bbar pg.pg1.xorp1_1 0.05731f
+C23 pg.pg1.xor_bbar pg.pg1.xorn0_1 0.02866f
+C24 pg.pg1.xor_bbar pg.pg1.xorn1_1 0.05925f
+C25 pg.pg1.xor_bbar vdd 0.62554f
+C26 pg.pg1.xor_bbar gnd 0.12934f
+C27 pg.pg1.xor_bbar a1 0.05691f
+C28 pg.pg1.xor_bbar b1 0.16701f
+C29 pg.pg1.xor_abar p1 0.2276f
+C30 pg.pg1.xor_abar pg.pg1.xorp0_1 0.05711f
+C31 pg.pg1.xor_abar pg.pg1.xorp1_1 0.18287f
+C32 pg.pg1.xor_abar pg.pg1.xorn0_1 0.02866f
+C33 pg.pg1.xor_abar pg.pg1.xorn1_1 0.05925f
+C34 pg.pg1.xor_abar vdd 0.53366f
+C35 pg.pg1.xor_abar gnd 0.12885f
+C36 pg.pg1.xor_abar a1 0.14295f
+C37 pg.pg1.xor_abar b1 0.05691f
+C38 pg.pg2.xor_bbar pg.pg2.xor_abar 0.05711f
+C39 pg.pg2.xor_bbar p2 0.04278f
+C40 pg.pg2.xor_bbar pg.pg2.xorp0_1 0.20674f
+C41 pg.pg2.xor_bbar pg.pg2.xorp1_1 0.05731f
+C42 pg.pg2.xor_bbar pg.pg2.xorn0_1 0.02866f
+C43 pg.pg2.xor_bbar pg.pg2.xorn1_1 0.05925f
+C44 pg.pg2.xor_bbar vdd 0.62554f
+C45 pg.pg2.xor_bbar gnd 0.12934f
+C46 pg.pg2.xor_bbar a2 0.05691f
+C47 pg.pg2.xor_bbar b2 0.16701f
+C48 pg.pg2.xor_abar p2 0.2276f
+C49 pg.pg2.xor_abar pg.pg2.xorp0_1 0.05711f
+C50 pg.pg2.xor_abar pg.pg2.xorp1_1 0.18287f
+C51 pg.pg2.xor_abar pg.pg2.xorn0_1 0.02866f
+C52 pg.pg2.xor_abar pg.pg2.xorn1_1 0.05925f
+C53 pg.pg2.xor_abar vdd 0.53366f
+C54 pg.pg2.xor_abar gnd 0.12885f
+C55 pg.pg2.xor_abar a2 0.14295f
+C56 pg.pg2.xor_abar b2 0.05691f
+C57 pg.pg3.xor_bbar pg.pg3.xor_abar 0.05711f
+C58 pg.pg3.xor_bbar p3 0.04278f
+C59 pg.pg3.xor_bbar pg.pg3.xorp0_1 0.20674f
+C60 pg.pg3.xor_bbar pg.pg3.xorp1_1 0.05731f
+C61 pg.pg3.xor_bbar pg.pg3.xorn0_1 0.02866f
+C62 pg.pg3.xor_bbar pg.pg3.xorn1_1 0.05925f
+C63 pg.pg3.xor_bbar vdd 0.62554f
+C64 pg.pg3.xor_bbar gnd 0.12934f
+C65 pg.pg3.xor_bbar a3 0.05691f
+C66 pg.pg3.xor_bbar b3 0.16701f
+C67 pg.pg3.xor_abar p3 0.2276f
+C68 pg.pg3.xor_abar pg.pg3.xorp0_1 0.05711f
+C69 pg.pg3.xor_abar pg.pg3.xorp1_1 0.18287f
+C70 pg.pg3.xor_abar pg.pg3.xorn0_1 0.02866f
+C71 pg.pg3.xor_abar pg.pg3.xorn1_1 0.05925f
+C72 pg.pg3.xor_abar vdd 0.53366f
+C73 pg.pg3.xor_abar gnd 0.12885f
+C74 pg.pg3.xor_abar a3 0.14295f
+C75 pg.pg3.xor_abar b3 0.05691f
+C76 gbar0 gbar1 0.02845f
+C77 gbar0 gbar2 0.05691f
+C78 gbar0 gbar3 0.02845f
+C79 gbar0 p2 0.02856f
+C80 gbar0 p1 0.02845f
+C81 gbar0 p0 0.02856f
+C82 gbar0 carry.g0 0.32764f
+C83 gbar0 carry.g1 0.07134f
+C84 gbar0 p3 0.02845f
+C85 gbar0 carry.g2 0.07114f
+C86 gbar0 carry.g3 0.07144f
+C87 gbar0 carry.pbar10 0.07154f
+C88 gbar0 carry.t1 0.05711f
+C89 gbar0 carry.p10 0.02845f
+C90 gbar0 carry.gbar10 0.05711f
+C91 gbar0 carry.cinbar 0.05691f
+C92 gbar0 carry.pbar2 0.02856f
+C93 gbar0 carry.pbar32 0.04288f
+C94 gbar0 carry.gbar32 0.02845f
+C95 gbar0 c1 0.16462f
+C96 gbar0 carry.gg1_p1 0.04278f
+C97 gbar0 carry.gg3_p1 0.04278f
+C98 gbar0 pg.pg0.genn0_1 0.04921f
+C99 gbar0 carry.pg1n0_1 0.02845f
+C100 gbar0 carry.gg1n0_1 0.02856f
+C101 gbar0 carry.pg3n0_1 0.02856f
+C102 gbar0 carry.gg3n0_1 0.02856f
+C103 gbar0 carry.t1n0_1 0.02856f
+C104 gbar0 carry.carry1n0_1 0.1234f
+C105 gbar0 vdd 1.06719f
+C106 gbar0 gnd 0.27014f
+C107 gbar0 a0 0.35449f
+C108 gbar0 b0 0.09613f
+C109 gbar0 a1 0.01423f
+C110 gbar0 b1 0.01433f
+C111 gbar0 a2 0.01423f
+C112 gbar0 b2 0.01433f
+C113 gbar0 a3 0.01423f
+C114 gbar0 b3 0.01433f
+C115 gbar0 cin 0.08536f
+C116 gbar1 gbar2 0.01423f
+C117 gbar1 gbar3 0.01423f
+C118 gbar1 p2 0.01433f
+C119 gbar1 p1 0.01433f
+C120 gbar1 p0 0.02856f
+C121 gbar1 carry.g0 0.01423f
+C122 gbar1 carry.g1 0.23963f
+C123 gbar1 p3 0.01433f
+C124 gbar1 pg.pg1.genn0_1 0.04921f
+C125 gbar1 vdd 0.8107f
+C126 gbar1 gnd 0.21797f
+C127 gbar1 a1 0.43801f
+C128 gbar1 b1 0.09613f
+C129 gbar1 a2 0.01423f
+C130 gbar1 b2 0.01433f
+C131 gbar1 a3 0.01423f
+C132 gbar1 b3 0.01433f
+C133 gbar2 gbar3 0.02845f
+C134 gbar2 p2 0.02856f
+C135 gbar2 p1 0.04268f
+C136 gbar2 p0 0.04278f
+C137 gbar2 carry.g0 0.04258f
+C138 gbar2 carry.g1 0.04268f
+C139 gbar2 p3 0.02845f
+C140 gbar2 carry.g2 0.37547f
+C141 gbar2 carry.g3 0.07144f
+C142 gbar2 carry.pbar10 0.1002f
+C143 gbar2 carry.t1 0.07144f
+C144 gbar2 carry.gbar10 0.11433f
+C145 gbar2 carry.cinbar 0.08547f
+C146 gbar2 carry.pbar2 0.08587f
+C147 gbar2 carry.pbar32 0.04288f
+C148 gbar2 carry.gbar32 0.02856f
+C149 gbar2 c1 0.01433f
+C150 gbar2 c2 0.01423f
+C151 gbar2 c3 0.05564f
+C152 gbar2 carry.gg1_p1 0.04278f
+C153 gbar2 carry.gg3_p1 0.04278f
+C154 gbar2 pg.pg2.genn0_1 0.04921f
+C155 gbar2 carry.pg1n0_1 0.02845f
+C156 gbar2 carry.gg1n0_1 0.02856f
+C157 gbar2 carry.pg3n0_1 0.02856f
+C158 gbar2 carry.gg3n0_1 0.02856f
+C159 gbar2 carry.t1n0_1 0.02856f
+C160 gbar2 carry.carry1n0_1 0.02856f
+C161 gbar2 carry.carry3_n2 0.09505f
+C162 gbar2 vdd 1.06658f
+C163 gbar2 gnd 0.29582f
+C164 gbar2 a2 0.44994f
+C165 gbar2 b2 0.09613f
+C166 gbar2 a3 0.01423f
+C167 gbar2 b3 0.01433f
+C168 gbar2 cin 0.11402f
+C169 gbar3 p2 0.02856f
+C170 gbar3 p1 0.02856f
+C171 gbar3 p0 0.02856f
+C172 gbar3 carry.g0 0.01423f
+C173 gbar3 carry.g1 0.01423f
+C174 gbar3 p3 0.01433f
+C175 gbar3 carry.g2 0.01423f
+C176 gbar3 carry.g3 0.26349f
+C177 gbar3 pg.pg3.genn0_1 0.04921f
+C178 gbar3 vdd 0.78321f
+C179 gbar3 gnd 0.19555f
+C180 gbar3 a3 0.46187f
+C181 gbar3 b3 0.09613f
+C182 p2 p1 0.04278f
+C183 p2 p0 0.07134f
+C184 p2 carry.g0 0.04258f
+C185 p2 carry.g1 0.04268f
+C186 p2 p3 0.07124f
+C187 p2 carry.g2 0.01423f
+C188 p2 carry.g3 0.01423f
+C189 p2 carry.pbar10 0.04288f
+C190 p2 carry.gbar10 0.05711f
+C191 p2 carry.cinbar 0.05691f
+C192 p2 carry.pbar2 0.25797f
+C193 p2 carry.pbar32 0.09422f
+C194 p2 c1 0.02866f
+C195 p2 c2 0.09603f
+C196 p2 sum.sum2.cb 0.11415f
+C197 p2 c3 0.01433f
+C198 p2 pg.pg2.xorp0_1 0.09862f
+C199 p2 pg.pg2.xorp1_1 0.09862f
+C200 p2 carry.gg1_p1 0.04278f
+C201 p2 sum.sum2.pb 0.16301f
+C202 p2 pg.pg2.xorn0_1 0.04941f
+C203 p2 pg.pg2.xorn1_1 0.02076f
+C204 p2 carry.pg1n0_1 0.02845f
+C205 p2 carry.gg1n0_1 0.02856f
+C206 p2 carry.pg3n0_1 0.11147f
+C207 p2 vdd 1.56241f
+C208 p2 gnd 0.5164f
+C209 p2 a2 0.18446f
+C210 p2 b2 0.07144f
+C211 p2 a3 0.01423f
+C212 p2 b3 0.01433f
+C213 p2 cin 0.07124f
+C214 p2 cout 0.01433f
+C215 p2 s0 0.01433f
+C216 p2 s1 0.01433f
+C217 p2 s2 0.08415f
+C218 p1 p0 0.08536f
+C219 p1 carry.g0 0.02835f
+C220 p1 carry.g1 0.01413f
+C221 p1 p3 0.02866f
+C222 p1 carry.g2 0.01413f
+C223 p1 carry.g3 0.01413f
+C224 p1 carry.pbar10 0.28413f
+C225 p1 carry.gbar10 0.13858f
+C226 p1 carry.cinbar 0.01413f
+C227 p1 carry.pbar2 0.01413f
+C228 p1 c1 0.09603f
+C229 p1 sum.sum1.cb 0.11415f
+C230 p1 c2 0.01433f
+C231 p1 c3 0.01433f
+C232 p1 pg.pg1.xorp0_1 0.09862f
+C233 p1 pg.pg1.xorp1_1 0.09862f
+C234 p1 carry.gg1_p1 0.03914f
+C235 p1 sum.sum1.pb 0.16301f
+C236 p1 pg.pg1.xorn0_1 0.04941f
+C237 p1 pg.pg1.xorn1_1 0.02076f
+C238 p1 carry.pg1n0_1 0.24282f
+C239 p1 carry.gg1n0_1 0.09954f
+C240 p1 vdd 1.48184f
+C241 p1 gnd 0.50162f
+C242 p1 a1 0.18446f
+C243 p1 b1 0.07144f
+C244 p1 a2 0.01423f
+C245 p1 b2 0.01433f
+C246 p1 a3 0.01423f
+C247 p1 b3 0.01433f
+C248 p1 cin 0.04278f
+C249 p1 cout 0.01433f
+C250 p1 s0 0.01433f
+C251 p1 s1 0.08415f
+C252 p0 carry.g0 0.04258f
+C253 p0 carry.g1 0.04268f
+C254 p0 p3 0.08526f
+C255 p0 carry.g2 0.04258f
+C256 p0 carry.g3 0.04268f
+C257 p0 carry.pbar10 0.09822f
+C258 p0 carry.t1 0.11494f
+C259 p0 carry.p10 0.02845f
+C260 p0 carry.gbar10 0.05691f
+C261 p0 carry.cinbar 0.01423f
+C262 p0 carry.pbar2 0.01423f
+C263 p0 carry.pbar32 0.04268f
+C264 p0 carry.gbar32 0.05691f
+C265 p0 sum.sum0.cb 0.11415f
+C266 p0 c1 0.01433f
+C267 p0 c2 0.01433f
+C268 p0 c3 0.01433f
+C269 p0 pg.pg0.xorp0_1 0.09862f
+C270 p0 pg.pg0.xorp1_1 0.09862f
+C271 p0 carry.gg1_p1 0.04268f
+C272 p0 carry.gg3_p1 0.04268f
+C273 p0 sum.sum0.pb 0.16301f
+C274 p0 pg.pg0.xorn0_1 0.04941f
+C275 p0 pg.pg0.xorn1_1 0.02076f
+C276 p0 carry.pg1n0_1 0.21446f
+C277 p0 carry.gg1n0_1 0.02845f
+C278 p0 carry.pg3n0_1 0.02845f
+C279 p0 carry.gg3n0_1 0.02845f
+C280 p0 carry.t1n0_1 0.08785f
+C281 p0 vdd 1.56991f
+C282 p0 gnd 0.51782f
+C283 p0 a0 0.18446f
+C284 p0 b0 0.07144f
+C285 p0 a1 0.01423f
+C286 p0 b1 0.01433f
+C287 p0 a2 0.01423f
+C288 p0 b2 0.01433f
+C289 p0 a3 0.01423f
+C290 p0 b3 0.01433f
+C291 p0 cin 0.15314f
+C292 p0 cout 0.01433f
+C293 p0 s0 0.08415f
+C294 carry.g0 carry.g1 0.04288f
+C295 carry.g0 carry.g2 0.04288f
+C296 carry.g0 carry.g3 0.04288f
+C297 carry.g0 carry.pbar10 0.04288f
+C298 carry.g0 carry.gbar10 0.14158f
+C299 carry.g0 carry.cinbar 0.05721f
+C300 carry.g0 carry.pbar2 0.02856f
+C301 carry.g0 carry.gg1_p1 0.11313f
+C302 carry.g0 carry.pg1n0_1 0.02845f
+C303 carry.g0 carry.gg1n0_1 0.1593f
+C304 carry.g0 vdd 0.48284f
+C305 carry.g0 gnd 0.13274f
+C306 carry.g0 cin 0.04258f
+C307 carry.g1 carry.g2 0.04288f
+C308 carry.g1 carry.g3 0.04288f
+C309 carry.g1 carry.pbar10 0.04288f
+C310 carry.g1 carry.gbar10 0.19989f
+C311 carry.g1 carry.cinbar 0.05721f
+C312 carry.g1 carry.pbar2 0.02856f
+C313 carry.g1 carry.gg1_p1 0.15351f
+C314 carry.g1 carry.pg1n0_1 0.02845f
+C315 carry.g1 carry.gg1n0_1 0.02866f
+C316 carry.g1 vdd 0.52607f
+C317 carry.g1 gnd 0.13274f
+C318 carry.g1 cin 0.04268f
+C319 p3 carry.g2 0.02856f
+C320 p3 carry.g3 0.01433f
+C321 p3 carry.pbar10 0.01433f
+C322 p3 carry.gbar10 0.01433f
+C323 p3 carry.cinbar 0.01433f
+C324 p3 carry.pbar2 0.01433f
+C325 p3 carry.pbar32 0.21293f
+C326 p3 carry.gbar32 0.13904f
+C327 p3 c1 0.02866f
+C328 p3 c2 0.02866f
+C329 p3 c3 0.09603f
+C330 p3 sum.sum3.cb 0.11415f
+C331 p3 pg.pg3.xorp0_1 0.09862f
+C332 p3 pg.pg3.xorp1_1 0.09862f
+C333 p3 carry.gg3_p1 0.03912f
+C334 p3 sum.sum3.pb 0.16301f
+C335 p3 pg.pg3.xorn0_1 0.04941f
+C336 p3 pg.pg3.xorn1_1 0.02076f
+C337 p3 carry.pg3n0_1 0.17123f
+C338 p3 carry.gg3n0_1 0.10002f
+C339 p3 vdd 1.47659f
+C340 p3 gnd 0.48787f
+C341 p3 a3 0.18446f
+C342 p3 b3 0.07144f
+C343 p3 cin 0.04278f
+C344 p3 cout 0.01433f
+C345 p3 s0 0.01433f
+C346 p3 s1 0.01433f
+C347 p3 s2 0.01433f
+C348 p3 s3 0.08415f
+C349 carry.g2 carry.g3 0.04288f
+C350 carry.g2 carry.pbar10 0.04288f
+C351 carry.g2 carry.gbar10 0.05731f
+C352 carry.g2 carry.cinbar 0.05721f
+C353 carry.g2 carry.pbar2 0.02856f
+C354 carry.g2 carry.pbar32 0.02845f
+C355 carry.g2 carry.gbar32 0.0793f
+C356 carry.g2 carry.gg1_p1 0.04299f
+C357 carry.g2 carry.gg3_p1 0.12483f
+C358 carry.g2 carry.pg1n0_1 0.02845f
+C359 carry.g2 carry.gg1n0_1 0.02866f
+C360 carry.g2 carry.gg3n0_1 0.14326f
+C361 carry.g2 vdd 0.50959f
+C362 carry.g2 gnd 0.15086f
+C363 carry.g2 cin 0.04268f
+C364 carry.g3 carry.pbar10 0.04288f
+C365 carry.g3 carry.gbar10 0.05731f
+C366 carry.g3 carry.cinbar 0.05721f
+C367 carry.g3 carry.pbar2 0.02856f
+C368 carry.g3 carry.pbar32 0.02856f
+C369 carry.g3 carry.gbar32 0.11195f
+C370 carry.g3 carry.gg1_p1 0.04299f
+C371 carry.g3 carry.gg3_p1 0.12504f
+C372 carry.g3 carry.pg1n0_1 0.02845f
+C373 carry.g3 carry.gg1n0_1 0.02866f
+C374 carry.g3 vdd 0.56308f
+C375 carry.g3 gnd 0.15086f
+C376 carry.g3 cin 0.04278f
+C377 carry.pbar10 carry.p10 0.1388f
+C378 carry.pbar10 carry.gbar10 0.11453f
+C379 carry.pbar10 carry.cinbar 0.11453f
+C380 carry.pbar10 carry.pbar2 0.1002f
+C381 carry.pbar10 carry.pbar32 0.08597f
+C382 carry.pbar10 carry.gbar32 0.08557f
+C383 carry.pbar10 c1 0.01433f
+C384 carry.pbar10 c2 0.01423f
+C385 carry.pbar10 c3 0.10173f
+C386 carry.pbar10 carry.gg1_p1 0.04299f
+C387 carry.pbar10 carry.carry3p0_1 0.06298f
+C388 carry.pbar10 carry.carry3p0_2 0.06298f
+C389 carry.pbar10 carry.carry4p0_1 0.06298f
+C390 carry.pbar10 carry.carry4p0_2 0.06298f
+C391 carry.pbar10 carry.pg1n0_1 0.04921f
+C392 carry.pbar10 carry.gg1n0_1 0.02866f
+C393 carry.pbar10 carry.carry3_n1 0.09944f
+C394 carry.pbar10 carry.carry4_n1 0.09968f
+C395 carry.pbar10 vdd 1.02162f
+C396 carry.pbar10 gnd 0.29256f
+C397 carry.pbar10 cin 0.07154f
+C398 carry.pbar10 cout 0.10198f
+C399 carry.t1 carry.p10 0.07144f
+C400 carry.t1 carry.pbar32 0.07154f
+C401 carry.t1 carry.gbar32 0.07144f
+C402 carry.t1 c1 0.05574f
+C403 carry.t1 carry.t1n0_1 0.04939f
+C404 carry.t1 carry.carry1n0_1 0.17123f
+C405 carry.t1 vdd 0.56148f
+C406 carry.t1 gnd 0.17791f
+C407 carry.t1 cin 0.15818f
+C408 carry.p10 carry.t2 0.13856f
+C409 carry.p10 c1 0.01423f
+C410 carry.p10 carry.t1n0_1 0.02856f
+C411 carry.p10 carry.carry1n0_1 0.02845f
+C412 carry.p10 carry.t2n0_1 0.05925f
+C413 carry.p10 vdd 0.46846f
+C414 carry.p10 gnd 0.18874f
+C415 carry.p10 cin 0.04278f
+C416 carry.gbar10 carry.t2 0.02856f
+C417 carry.gbar10 carry.cinbar 0.11453f
+C418 carry.gbar10 carry.pbar2 0.11453f
+C419 carry.gbar10 carry.pbar32 0.08587f
+C420 carry.gbar10 carry.gbar32 0.08567f
+C421 carry.gbar10 c1 0.01433f
+C422 carry.gbar10 c2 0.28393f
+C423 carry.gbar10 c3 0.06967f
+C424 carry.gbar10 carry.gg1_p1 0.0845f
+C425 carry.gbar10 carry.carry3p1_1 0.03912f
+C426 carry.gbar10 carry.carry4p1_1 0.03912f
+C427 carry.gbar10 carry.gg1n0_1 0.04941f
+C428 carry.gbar10 carry.carry2n0_1 0.07119f
+C429 carry.gbar10 carry.carry3_n1 0.08521f
+C430 carry.gbar10 carry.carry3_n2 0.10938f
+C431 carry.gbar10 carry.carry4_n1 0.08545f
+C432 carry.gbar10 carry.carry4_n2 0.10962f
+C433 carry.gbar10 vdd 1.03352f
+C434 carry.gbar10 gnd 0.34547f
+C435 carry.gbar10 cin 0.05711f
+C436 carry.gbar10 cout 0.06967f
+C437 carry.t2 carry.gbar32 0.07154f
+C438 carry.t2 c2 0.05564f
+C439 carry.t2 carry.t2n0_1 0.02076f
+C440 carry.t2 carry.carry2n0_1 0.07119f
+C441 carry.t2 vdd 0.55311f
+C442 carry.t2 gnd 0.16024f
+C443 carry.t2 cin 0.09144f
+C444 carry.cinbar carry.pbar2 0.08577f
+C445 carry.cinbar carry.pbar32 0.05711f
+C446 carry.cinbar carry.gbar32 0.05691f
+C447 carry.cinbar c1 0.01433f
+C448 carry.cinbar c2 0.01423f
+C449 carry.cinbar c3 0.25997f
+C450 carry.cinbar carry.gg1_p1 0.04299f
+C451 carry.cinbar carry.carry3p0_1 0.06298f
+C452 carry.cinbar carry.carry4p0_1 0.06298f
+C453 carry.cinbar carry.pg1n0_1 0.02845f
+C454 carry.cinbar carry.gg1n0_1 0.02866f
+C455 carry.cinbar carry.carry3_n1 0.08541f
+C456 carry.cinbar carry.carry4_n1 0.08565f
+C457 carry.cinbar vdd 0.80121f
+C458 carry.cinbar gnd 0.2697f
+C459 carry.cinbar cin 0.50764f
+C460 carry.cinbar cout 0.26021f
+C461 carry.pbar2 carry.pbar32 0.05731f
+C462 carry.pbar2 carry.gbar32 0.05711f
+C463 carry.pbar2 c1 0.01433f
+C464 carry.pbar2 c2 0.01423f
+C465 carry.pbar2 c3 0.13009f
+C466 carry.pbar2 carry.gg1_p1 0.04299f
+C467 carry.pbar2 carry.carry3p0_2 0.06298f
+C468 carry.pbar2 carry.carry3p1_1 0.03912f
+C469 carry.pbar2 carry.pg1n0_1 0.02845f
+C470 carry.pbar2 carry.gg1n0_1 0.02866f
+C471 carry.pbar2 carry.carry3_n1 0.17072f
+C472 carry.pbar2 carry.carry3_n2 0.1235f
+C473 carry.pbar2 vdd 0.70784f
+C474 carry.pbar2 gnd 0.21793f
+C475 carry.pbar2 cin 0.01423f
+C476 carry.pbar32 carry.gbar32 0.05711f
+C477 carry.pbar32 c1 0.01433f
+C478 carry.pbar32 c2 0.01423f
+C479 carry.pbar32 c3 0.01423f
+C480 carry.pbar32 carry.gg3_p1 0.04278f
+C481 carry.pbar32 carry.carry4p0_2 0.06298f
+C482 carry.pbar32 carry.carry4p1_1 0.03912f
+C483 carry.pbar32 carry.pg3n0_1 0.04931f
+C484 carry.pbar32 carry.gg3n0_1 0.02856f
+C485 carry.pbar32 carry.t1n0_1 0.02866f
+C486 carry.pbar32 carry.carry1n0_1 0.02856f
+C487 carry.pbar32 carry.carry4_n1 0.17121f
+C488 carry.pbar32 carry.carry4_n2 0.12375f
+C489 carry.pbar32 vdd 0.85879f
+C490 carry.pbar32 gnd 0.25912f
+C491 carry.pbar32 cin 0.04288f
+C492 carry.pbar32 cout 0.13033f
+C493 carry.gbar32 c1 0.01423f
+C494 carry.gbar32 c2 0.01423f
+C495 carry.gbar32 c3 0.01423f
+C496 carry.gbar32 carry.gg3_p1 0.08429f
+C497 carry.gbar32 carry.carry3p0_1 0.02845f
+C498 carry.gbar32 carry.carry3p0_2 0.02845f
+C499 carry.gbar32 carry.carry4p0_1 0.02845f
+C500 carry.gbar32 carry.carry4p0_2 0.02845f
+C501 carry.gbar32 carry.gg3n0_1 0.04927f
+C502 carry.gbar32 carry.t1n0_1 0.02856f
+C503 carry.gbar32 carry.carry1n0_1 0.02845f
+C504 carry.gbar32 carry.carry3_n2 0.04268f
+C505 carry.gbar32 carry.carry4_n2 0.12594f
+C506 carry.gbar32 vdd 0.59573f
+C507 carry.gbar32 gnd 0.30045f
+C508 carry.gbar32 cin 0.05701f
+C509 carry.gbar32 cout 0.05564f
+C510 sum.sum0.cb sum.sum0.pb 0.11989f
+C511 sum.sum0.cb vdd 0.40781f
+C512 sum.sum0.cb gnd 0.20556f
+C513 sum.sum0.cb cin 0.20109f
+C514 sum.sum0.cb s0 0.1629f
+C515 c1 sum.sum1.cb 0.20109f
+C516 c1 c2 0.01433f
+C517 c1 c3 0.01433f
+C518 c1 sum.sum1.pb 0.09783f
+C519 c1 carry.carry1n0_1 0.04921f
+C520 c1 vdd 0.83946f
+C521 c1 gnd 0.30855f
+C522 c1 cin 0.02866f
+C523 c1 cout 0.01433f
+C524 c1 s0 0.01433f
+C525 c1 s1 0.1292f
+C526 sum.sum1.cb sum.sum1.pb 0.11989f
+C527 sum.sum1.cb vdd 0.40781f
+C528 sum.sum1.cb gnd 0.20556f
+C529 sum.sum1.cb s1 0.1629f
+C530 c2 sum.sum2.cb 0.20109f
+C531 c2 c3 0.01433f
+C532 c2 sum.sum2.pb 0.09783f
+C533 c2 carry.carry2n0_1 0.04921f
+C534 c2 vdd 0.83593f
+C535 c2 gnd 0.26782f
+C536 c2 cin 0.01433f
+C537 c2 cout 0.01433f
+C538 c2 s0 0.01433f
+C539 c2 s1 0.01433f
+C540 c2 s2 0.1292f
+C541 sum.sum2.cb sum.sum2.pb 0.11989f
+C542 sum.sum2.cb vdd 0.40781f
+C543 sum.sum2.cb gnd 0.20556f
+C544 sum.sum2.cb s2 0.1629f
+C545 c3 sum.sum3.cb 0.20109f
+C546 c3 carry.carry3p0_1 0.04921f
+C547 c3 carry.carry3p0_2 0.02845f
+C548 c3 carry.carry3p1_1 0.04921f
+C549 c3 sum.sum3.pb 0.09783f
+C550 c3 carry.carry3_n1 0.1334f
+C551 c3 carry.carry3_n2 0.04268f
+C552 c3 vdd 1.00865f
+C553 c3 gnd 0.33283f
+C554 c3 cin 0.01433f
+C555 c3 cout 0.01433f
+C556 c3 s0 0.01433f
+C557 c3 s1 0.01433f
+C558 c3 s2 0.01433f
+C559 c3 s3 0.1292f
+C560 sum.sum3.cb sum.sum3.pb 0.11989f
+C561 sum.sum3.cb vdd 0.40781f
+C562 sum.sum3.cb gnd 0.20556f
+C563 sum.sum3.cb s3 0.1629f
+C564 pg.pg0.xorp0_1 vdd 0.33732f
+C565 pg.pg0.xorp0_1 a0 0.11108f
+C566 pg.pg0.xorp0_1 b0 0.05711f
+C567 pg.pg0.xorp1_1 vdd 0.33732f
+C568 pg.pg0.xorp1_1 a0 0.05691f
+C569 pg.pg0.xorp1_1 b0 0.13495f
+C570 pg.pg1.xorp0_1 vdd 0.33361f
+C571 pg.pg1.xorp0_1 a1 0.11108f
+C572 pg.pg1.xorp0_1 b1 0.05711f
+C573 pg.pg1.xorp1_1 vdd 0.33361f
+C574 pg.pg1.xorp1_1 a1 0.05691f
+C575 pg.pg1.xorp1_1 b1 0.13495f
+C576 pg.pg2.xorp0_1 vdd 0.33361f
+C577 pg.pg2.xorp0_1 a2 0.11108f
+C578 pg.pg2.xorp0_1 b2 0.05711f
+C579 pg.pg2.xorp1_1 vdd 0.33361f
+C580 pg.pg2.xorp1_1 a2 0.05691f
+C581 pg.pg2.xorp1_1 b2 0.13495f
+C582 pg.pg3.xorp0_1 vdd 0.33361f
+C583 pg.pg3.xorp0_1 a3 0.11108f
+C584 pg.pg3.xorp0_1 b3 0.05711f
+C585 pg.pg3.xorp1_1 vdd 0.33361f
+C586 pg.pg3.xorp1_1 a3 0.05691f
+C587 pg.pg3.xorp1_1 b3 0.13495f
+C588 carry.gg1_p1 vdd 0.23106f
+C589 carry.gg1_p1 cin 0.04278f
+C590 carry.gg3_p1 vdd 0.25969f
+C591 carry.gg3_p1 gnd 0
+C592 carry.gg3_p1 cin 0.04278f
+C593 carry.carry3p0_1 carry.carry3p0_2 0.02076f
+C594 carry.carry3p0_1 carry.carry3_n1 0.02845f
+C595 carry.carry3p0_1 vdd 0.14262f
+C596 carry.carry3p0_2 carry.carry3_n1 0.02845f
+C597 carry.carry3p0_2 vdd 0.16338f
+C598 carry.carry3p1_1 vdd 0.16338f
+C599 carry.carry4p0_1 carry.carry4p0_2 0.02076f
+C600 carry.carry4p0_1 carry.carry4_n1 0.02845f
+C601 carry.carry4p0_1 vdd 0.15469f
+C602 carry.carry4p0_1 cout 0.04921f
+C603 carry.carry4p0_2 carry.carry4_n1 0.02845f
+C604 carry.carry4p0_2 vdd 0.17544f
+C605 carry.carry4p0_2 cout 0.02845f
+C606 carry.carry4p1_1 vdd 0.17544f
+C607 carry.carry4p1_1 cout 0.04921f
+C608 sum.sum0.pb vdd 0.33096f
+C609 sum.sum0.pb gnd 0.2124f
+C610 sum.sum0.pb cin 0.09783f
+C611 sum.sum0.pb s0 0.06992f
+C612 sum.sum1.pb vdd 0.33096f
+C613 sum.sum1.pb gnd 0.2124f
+C614 sum.sum1.pb s1 0.06992f
+C615 sum.sum2.pb vdd 0.33096f
+C616 sum.sum2.pb gnd 0.2124f
+C617 sum.sum2.pb s2 0.06992f
+C618 sum.sum3.pb vdd 0.33096f
+C619 sum.sum3.pb gnd 0.2124f
+C620 sum.sum3.pb s3 0.06992f
+C621 pg.pg0.genn0_1 vdd 0.15552f
+C622 pg.pg0.genn0_1 gnd 0.20105f
+C623 pg.pg0.genn0_1 a0 0.1235f
+C624 pg.pg0.genn0_1 b0 0.09563f
+C625 pg.pg0.xorn0_1 vdd 0.15552f
+C626 pg.pg0.xorn0_1 gnd 0.15722f
+C627 pg.pg0.xorn0_1 a0 0.05925f
+C628 pg.pg0.xorn0_1 b0 0.09988f
+C629 pg.pg0.xorn1_1 vdd 0.15552f
+C630 pg.pg0.xorn1_1 gnd 0.10103f
+C631 pg.pg1.genn0_1 vdd 0.15552f
+C632 pg.pg1.genn0_1 gnd 0.18974f
+C633 pg.pg1.genn0_1 a1 0.1235f
+C634 pg.pg1.genn0_1 b1 0.09515f
+C635 pg.pg1.xorn0_1 vdd 0.15552f
+C636 pg.pg1.xorn0_1 gnd 0.10586f
+C637 pg.pg1.xorn0_1 a1 0.05925f
+C638 pg.pg1.xorn0_1 b1 0.09964f
+C639 pg.pg1.xorn1_1 vdd 0.15552f
+C640 pg.pg1.xorn1_1 gnd 0.10103f
+C641 pg.pg2.genn0_1 vdd 0.15552f
+C642 pg.pg2.genn0_1 gnd 0.18974f
+C643 pg.pg2.genn0_1 a2 0.1235f
+C644 pg.pg2.genn0_1 b2 0.09515f
+C645 pg.pg2.xorn0_1 vdd 0.15552f
+C646 pg.pg2.xorn0_1 gnd 0.10586f
+C647 pg.pg2.xorn0_1 a2 0.05925f
+C648 pg.pg2.xorn0_1 b2 0.09964f
+C649 pg.pg2.xorn1_1 vdd 0.15552f
+C650 pg.pg2.xorn1_1 gnd 0.10103f
+C651 pg.pg3.genn0_1 vdd 0.15552f
+C652 pg.pg3.genn0_1 gnd 0.18974f
+C653 pg.pg3.genn0_1 a3 0.1235f
+C654 pg.pg3.genn0_1 b3 0.09515f
+C655 pg.pg3.xorn0_1 vdd 0.15552f
+C656 pg.pg3.xorn0_1 gnd 0.10586f
+C657 pg.pg3.xorn0_1 a3 0.05925f
+C658 pg.pg3.xorn0_1 b3 0.09964f
+C659 pg.pg3.xorn1_1 vdd 0.15552f
+C660 pg.pg3.xorn1_1 gnd 0.10103f
+C661 carry.pg1n0_1 vdd 0.15552f
+C662 carry.pg1n0_1 gnd 0.10566f
+C663 carry.pg1n0_1 cin 0.02845f
+C664 carry.gg1n0_1 vdd 0.15552f
+C665 carry.gg1n0_1 gnd 0.10566f
+C666 carry.gg1n0_1 cin 0.02856f
+C667 carry.pg3n0_1 vdd 0.15552f
+C668 carry.pg3n0_1 gnd 0.18974f
+C669 carry.pg3n0_1 cin 0.02856f
+C670 carry.gg3n0_1 vdd 0.15552f
+C671 carry.gg3n0_1 gnd 0.2124f
+C672 carry.gg3n0_1 cin 0.02856f
+C673 carry.t1n0_1 vdd 0.15552f
+C674 carry.t1n0_1 gnd 0.2086f
+C675 carry.t1n0_1 cin 0.14761f
+C676 carry.carry1n0_1 vdd 0.15552f
+C677 carry.carry1n0_1 gnd 0.18955f
+C678 carry.carry1n0_1 cin 0.02856f
+C679 carry.t2n0_1 vdd 0.15552f
+C680 carry.t2n0_1 gnd 0.18955f
+C681 carry.t2n0_1 cin 0.05925f
+C682 carry.carry2n0_1 vdd 0.15552f
+C683 carry.carry2n0_1 gnd 0.10808f
+C684 carry.carry3_n1 carry.carry3_n2 0.05574f
+C685 carry.carry3_n1 vdd 0.3888f
+C686 carry.carry3_n1 gnd 0.21879f
+C687 carry.carry3_n2 vdd 0.23328f
+C688 carry.carry3_n2 gnd 0.15203f
+C689 carry.carry4_n1 carry.carry4_n2 0.05569f
+C690 carry.carry4_n1 vdd 0.3888f
+C691 carry.carry4_n1 gnd 0.46968f
+C692 carry.carry4_n1 cout 0.13333f
+C693 carry.carry4_n2 vdd 0.23328f
+C694 carry.carry4_n2 gnd 0.30254f
+C695 carry.carry4_n2 cout 0.04268f
+C696 vdd gnd 12.466f
+C697 vdd a0 0.97482f
+C698 vdd b0 1.04329f
+C699 vdd a1 0.96066f
+C700 vdd b1 1.04329f
+C701 vdd a2 0.96066f
+C702 vdd b2 1.04329f
+C703 vdd a3 0.93824f
+C704 vdd b3 1.0207f
+C705 vdd cin 1.77442f
+C706 vdd cout 0.50866f
+C707 vdd s0 0.3328f
+C708 vdd s1 0.3328f
+C709 vdd s2 0.3328f
+C710 vdd s3 0.31021f
+C711 gnd a0 0.27758f
+C712 gnd b0 0.31096f
+C713 gnd a1 0.27742f
+C714 gnd b1 0.27872f
+C715 gnd a2 0.27742f
+C716 gnd b2 0.27872f
+C717 gnd a3 0.25499f
+C718 gnd b3 0.25613f
+C719 gnd cin 0.49565f
+C720 gnd cout 0.3044f
+C721 gnd s0 0.21429f
+C722 gnd s1 0.21429f
+C723 gnd s2 0.21429f
+C724 gnd s3 0.1917f
+C725 a0 b0 0.08536f
+C726 a1 b1 0.08536f
+C727 a2 b2 0.08536f
+C728 a3 b3 0.08536f
+C729 cin cout 0.01433f
+C730 cin s0 0.1292f
+C731 s3 0 8.0608f
+C732 s2 0 8.0608f
+C733 s1 0 8.0608f
+C734 s0 0 8.0608f
+C735 cout 0 9.32424f
+C736 cin 0 22.0442f
+C737 b3 0 9.61771f
+C738 a3 0 5.8837f
+C739 b2 0 9.61771f
+C740 a2 0 5.96607f
+C741 b1 0 9.61771f
+C742 a1 0 6.04845f
+C743 b0 0 9.66346f
+C744 a0 0 6.65176f
+C745 gnd 0 54.773f
+C746 vdd 0 0.57092p
+C747 carry.carry4_n2 0 3.73595f ; **FLOATING
+C748 carry.carry4_n1 0 5.14837f ; **FLOATING
+C749 carry.carry3_n2 0 3.70198f ; **FLOATING
+C750 carry.carry3_n1 0 5.17985f ; **FLOATING
+C751 carry.carry2n0_1 0 1.99858f ; **FLOATING
+C752 carry.t2n0_1 0 1.76653f ; **FLOATING
+C753 carry.carry1n0_1 0 3.79277f ; **FLOATING
+C754 carry.t1n0_1 0 4.22522f ; **FLOATING
+C755 carry.gg3n0_1 0 3.64409f ; **FLOATING
+C756 carry.pg3n0_1 0 3.54104f ; **FLOATING
+C757 carry.gg1n0_1 0 6.23417f ; **FLOATING
+C758 carry.pg1n0_1 0 4.36446f ; **FLOATING
+C759 pg.pg3.xorn1_1 0 1.73792f ; **FLOATING
+C760 pg.pg3.xorn0_1 0 3.45588f ; **FLOATING
+C761 pg.pg3.genn0_1 0 2.36317f ; **FLOATING
+C762 pg.pg2.xorn1_1 0 1.73792f ; **FLOATING
+C763 pg.pg2.xorn0_1 0 3.45588f ; **FLOATING
+C764 pg.pg2.genn0_1 0 2.36317f ; **FLOATING
+C765 pg.pg1.xorn1_1 0 1.73792f ; **FLOATING
+C766 pg.pg1.xorn0_1 0 3.45588f ; **FLOATING
+C767 pg.pg1.genn0_1 0 2.36317f ; **FLOATING
+C768 pg.pg0.xorn1_1 0 1.73792f ; **FLOATING
+C769 pg.pg0.xorn0_1 0 3.45986f ; **FLOATING
+C770 pg.pg0.genn0_1 0 2.37351f ; **FLOATING
+C771 sum.sum3.pb 0 4.8355f ; **FLOATING
+C772 sum.sum2.pb 0 4.8355f ; **FLOATING
+C773 sum.sum1.pb 0 4.8355f ; **FLOATING
+C774 sum.sum0.pb 0 4.8355f ; **FLOATING
+C775 carry.carry4p1_1 0 1.5978f ; **FLOATING
+C776 carry.carry4p0_2 0 1.99556f ; **FLOATING
+C777 carry.carry4p0_1 0 1.99556f ; **FLOATING
+C778 carry.carry3p1_1 0 1.49504f ; **FLOATING
+C779 carry.carry3p0_2 0 1.8928f ; **FLOATING
+C780 carry.carry3p0_1 0 1.8928f ; **FLOATING
+C781 carry.gg3_p1 0 4.78055f ; **FLOATING
+C782 carry.gg1_p1 0 8.38286f ; **FLOATING
+C783 pg.pg3.xorp1_1 0 5.57592f ; **FLOATING
+C784 pg.pg3.xorp0_1 0 5.57592f ; **FLOATING
+C785 pg.pg2.xorp1_1 0 5.57592f ; **FLOATING
+C786 pg.pg2.xorp0_1 0 5.57592f ; **FLOATING
+C787 pg.pg1.xorp1_1 0 5.57592f ; **FLOATING
+C788 pg.pg1.xorp0_1 0 5.57592f ; **FLOATING
+C789 pg.pg0.xorp1_1 0 5.60675f ; **FLOATING
+C790 pg.pg0.xorp0_1 0 5.60675f ; **FLOATING
+C791 sum.sum3.cb 0 4.04757f ; **FLOATING
+C792 c3 0 18.6015f ; **FLOATING
+C793 sum.sum2.cb 0 4.04757f ; **FLOATING
+C794 c2 0 15.1904f ; **FLOATING
+C795 sum.sum1.cb 0 4.04757f ; **FLOATING
+C796 c1 0 15.5488f ; **FLOATING
+C797 sum.sum0.cb 0 4.04757f ; **FLOATING
+C798 carry.gbar32 0 7.49709f ; **FLOATING
+C799 carry.pbar32 0 11.6363f ; **FLOATING
+C800 carry.pbar2 0 14.0694f ; **FLOATING
+C801 carry.cinbar 0 17.4855f ; **FLOATING
+C802 carry.t2 0 5.75243f ; **FLOATING
+C803 carry.gbar10 0 27.2008f ; **FLOATING
+C804 carry.p10 0 3.13794f ; **FLOATING
+C805 carry.t1 0 8.94437f ; **FLOATING
+C806 carry.pbar10 0 23.7065f ; **FLOATING
+C807 carry.g3 0 11.0109f ; **FLOATING
+C808 carry.g2 0 8.84198f ; **FLOATING
+C809 p3 0 28.1585f ; **FLOATING
+C810 carry.g1 0 8.7273f ; **FLOATING
+C811 carry.g0 0 7.00179f ; **FLOATING
+C812 p0 0 29.0279f ; **FLOATING
+C813 p1 0 27.0034f ; **FLOATING
+C814 p2 0 30.1436f ; **FLOATING
+C815 gbar3 0 12.7271f ; **FLOATING
+C816 gbar2 0 18.6305f ; **FLOATING
+C817 gbar1 0 14.0207f ; **FLOATING
+C818 gbar0 0 16.4752f ; **FLOATING
+C819 pg.pg3.xor_abar 0 4.47729f ; **FLOATING
+C820 pg.pg3.xor_bbar 0 6.2057f ; **FLOATING
+C821 pg.pg2.xor_abar 0 4.47729f ; **FLOATING
+C822 pg.pg2.xor_bbar 0 6.2057f ; **FLOATING
+C823 pg.pg1.xor_abar 0 4.47729f ; **FLOATING
+C824 pg.pg1.xor_bbar 0 6.2057f ; **FLOATING
+C825 pg.pg0.xor_abar 0 4.50398f ; **FLOATING
+C826 pg.pg0.xor_bbar 0 6.20968f ; **FLOATING
+.ends

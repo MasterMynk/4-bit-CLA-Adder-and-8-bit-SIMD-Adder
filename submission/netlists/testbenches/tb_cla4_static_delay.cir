@@ -10,7 +10,6 @@ Xdut s0 s1 s2 s3 cout a0 a1 a2 a3 b0 b1 b2 b3 cin vdd 0 CLA4
 
 .control
     run
-    set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-question-9-part-I-CLA4-schematic-timing"
     set wr_singlescale
     set wr_vecnames
     set data_file = "../../ngspice_data/tb_cla4_static_delay.dat"

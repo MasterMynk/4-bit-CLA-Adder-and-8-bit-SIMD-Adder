@@ -1,0 +1,127 @@
+magic
+tech scmos
+timestamp 1796209486
+<< checkpaint >>
+rect -11 337 325 359
+rect 464 337 751 359
+rect 890 337 1177 359
+rect 1316 337 1603 359
+rect -13 284 1603 337
+rect -15 -67 1779 284
+<< metal2 >>
+rect 56 268 62 292
+rect 56 211 62 262
+rect 66 252 72 292
+rect 66 211 72 246
+rect 105 236 111 292
+rect 105 211 111 230
+rect 185 236 191 292
+rect 185 211 191 230
+rect 252 236 258 292
+rect 252 211 258 230
+rect 482 211 488 262
+rect 492 211 498 246
+rect 531 236 537 292
+rect 531 211 537 230
+rect 611 236 617 292
+rect 611 211 617 230
+rect 678 236 684 292
+rect 678 211 684 230
+rect 908 211 914 262
+rect 918 211 924 246
+rect 957 236 963 292
+rect 957 211 963 230
+rect 1037 236 1043 292
+rect 1037 211 1043 230
+rect 1104 236 1110 292
+rect 1104 211 1110 230
+rect 1334 211 1340 262
+rect 1344 211 1350 246
+rect 1383 236 1389 292
+rect 1383 211 1389 230
+rect 1463 236 1469 292
+rect 1463 211 1469 230
+rect 1530 236 1536 292
+rect 1530 211 1536 230
+<< m3contact >>
+rect 56 262 62 268
+rect 66 246 72 252
+rect 105 230 111 236
+rect 185 230 191 236
+rect 252 230 258 236
+rect 482 262 488 268
+rect 492 246 498 252
+rect 531 230 537 236
+rect 611 230 617 236
+rect 678 230 684 236
+rect 908 262 914 268
+rect 918 246 924 252
+rect 957 230 963 236
+rect 1037 230 1043 236
+rect 1104 230 1110 236
+rect 1334 262 1340 268
+rect 1344 246 1350 252
+rect 1383 230 1389 236
+rect 1463 230 1469 236
+rect 1530 230 1536 236
+<< metal3 >>
+rect 54 268 1342 270
+rect 54 262 56 268
+rect 62 262 482 268
+rect 488 262 908 268
+rect 914 262 1334 268
+rect 1340 262 1342 268
+rect 54 260 1342 262
+rect 64 252 1352 254
+rect 64 246 66 252
+rect 72 246 492 252
+rect 498 246 918 252
+rect 924 246 1344 252
+rect 1350 246 1352 252
+rect 64 244 1352 246
+use sum_bit  sum0
+timestamp 1796209485
+transform 1 0 52 0 1 0
+box 0 0 382 217
+use sum_bit  sum1
+timestamp 1796209485
+transform 1 0 478 0 1 0
+box 0 0 382 217
+use sum_bit  sum2
+timestamp 1796209485
+transform 1 0 904 0 1 0
+box 0 0 382 217
+use sum_bit  sum3
+timestamp 1796209485
+transform 1 0 1330 0 1 0
+box 0 0 382 217
+<< labels >>
+rlabel metal2 255 289 255 289 0 s0
+port 1 nsew
+rlabel metal2 681 289 681 289 0 s1
+port 2 nsew
+rlabel metal2 1107 289 1107 289 0 s2
+port 3 nsew
+rlabel metal2 1533 289 1533 289 0 s3
+port 4 nsew
+rlabel metal2 108 289 108 289 0 p0
+port 5 nsew
+rlabel metal2 534 289 534 289 0 p1
+port 6 nsew
+rlabel metal2 960 289 960 289 0 p2
+port 7 nsew
+rlabel metal2 1386 289 1386 289 0 p3
+port 8 nsew
+rlabel metal2 188 289 188 289 0 cin
+port 9 nsew
+rlabel metal2 614 289 614 289 0 c1
+port 10 nsew
+rlabel metal2 1040 289 1040 289 0 c2
+port 11 nsew
+rlabel metal2 1466 289 1466 289 0 c3
+port 12 nsew
+rlabel metal2 69 289 69 289 0 vdd
+port 13 nsew
+rlabel metal2 59 289 59 289 0 gnd
+port 14 nsew
+<< end >>

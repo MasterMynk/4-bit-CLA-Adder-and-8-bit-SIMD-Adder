@@ -1,0 +1,25 @@
+
+Subcircuit summary:
+Circuit 1: sum_bit_flat                    |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+nfet (4)                                   |nfet (4)                                   
+pfet (4)                                   |pfet (4)                                   
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sum_bit_flat                    |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+p                                          |p                                          
+c                                          |c                                          
+out                                        |out                                        
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sum_bit_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+.

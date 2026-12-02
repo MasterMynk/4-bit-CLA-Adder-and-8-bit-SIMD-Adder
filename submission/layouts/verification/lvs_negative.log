@@ -1,0 +1,29 @@
+
+Subcircuit summary:
+Circuit 1: load_inv_flat                   |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+pfet (1)                                   |pfet (1)                                   
+nfet (1)                                   |nfet (1)                                   
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely with property errors.
+pfet:1000 vs. pfet:0:
+ W circuit1: 1.8e-06   circuit2: 1.89e-06   (delta=4.88%, cutoff=0.5%)
+
+Subcircuit pins:
+Circuit 1: load_inv_flat                   |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+out                                        |out                                        
+in                                         |in                                         
+vdd                                        |vdd                                        
+gnd                                        |gnd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes load_inv_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+Property errors were found.
+
+The following cells had property errors:
+ load_inv_flat

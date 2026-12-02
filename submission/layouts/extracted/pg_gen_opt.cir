@@ -1,0 +1,424 @@
+* NGSPICE file created from pg_gen_opt_flat.ext - technology: scmos
+
+.subckt pg_gen_opt p0 p1 p2 p3 gbar0 gbar1 gbar2 gbar3 a0 a1 a2 a3 b0 b1 b2 b3
++ vdd gnd
+M1000 vdd a0 gbar0 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1001 vdd a3 pg3.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1002 pg0.xorn1_1 pg0.xor_abar p0 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1003 vdd b0 pg0.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1004 vdd b2 pg2.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1005 vdd a0 pg0.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1006 pg1.xorp0_1 a1 p1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1007 gnd b1 pg1.genn0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1008 pg3.xorp0_1 a3 p3 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1009 pg3.genn0_1 a3 gbar3 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1010 pg0.xorp0_1 a0 p0 vdd CMOSP w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1011 vdd b2 pg2.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1012 gnd b0 pg0.genn0_1 gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1013 gnd a1 pg1.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1014 vdd pg1.xor_bbar pg1.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1015 vdd pg3.xor_bbar pg3.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1016 vdd pg2.xor_bbar pg2.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1017 gnd b3 pg3.xorn0_1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1018 vdd pg0.xor_bbar pg0.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1019 gnd a0 pg0.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1020 gnd b1 pg1.xorn0_1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1021 vdd b1 pg1.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1022 vdd b3 pg3.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1023 gnd b2 pg2.xor_bbar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1024 pg2.xorn0_1 a2 p2 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1025 pg2.xorp1_1 pg2.xor_abar p2 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1026 gnd b0 pg0.xorn0_1 gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1027 vdd b2 gbar2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1028 vdd b3 gbar3 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1029 pg1.genn0_1 a1 gbar1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1030 vdd b0 pg0.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1031 vdd b3 pg3.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1032 gnd pg2.xor_bbar pg2.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1033 vdd b1 pg1.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1034 vdd a2 gbar2 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1035 pg0.genn0_1 a0 gbar0 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1036 vdd pg1.xor_bbar pg1.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1037 vdd pg3.xor_bbar pg3.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1038 vdd b0 pg0.xor_bbar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1039 vdd pg0.xor_bbar pg0.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1040 pg2.xorp0_1 a2 p2 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1041 pg1.xorn0_1 a1 p1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1042 gnd b2 pg2.genn0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1043 pg3.xorn0_1 a3 p3 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1044 pg1.xorp1_1 pg1.xor_abar p1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1045 gnd b1 pg1.xor_bbar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1046 gnd b3 pg3.xor_bbar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1047 vdd b1 gbar1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1048 pg3.xorp1_1 pg3.xor_abar p3 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1049 pg0.xorn0_1 a0 p0 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1050 pg2.xorp1_1 pg2.xor_abar p2 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1051 vdd a3 gbar3 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1052 gnd b0 pg0.xor_bbar gnd CMOSN w=0.45u l=0.18u
++  ad=0.324p pd=2.34u as=0.324p ps=2.34u
+M1053 gnd pg1.xor_bbar pg1.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1054 vdd b0 gbar0 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1055 pg0.xorp1_1 pg0.xor_abar p0 vdd CMOSP w=1.17u l=0.18u
++  ad=0.8424p pd=3.78u as=0.8424p ps=3.78u
+M1056 pg2.xorn1_1 pg2.xor_abar p2 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1057 gnd pg3.xor_bbar pg3.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1058 vdd b2 pg2.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1059 vdd a2 pg2.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1060 gnd pg0.xor_bbar pg0.xorn1_1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1061 pg1.xorp0_1 a1 p1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1062 pg2.xorp0_1 a2 p2 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1063 pg3.xorp0_1 a3 p3 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1064 gnd b3 pg3.genn0_1 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1065 pg2.genn0_1 a2 gbar2 gnd CMOSN w=0.54u l=0.18u
++  ad=0.3888p pd=2.52u as=0.3888p ps=2.52u
+M1066 pg0.xorp0_1 a0 p0 vdd CMOSP w=1.35u l=0.18u
++  ad=0.972p pd=4.14u as=0.972p ps=4.14u
+M1067 pg1.xorp1_1 pg1.xor_abar p1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1068 pg3.xorp1_1 pg3.xor_abar p3 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1069 vdd a1 gbar1 vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1070 vdd pg2.xor_bbar pg2.xorp0_1 vdd CMOSP w=1.53u l=0.18u
++  ad=1.1016p pd=4.5u as=1.1016p ps=4.5u
+M1071 pg1.xorn1_1 pg1.xor_abar p1 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1072 gnd a2 pg2.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1073 gnd a3 pg3.xor_abar gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+M1074 vdd b1 pg1.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1075 pg3.xorn1_1 pg3.xor_abar p3 gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=1.0368p ps=4.32u
+M1076 pg0.xorp1_1 pg0.xor_abar p0 vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1077 vdd a1 pg1.xor_abar vdd CMOSP w=1.26u l=0.18u
++  ad=0.9072p pd=3.96u as=0.9072p ps=3.96u
+M1078 vdd b3 pg3.xorp1_1 vdd CMOSP w=1.71u l=0.18u
++  ad=1.2312p pd=4.86u as=1.2312p ps=4.86u
+M1079 gnd b2 pg2.xorn0_1 gnd CMOSN w=1.08u l=0.18u
++  ad=0.7776p pd=3.6u as=0.7776p ps=3.6u
+C0 pg0.xor_bbar pg0.xor_abar 0.05711f
+C1 pg0.xor_bbar pg0.xorp0_1 0.20674f
+C2 pg0.xor_bbar pg0.xorp1_1 0.05731f
+C3 pg0.xor_bbar pg0.xorn0_1 0.02866f
+C4 pg0.xor_bbar pg0.xorn1_1 0.05925f
+C5 pg0.xor_bbar vdd 0.62554f
+C6 pg0.xor_bbar gnd 0.1807f
+C7 pg0.xor_bbar a0 0.05691f
+C8 pg0.xor_bbar b0 0.16725f
+C9 pg0.xor_bbar p0 0.04278f
+C10 pg0.xor_abar pg0.xorp0_1 0.05711f
+C11 pg0.xor_abar pg0.xorp1_1 0.18287f
+C12 pg0.xor_abar pg0.xorn0_1 0.02866f
+C13 pg0.xor_abar pg0.xorn1_1 0.05925f
+C14 pg0.xor_abar vdd 0.54765f
+C15 pg0.xor_abar gnd 0.12885f
+C16 pg0.xor_abar a0 0.14295f
+C17 pg0.xor_abar b0 0.05691f
+C18 pg0.xor_abar p0 0.2276f
+C19 pg1.xor_bbar pg1.xor_abar 0.05711f
+C20 pg1.xor_bbar pg1.xorp0_1 0.20674f
+C21 pg1.xor_bbar pg1.xorp1_1 0.05731f
+C22 pg1.xor_bbar pg1.xorn0_1 0.02866f
+C23 pg1.xor_bbar pg1.xorn1_1 0.05925f
+C24 pg1.xor_bbar vdd 0.62554f
+C25 pg1.xor_bbar gnd 0.12934f
+C26 pg1.xor_bbar a1 0.05691f
+C27 pg1.xor_bbar b1 0.16701f
+C28 pg1.xor_bbar p1 0.04278f
+C29 pg1.xor_abar pg1.xorp0_1 0.05711f
+C30 pg1.xor_abar pg1.xorp1_1 0.18287f
+C31 pg1.xor_abar pg1.xorn0_1 0.02866f
+C32 pg1.xor_abar pg1.xorn1_1 0.05925f
+C33 pg1.xor_abar vdd 0.53366f
+C34 pg1.xor_abar gnd 0.12885f
+C35 pg1.xor_abar a1 0.14295f
+C36 pg1.xor_abar b1 0.05691f
+C37 pg1.xor_abar p1 0.2276f
+C38 pg2.xor_bbar pg2.xor_abar 0.05711f
+C39 pg2.xor_bbar pg2.xorp0_1 0.20674f
+C40 pg2.xor_bbar pg2.xorp1_1 0.05731f
+C41 pg2.xor_bbar pg2.xorn0_1 0.02866f
+C42 pg2.xor_bbar pg2.xorn1_1 0.05925f
+C43 pg2.xor_bbar vdd 0.62554f
+C44 pg2.xor_bbar gnd 0.12934f
+C45 pg2.xor_bbar a2 0.05691f
+C46 pg2.xor_bbar b2 0.16701f
+C47 pg2.xor_bbar p2 0.04278f
+C48 pg2.xor_abar pg2.xorp0_1 0.05711f
+C49 pg2.xor_abar pg2.xorp1_1 0.18287f
+C50 pg2.xor_abar pg2.xorn0_1 0.02866f
+C51 pg2.xor_abar pg2.xorn1_1 0.05925f
+C52 pg2.xor_abar vdd 0.53366f
+C53 pg2.xor_abar gnd 0.12885f
+C54 pg2.xor_abar a2 0.14295f
+C55 pg2.xor_abar b2 0.05691f
+C56 pg2.xor_abar p2 0.2276f
+C57 pg3.xor_bbar pg3.xor_abar 0.05711f
+C58 pg3.xor_bbar pg3.xorp0_1 0.20674f
+C59 pg3.xor_bbar pg3.xorp1_1 0.05731f
+C60 pg3.xor_bbar pg3.xorn0_1 0.02866f
+C61 pg3.xor_bbar pg3.xorn1_1 0.05925f
+C62 pg3.xor_bbar vdd 0.62554f
+C63 pg3.xor_bbar gnd 0.12934f
+C64 pg3.xor_bbar a3 0.05691f
+C65 pg3.xor_bbar b3 0.16701f
+C66 pg3.xor_bbar p3 0.04278f
+C67 pg3.xor_abar pg3.xorp0_1 0.05711f
+C68 pg3.xor_abar pg3.xorp1_1 0.18287f
+C69 pg3.xor_abar pg3.xorn0_1 0.02866f
+C70 pg3.xor_abar pg3.xorn1_1 0.05925f
+C71 pg3.xor_abar vdd 0.53366f
+C72 pg3.xor_abar gnd 0.12885f
+C73 pg3.xor_abar a3 0.14295f
+C74 pg3.xor_abar b3 0.05691f
+C75 pg3.xor_abar p3 0.2276f
+C76 pg0.xorp0_1 vdd 0.33732f
+C77 pg0.xorp0_1 a0 0.11108f
+C78 pg0.xorp0_1 b0 0.05711f
+C79 pg0.xorp0_1 p0 0.09862f
+C80 pg0.xorp1_1 vdd 0.33732f
+C81 pg0.xorp1_1 a0 0.05691f
+C82 pg0.xorp1_1 b0 0.13495f
+C83 pg0.xorp1_1 p0 0.09862f
+C84 pg1.xorp0_1 vdd 0.33361f
+C85 pg1.xorp0_1 a1 0.11108f
+C86 pg1.xorp0_1 b1 0.05711f
+C87 pg1.xorp0_1 p1 0.09862f
+C88 pg1.xorp1_1 vdd 0.33361f
+C89 pg1.xorp1_1 a1 0.05691f
+C90 pg1.xorp1_1 b1 0.13495f
+C91 pg1.xorp1_1 p1 0.09862f
+C92 pg2.xorp0_1 vdd 0.33361f
+C93 pg2.xorp0_1 a2 0.11108f
+C94 pg2.xorp0_1 b2 0.05711f
+C95 pg2.xorp0_1 p2 0.09862f
+C96 pg2.xorp1_1 vdd 0.33361f
+C97 pg2.xorp1_1 a2 0.05691f
+C98 pg2.xorp1_1 b2 0.13495f
+C99 pg2.xorp1_1 p2 0.09862f
+C100 pg3.xorp0_1 vdd 0.33361f
+C101 pg3.xorp0_1 a3 0.11108f
+C102 pg3.xorp0_1 b3 0.05711f
+C103 pg3.xorp0_1 p3 0.09862f
+C104 pg3.xorp1_1 vdd 0.33361f
+C105 pg3.xorp1_1 a3 0.05691f
+C106 pg3.xorp1_1 b3 0.13495f
+C107 pg3.xorp1_1 p3 0.09862f
+C108 pg0.genn0_1 vdd 0.15552f
+C109 pg0.genn0_1 gnd 0.20105f
+C110 pg0.genn0_1 a0 0.1235f
+C111 pg0.genn0_1 b0 0.09563f
+C112 pg0.genn0_1 gbar0 0.04921f
+C113 pg0.xorn0_1 vdd 0.15552f
+C114 pg0.xorn0_1 gnd 0.15722f
+C115 pg0.xorn0_1 a0 0.05925f
+C116 pg0.xorn0_1 b0 0.09988f
+C117 pg0.xorn0_1 p0 0.04941f
+C118 pg0.xorn1_1 vdd 0.15552f
+C119 pg0.xorn1_1 gnd 0.10103f
+C120 pg0.xorn1_1 p0 0.02076f
+C121 pg1.genn0_1 vdd 0.15552f
+C122 pg1.genn0_1 gnd 0.18974f
+C123 pg1.genn0_1 a1 0.1235f
+C124 pg1.genn0_1 b1 0.09515f
+C125 pg1.genn0_1 gbar1 0.04921f
+C126 pg1.xorn0_1 vdd 0.15552f
+C127 pg1.xorn0_1 gnd 0.10586f
+C128 pg1.xorn0_1 a1 0.05925f
+C129 pg1.xorn0_1 b1 0.09964f
+C130 pg1.xorn0_1 p1 0.04941f
+C131 pg1.xorn1_1 vdd 0.15552f
+C132 pg1.xorn1_1 gnd 0.10103f
+C133 pg1.xorn1_1 p1 0.02076f
+C134 pg2.genn0_1 vdd 0.15552f
+C135 pg2.genn0_1 gnd 0.18974f
+C136 pg2.genn0_1 a2 0.1235f
+C137 pg2.genn0_1 b2 0.09515f
+C138 pg2.genn0_1 gbar2 0.04921f
+C139 pg2.xorn0_1 vdd 0.15552f
+C140 pg2.xorn0_1 gnd 0.10586f
+C141 pg2.xorn0_1 a2 0.05925f
+C142 pg2.xorn0_1 b2 0.09964f
+C143 pg2.xorn0_1 p2 0.04941f
+C144 pg2.xorn1_1 vdd 0.15552f
+C145 pg2.xorn1_1 gnd 0.10103f
+C146 pg2.xorn1_1 p2 0.02076f
+C147 pg3.genn0_1 vdd 0.15552f
+C148 pg3.genn0_1 gnd 0.18974f
+C149 pg3.genn0_1 a3 0.1235f
+C150 pg3.genn0_1 b3 0.09515f
+C151 pg3.genn0_1 gbar3 0.04921f
+C152 pg3.xorn0_1 vdd 0.15552f
+C153 pg3.xorn0_1 gnd 0.10586f
+C154 pg3.xorn0_1 a3 0.05925f
+C155 pg3.xorn0_1 b3 0.09964f
+C156 pg3.xorn0_1 p3 0.04941f
+C157 pg3.xorn1_1 vdd 0.15552f
+C158 pg3.xorn1_1 gnd 0.10103f
+C159 pg3.xorn1_1 p3 0.02076f
+C160 vdd gnd 3.55577f
+C161 vdd a0 0.95222f
+C162 vdd b0 1.0207f
+C163 vdd a1 0.93824f
+C164 vdd b1 1.0207f
+C165 vdd a2 0.93824f
+C166 vdd b2 1.0207f
+C167 vdd a3 0.91581f
+C168 vdd b3 0.9981f
+C169 vdd gbar0 0.29639f
+C170 vdd p0 0.47765f
+C171 vdd gbar1 0.29639f
+C172 vdd p1 0.47021f
+C173 vdd gbar2 0.29639f
+C174 vdd p2 0.47021f
+C175 vdd gbar3 0.27396f
+C176 vdd p3 0.44762f
+C177 gnd a0 0.25499f
+C178 gnd b0 0.28836f
+C179 gnd a1 0.25499f
+C180 gnd b1 0.25613f
+C181 gnd a2 0.25499f
+C182 gnd b2 0.25613f
+C183 gnd a3 0.23256f
+C184 gnd b3 0.23353f
+C185 gnd gbar0 0.10692f
+C186 gnd p0 0.10528f
+C187 gnd gbar1 0.10692f
+C188 gnd p1 0.10528f
+C189 gnd gbar2 0.10692f
+C190 gnd p2 0.10528f
+C191 gnd gbar3 0.08449f
+C192 gnd p3 0.08269f
+C193 a0 b0 0.08536f
+C194 a0 gbar0 0.27454f
+C195 a0 p0 0.18446f
+C196 b0 gbar0 0.0818f
+C197 b0 p0 0.07144f
+C198 a1 b1 0.08536f
+C199 a1 gbar1 0.27454f
+C200 a1 p1 0.18446f
+C201 b1 gbar1 0.0818f
+C202 b1 p1 0.07144f
+C203 a2 b2 0.08536f
+C204 a2 gbar2 0.27454f
+C205 a2 p2 0.18446f
+C206 b2 gbar2 0.0818f
+C207 b2 p2 0.07144f
+C208 a3 b3 0.08536f
+C209 a3 gbar3 0.27454f
+C210 a3 p3 0.18446f
+C211 b3 gbar3 0.0818f
+C212 b3 p3 0.07144f
+C213 p3 0 8.1887f
+C214 gbar3 0 4.20319f
+C215 p2 0 8.1887f
+C216 gbar2 0 4.20319f
+C217 p1 0 8.1887f
+C218 gbar1 0 4.20319f
+C219 p0 0 8.25036f
+C220 gbar0 0 4.20319f
+C221 b3 0 6.70317f
+C222 a3 0 4.13406f
+C223 b2 0 6.70317f
+C224 a2 0 4.13406f
+C225 b1 0 6.70317f
+C226 a1 0 4.13406f
+C227 b0 0 6.74892f
+C228 a0 0 4.16075f
+C229 gnd 0 20.2299f
+C230 vdd 0 0.23586p
+C231 pg3.xorn1_1 0 1.73792f ; **FLOATING
+C232 pg3.xorn0_1 0 3.45588f ; **FLOATING
+C233 pg3.genn0_1 0 2.36317f ; **FLOATING
+C234 pg2.xorn1_1 0 1.73792f ; **FLOATING
+C235 pg2.xorn0_1 0 3.45588f ; **FLOATING
+C236 pg2.genn0_1 0 2.36317f ; **FLOATING
+C237 pg1.xorn1_1 0 1.73792f ; **FLOATING
+C238 pg1.xorn0_1 0 3.45588f ; **FLOATING
+C239 pg1.genn0_1 0 2.36317f ; **FLOATING
+C240 pg0.xorn1_1 0 1.73792f ; **FLOATING
+C241 pg0.xorn0_1 0 3.45986f ; **FLOATING
+C242 pg0.genn0_1 0 2.37351f ; **FLOATING
+C243 pg3.xorp1_1 0 5.57592f ; **FLOATING
+C244 pg3.xorp0_1 0 5.57592f ; **FLOATING
+C245 pg2.xorp1_1 0 5.57592f ; **FLOATING
+C246 pg2.xorp0_1 0 5.57592f ; **FLOATING
+C247 pg1.xorp1_1 0 5.57592f ; **FLOATING
+C248 pg1.xorp0_1 0 5.57592f ; **FLOATING
+C249 pg0.xorp1_1 0 5.60675f ; **FLOATING
+C250 pg0.xorp0_1 0 5.60675f ; **FLOATING
+C251 pg3.xor_abar 0 4.47729f ; **FLOATING
+C252 pg3.xor_bbar 0 6.2057f ; **FLOATING
+C253 pg2.xor_abar 0 4.47729f ; **FLOATING
+C254 pg2.xor_bbar 0 6.2057f ; **FLOATING
+C255 pg1.xor_abar 0 4.47729f ; **FLOATING
+C256 pg1.xor_bbar 0 6.2057f ; **FLOATING
+C257 pg0.xor_abar 0 4.50398f ; **FLOATING
+C258 pg0.xor_bbar 0 6.20968f ; **FLOATING
+.ends

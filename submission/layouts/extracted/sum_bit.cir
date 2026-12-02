@@ -1,0 +1,48 @@
+* NGSPICE file created from sum_bit_flat.ext - technology: scmos
+
+.subckt sum_bit out p c vdd gnd
+M1000 gnd c cb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1001 p c out vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1002 p cb out gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1003 pb cb out vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1004 vdd p pb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1005 pb c out gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+M1006 vdd c cb vdd CMOSP w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.648p ps=3.24u
+M1007 gnd p pb gnd CMOSN w=0.36u l=0.18u
++  ad=0.2592p pd=2.16u as=0.2592p ps=2.16u
+C0 cb pb 0.11989f
+C1 cb vdd 0.40781f
+C2 cb gnd 0.20556f
+C3 cb p 0.11415f
+C4 cb c 0.20109f
+C5 cb out 0.1629f
+C6 pb vdd 0.33096f
+C7 pb gnd 0.2124f
+C8 pb p 0.16301f
+C9 pb c 0.09783f
+C10 pb out 0.06992f
+C11 vdd gnd 0.2259f
+C12 vdd p 0.44124f
+C13 vdd c 0.51808f
+C14 vdd out 0.31021f
+C15 gnd p 0.18581f
+C16 gnd c 0.17897f
+C17 gnd out 0.1917f
+C18 p c 0.0817f
+C19 p out 0.08415f
+C20 c out 0.1292f
+C21 out 0 3.92486f
+C22 c 0 3.12417f
+C23 p 0 3.91481f
+C24 gnd 0 2.47635f
+C25 vdd 0 25.8847f
+C26 pb 0 4.8355f ; **FLOATING
+C27 cb 0 4.04757f ; **FLOATING
+.ends

@@ -1,0 +1,36 @@
+
+Subcircuit summary:
+Circuit 1: sum_gen_opt_flat                |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+pfet (16)                                  |pfet (16)                                  
+nfet (16)                                  |nfet (16)                                  
+Number of devices: 32                      |Number of devices: 32                      
+Number of nets: 22                         |Number of nets: 22                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sum_gen_opt_flat                |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+gnd                                        |gnd                                        
+vdd                                        |vdd                                        
+p0                                         |p0                                         
+p1                                         |p1                                         
+p2                                         |p2                                         
+p3                                         |p3                                         
+cin                                        |cin                                        
+c1                                         |c1                                         
+c2                                         |c2                                         
+c3                                         |c3                                         
+s0                                         |s0                                         
+s1                                         |s1                                         
+s2                                         |s2                                         
+s3                                         |s3                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sum_gen_opt_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+.

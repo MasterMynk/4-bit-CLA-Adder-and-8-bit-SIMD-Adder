@@ -1,0 +1,51 @@
+
+Class cla8_simd_flat (0):  Merged 49 parallel devices.
+Subcircuit summary:
+Circuit 1: cla8_simd_flat                  |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+pfet (222->173)                            |pfet (173)                                 
+nfet (173)                                 |nfet (173)                                 
+Number of devices: 346                     |Number of devices: 346                     
+Number of nets: 193                        |Number of nets: 193                        
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cla8_simd_flat                  |Circuit 2: schematic                       
+-------------------------------------------|-------------------------------------------
+gnd                                        |gnd                                        
+cin                                        |cin                                        
+s4                                         |s4                                         
+s2                                         |s2                                         
+s6                                         |s6                                         
+s1                                         |s1                                         
+s5                                         |s5                                         
+s0                                         |s0                                         
+s3                                         |s3                                         
+s7                                         |s7                                         
+vdd                                        |vdd                                        
+cout0                                      |cout0                                      
+a2                                         |a2                                         
+a6                                         |a6                                         
+a0                                         |a0                                         
+a4                                         |a4                                         
+b0                                         |b0                                         
+b4                                         |b4                                         
+b2                                         |b2                                         
+b6                                         |b6                                         
+a3                                         |a3                                         
+a7                                         |a7                                         
+a1                                         |a1                                         
+a5                                         |a5                                         
+b5                                         |b5                                         
+b1                                         |b1                                         
+b7                                         |b7                                         
+b3                                         |b3                                         
+cout1                                      |cout1                                      
+simd_mode                                  |simd_mode                                  
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cla8_simd_flat and schematic are equivalent.
+
+Final result: Circuits match uniquely.
+.
