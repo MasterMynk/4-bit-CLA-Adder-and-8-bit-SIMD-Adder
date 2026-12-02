@@ -1,0 +1,21 @@
+* Carry selects P when low and Pbar when high.
+.subckt TG_XOR2 out p c vdd gnd params: LAMBDA=90n LF=2 WF=1
+    .param WN={4*WF*LAMBDA} WP={10*WF*LAMBDA} LCH={LF*LAMBDA}
+    .param LD={5*LAMBDA}
+    .param AN={WN*LD} AP={WP*LD} PN={2*(WN+LD)} PP={2*(WP+LD)}
+
+    Xinv_p pb p vdd gnd NOT LAMBDA={LAMBDA} LF={LF} WF={WF}
+    Xinv_c cb c vdd gnd NOT LAMBDA={LAMBDA} LF={LF} WF={WF}
+
+    * Select P when C = 0.
+    MN0 out cb p gnd CMOSN W={WN} L={LCH}
+        + AS={AN} PS={PN} AD={AN} PD={PN}
+    MP0 out c p vdd CMOSP W={WP} L={LCH}
+        + AS={AP} PS={PP} AD={AP} PD={PP}
+
+    * Select Pbar when C = 1.
+    MN1 out c pb gnd CMOSN W={WN} L={LCH}
+        + AS={AN} PS={PN} AD={AN} PD={PN}
+    MP1 out cb pb vdd CMOSP W={WP} L={LCH}
+        + AS={AP} PS={PP} AD={AP} PD={PP}
+.ends TG_XOR2

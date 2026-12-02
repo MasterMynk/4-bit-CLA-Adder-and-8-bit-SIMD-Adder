@@ -281,7 +281,7 @@ def check_power():
 
 def main():
     parser = argparse.ArgumentParser(description="Prepare and check the static CMOS CLA4 simulations.")
-    parser.add_argument("action", choices=("prepare", "check", "power"))
+    parser.add_argument("action", choices=("prepare", "check", "power", "compare"))
     args = parser.parse_args()
     if args.action == "prepare":
         prepare()
@@ -291,6 +291,9 @@ def main():
     with plt.rc_context({"axes.grid": True, "grid.alpha": 0.2}):
         if args.action == "power":
             check_power()
+        elif args.action == "compare":
+            from cla4_tg_analysis import compare
+            compare()
         else:
             check_function()
             check_timing()
