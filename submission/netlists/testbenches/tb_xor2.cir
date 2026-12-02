@@ -1,0 +1,77 @@
+* XOR2 Propagation Delay Testbench
+
+.include "../TSMC_180nm.txt"
+.include "../gates/xor2.cir"
+
+* 00 -> 01 -> 11 -> 10 -> 00 -> 10 -> 11 -> 01 -> 00.
+* The first transition starts at 1 ns. Subsequent transitions start every 3 ns.
+Vdd vdd 0 1.8
+
+Va a_src 0 PWL(0 0
+    + 4n 0 4.05n 1.8
+    + 10n 1.8 10.05n 0
+    + 13n 0 13.05n 1.8
+    + 19n 1.8 19.05n 0)
+
+Vb b_src 0 PWL(0 0
+    + 1n 0 1.05n 1.8
+    + 7n 1.8 7.05n 0
+    + 16n 0 16.05n 1.8
+    + 22n 1.8 22.05n 0)
+
+Xpre_a a_pre a_src vdd 0 NOT WF=1
+Xa a a_pre vdd 0 NOT WF=4
+
+Xpre_b b_pre b_src vdd 0 NOT WF=1
+Xb b b_pre vdd 0 NOT WF=4
+
+* WF=5 gives approximately the same input capacitance as the NOR2 DUT.
+Xgate y a b vdd 0 XOR2 WF=5
+Xload out y vdd 0 NOT WF=48
+
+.tran 1p 25n
+
+.control
+    run
+
+    * Each row in these lists describes one output-changing transition.
+    set from_states = ( "00" "01" "11" "10" "00" "10" "11" "01" )
+    set to_states   = ( "01" "11" "10" "00" "10" "11" "01" "00" )
+    set input_pins  = ( b a b a a b a b )
+    set input_edges = ( RISE RISE FALL FALL RISE RISE FALL FALL )
+    set output_edges = ( RISE FALL RISE FALL RISE FALL RISE FALL )
+    set directions  = ( plh phl plh phl plh phl plh phl )
+    let edge_time = 1n
+    let tphl = -1
+    let tplh = -1
+
+    set datadir = "../../ngspice_data"
+    set measurements_file = {$datadir}/tb_xor2_measurements.dat
+    echo direction from_state to_state trig targ delay > $measurements_file
+
+    foreach i 1 2 3 4 5 6 7 8
+        set pin = $input_pins[$i]
+        set trigger_edge = $input_edges[$i]
+        set target_edge = $output_edges[$i]
+        set direction = $directions[$i]
+        meas tran trig WHEN v($pin)=0.9 {$trigger_edge}=1 TD=$&edge_time
+        meas tran targ WHEN v(y)=0.9 {$target_edge}=1 TD=$&edge_time
+        let delay = targ - trig
+        let t{$direction} = max(t{$direction}, delay)
+        echo $direction $from_states[$i] $to_states[$i] $&trig $&targ $&delay >> $measurements_file
+        let edge_time = edge_time + 3n
+    end
+
+    let tp = max(tphl, tplh)
+    print tphl tplh tp
+    echo "# summary tphl tplh tp" >> $measurements_file
+    echo "# values" $&tphl $&tplh $&tp >> $measurements_file
+
+    set wr_singlescale
+    set wr_vecnames
+    set plot_data_file = {$datadir}/tb_xor2.dat
+    wrdata $plot_data_file v(a_src) v(b_src) v(a) v(b) v(y) v(out)
+    quit
+.endc
+
+.end

@@ -1,0 +1,34 @@
+.include "not.cir"
+
+* LAMBDA -- Half of minimum feature size
+* LF -- Length Factor -- Channel length in multiples of LAMBDA
+* WF -- Width Factor -- Scales the XOR core and both input inverters
+.subckt XOR2 out a b vdd gnd params: LAMBDA=90n LF=2 WF=1
+    * Each conducting path in the XOR core has two series devices.
+    .param WN={8*WF*LAMBDA} WP={20*WF*LAMBDA} LCH={LF*LAMBDA}
+    .param LD={5*LAMBDA}
+    .param AN={WN*LD} AP={WP*LD} PN={2*(WN+LD)} PP={2*(WP+LD)}
+
+    Xinv_a a_bar a vdd gnd NOT LAMBDA={LAMBDA} LF={LF} WF={WF}
+    Xinv_b b_bar b vdd gnd NOT LAMBDA={LAMBDA} LF={LF} WF={WF}
+
+    * Pull up for 01 or 10.
+    MPA out a p1 vdd CMOSP W={WP} L={LCH}
+        + AS={AP} PS={PP} AD={AP} PD={PP}
+    MPBB p1 b_bar vdd vdd CMOSP W={WP} L={LCH}
+        + AS={AP} PS={PP} AD={AP} PD={PP}
+    MPAB out a_bar p2 vdd CMOSP W={WP} L={LCH}
+        + AS={AP} PS={PP} AD={AP} PD={PP}
+    MPB p2 b vdd vdd CMOSP W={WP} L={LCH}
+        + AS={AP} PS={PP} AD={AP} PD={PP}
+
+    * Pull down for 11 or 00.
+    MNA out a n1 gnd CMOSN W={WN} L={LCH}
+        + AS={AN} PS={PN} AD={AN} PD={PN}
+    MNB n1 b gnd gnd CMOSN W={WN} L={LCH}
+        + AS={AN} PS={PN} AD={AN} PD={PN}
+    MNAB out a_bar n2 gnd CMOSN W={WN} L={LCH}
+        + AS={AN} PS={PN} AD={AN} PD={PN}
+    MNBB n2 b_bar gnd gnd CMOSN W={WN} L={LCH}
+        + AS={AN} PS={PN} AD={AN} PD={PN}
+.ends XOR2

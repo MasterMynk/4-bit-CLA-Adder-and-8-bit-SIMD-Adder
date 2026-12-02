@@ -5,7 +5,10 @@ import numpy as np
 from matplotlib import pyplot as plt
 
 
-GATE_INPUTS = {"nand2": "ab", "nand3": "abc", "nand4": "abcd", "nand5": "abcde", "nor2": "ab"}
+GATE_INPUTS = {
+    "nand2": "ab", "nand3": "abc", "nand4": "abcd", "nand5": "abcde",
+    "nor2": "ab", "xor2": "ab",
+}
 PLOT_DIR = Path(__file__).resolve().parent
 DATA_DIR = PLOT_DIR.parent / "ngspice_data"
 THRESHOLD = 0.9
@@ -44,10 +47,17 @@ def plot_gate(gate):
         ax.vlines(np.r_[starts, ends], *ax.get_ylim(), color=guide_color,
                   linestyles=":", linewidth=0.8, alpha=0.65)
 
-    # The lowest NAND input or the highest NOR input sets the trigger.
-    input_levels = [np.interp(starts, time_ns, trace) for trace in voltages[:-1]]
-    select_trigger = np.argmax if gate == "nor2" else np.argmin
-    trigger_pins = select_trigger(input_levels, axis=0)
+    if gate == "xor2":
+        # Exactly one input changes per measured XOR transition.
+        trigger_pins = np.array([
+            next(i for i, (old, new) in enumerate(zip(before, after)) if old != new)
+            for before, after in zip(cases["from_state"], cases["to_state"])
+        ])
+    else:
+        # The lowest NAND input or the highest NOR input sets the trigger.
+        input_levels = [np.interp(starts, time_ns, trace) for trace in voltages[:-1]]
+        select_trigger = np.argmax if gate == "nor2" else np.argmin
+        trigger_pins = select_trigger(input_levels, axis=0)
     for pin_index, ax in enumerate(axes[:-1]):
         markers = starts[trigger_pins == pin_index]
         ax.scatter(markers, np.full_like(markers, THRESHOLD), color=guide_color, s=13, zorder=3)
