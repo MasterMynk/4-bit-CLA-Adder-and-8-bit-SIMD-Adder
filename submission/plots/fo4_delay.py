@@ -37,7 +37,7 @@ def plot_fo4(dataset, output):
 
     ax.set_title(
         rf"FO4 Inverter Chain -- $K = {timing['ratio']:.4g}$, "
-        rf"$W_N = {timing['unit_n']:g}\lambda$"
+        rf"$W_N = {timing['unit_n']:g}\lambda$, $t_p = {timing['tp'] * 1e12:.2f}$ ps"
     )
     ax.set_xlabel("Time (ns)")
     ax.set_ylabel("Voltage (V)")

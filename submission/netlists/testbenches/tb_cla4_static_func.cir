@@ -1,0 +1,43 @@
+* Exhaustive DC verification of the static CMOS CLA4
+
+.include "../TSMC_180nm.txt"
+.include "../static_cmos_adder/cla4.cir"
+
+Vdd vdd 0 1.8
+Vvector vector 0 0
+
+* The sweep index packs A, B, and Cin in bits [8:5], [4:1], and [0].
+.func input_bit(index, weight) {1.8*(floor(index/weight)-2*floor(index/(2*weight)))}
+Ba0 a0 0 V={input_bit(v(vector), 32)}
+Ba1 a1 0 V={input_bit(v(vector), 64)}
+Ba2 a2 0 V={input_bit(v(vector), 128)}
+Ba3 a3 0 V={input_bit(v(vector), 256)}
+Bb0 b0 0 V={input_bit(v(vector), 2)}
+Bb1 b1 0 V={input_bit(v(vector), 4)}
+Bb2 b2 0 V={input_bit(v(vector), 8)}
+Bb3 b3 0 V={input_bit(v(vector), 16)}
+Bcin cin 0 V={input_bit(v(vector), 1)}
+
+Xdut s0 s1 s2 s3 cout a0 a1 a2 a3 b0 b1 b2 b3 cin vdd 0 CLA4
+
+* Load each sum output and Cout with the specified inverter size.
+Xload_s0 load_s0 s0 vdd 0 INV WNF=10 WPF=20
+Xload_s1 load_s1 s1 vdd 0 INV WNF=10 WPF=20
+Xload_s2 load_s2 s2 vdd 0 INV WNF=10 WPF=20
+Xload_s3 load_s3 s3 vdd 0 INV WNF=10 WPF=20
+Xload_cout load_cout cout vdd 0 INV WNF=10 WPF=20
+
+.dc Vvector 0 511 1
+
+.control
+    run
+    set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-Part-I-CLA4-DC"
+    set wr_singlescale
+    set wr_vecnames
+    set data_file = "../../ngspice_data/tb_cla4_static_func.dat"
+    wrdata $data_file v(a0) v(a1) v(a2) v(a3) v(b0) v(b1) v(b2) v(b3) v(cin) v(s0) v(s1) v(s2) v(s3) v(cout)
+        + v(xdut.p0) v(xdut.p1) v(xdut.p2) v(xdut.p3) v(xdut.gbar0) v(xdut.gbar1) v(xdut.gbar2) v(xdut.gbar3) v(xdut.c1) v(xdut.c2) v(xdut.c3)
+    quit
+.endc
+
+.end

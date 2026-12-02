@@ -1,0 +1,26 @@
+* Expanded lookahead in two NAND levels. No carry output feeds another carry.
+* A lower G[j] is expanded to A[j] AND B[j] within its product gate.
+.subckt CARRY_GEN c1 c2 c3 c4 p0 p1 p2 p3 gbar0 gbar1 gbar2 gbar3 cin
+    + a0 a1 a2 b0 b1 b2 vdd gnd
+    * C1: local Gbar plus the complemented lower-generate and Cin products.
+    Xt1_cin t1_cin p0 cin vdd gnd NAND2
+    Xcarry1 c1 gbar0 t1_cin vdd gnd NAND2
+
+    * C2: local Gbar plus the complemented lower-generate and Cin products.
+    Xt2_g0 t2_g0 p1 a0 b0 vdd gnd NAND3
+    Xt2_cin t2_cin p1 p0 cin vdd gnd NAND3
+    Xcarry2 c2 gbar1 t2_g0 t2_cin vdd gnd NAND3
+
+    * C3: local Gbar plus the complemented lower-generate and Cin products.
+    Xt3_g1 t3_g1 p2 a1 b1 vdd gnd NAND3
+    Xt3_g0 t3_g0 p2 p1 a0 b0 vdd gnd NAND4
+    Xt3_cin t3_cin p2 p1 p0 cin vdd gnd NAND4
+    Xcarry3 c3 gbar2 t3_g1 t3_g0 t3_cin vdd gnd NAND4
+
+    * C4: local Gbar plus the complemented lower-generate and Cin products.
+    Xt4_g2 t4_g2 p3 a2 b2 vdd gnd NAND3
+    Xt4_g1 t4_g1 p3 p2 a1 b1 vdd gnd NAND4
+    Xt4_g0 t4_g0 p3 p2 p1 a0 b0 vdd gnd NAND5
+    Xt4_cin t4_cin p3 p2 p1 p0 cin vdd gnd NAND5
+    Xcarry4 c4 gbar3 t4_g2 t4_g1 t4_g0 t4_cin vdd gnd NAND5
+.ends CARRY_GEN

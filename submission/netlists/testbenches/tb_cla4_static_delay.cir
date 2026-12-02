@@ -1,0 +1,56 @@
+* Schematic-level timing of selected CLA4 input transitions
+
+.include "../TSMC_180nm.txt"
+.include "../static_cmos_adder/cla4.cir"
+* Create the PWL sources and .tran command with tb_cla4_static.py prepare.
+.include "../../ngspice_data/tb_cla4_static_stimulus.inc"
+
+Vdd vdd 0 1.8
+
+Xpre_a0 a0_pre a0_src vdd 0 NOT WF=1
+Xdrv_a0 a0 a0_pre vdd 0 NOT WF=4
+
+Xpre_a1 a1_pre a1_src vdd 0 NOT WF=1
+Xdrv_a1 a1 a1_pre vdd 0 NOT WF=4
+
+Xpre_a2 a2_pre a2_src vdd 0 NOT WF=1
+Xdrv_a2 a2 a2_pre vdd 0 NOT WF=4
+
+Xpre_a3 a3_pre a3_src vdd 0 NOT WF=1
+Xdrv_a3 a3 a3_pre vdd 0 NOT WF=4
+
+Xpre_b0 b0_pre b0_src vdd 0 NOT WF=1
+Xdrv_b0 b0 b0_pre vdd 0 NOT WF=4
+
+Xpre_b1 b1_pre b1_src vdd 0 NOT WF=1
+Xdrv_b1 b1 b1_pre vdd 0 NOT WF=4
+
+Xpre_b2 b2_pre b2_src vdd 0 NOT WF=1
+Xdrv_b2 b2 b2_pre vdd 0 NOT WF=4
+
+Xpre_b3 b3_pre b3_src vdd 0 NOT WF=1
+Xdrv_b3 b3 b3_pre vdd 0 NOT WF=4
+
+Xpre_cin cin_pre cin_src vdd 0 NOT WF=1
+Xdrv_cin cin cin_pre vdd 0 NOT WF=4
+
+Xdut s0 s1 s2 s3 cout a0 a1 a2 a3 b0 b1 b2 b3 cin vdd 0 CLA4
+
+* Load each sum output and Cout with the specified inverter size.
+Xload_s0 load_s0 s0 vdd 0 INV WNF=10 WPF=20
+Xload_s1 load_s1 s1 vdd 0 INV WNF=10 WPF=20
+Xload_s2 load_s2 s2 vdd 0 INV WNF=10 WPF=20
+Xload_s3 load_s3 s3 vdd 0 INV WNF=10 WPF=20
+Xload_cout load_cout cout vdd 0 INV WNF=10 WPF=20
+
+.control
+    run
+    set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-Part-I-CLA4-Timing"
+    set wr_singlescale
+    set wr_vecnames
+    set data_file = "../../ngspice_data/tb_cla4_static_delay.dat"
+    wrdata $data_file v(a0) v(a1) v(a2) v(a3) v(b0) v(b1) v(b2) v(b3) v(cin) v(s0) v(s1) v(s2) v(s3) v(cout)
+    quit
+.endc
+
+.end

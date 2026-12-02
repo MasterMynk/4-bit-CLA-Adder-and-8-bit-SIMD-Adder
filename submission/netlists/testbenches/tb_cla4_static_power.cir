@@ -1,0 +1,65 @@
+* Schematic-level switching power of the static CMOS CLA4
+
+.include "../TSMC_180nm.txt"
+.include "../static_cmos_adder/cla4.cir"
+
+* Use the maximum measured schematic delay as the vector period.
+.param VDD=1.8 TVEC=714.372p TEDGE=50p
+.csparam vector_period={TVEC}
+
+Vcore vdd_core 0 {VDD}
+Vloads vdd_load 0 {VDD}
+
+* Each bit of the binary count changes every WEIGHT vector periods.
+.subckt VECTOR_BIT out params: WEIGHT=1
+    .param HALF={WEIGHT*TVEC}
+    Vbit out 0 PULSE(0 {VDD} {HALF} {TEDGE} {TEDGE} {HALF-TEDGE} {2*HALF})
+.ends VECTOR_BIT
+
+Xa0 a0 VECTOR_BIT WEIGHT=32
+Xa1 a1 VECTOR_BIT WEIGHT=64
+Xa2 a2 VECTOR_BIT WEIGHT=128
+Xa3 a3 VECTOR_BIT WEIGHT=256
+Xb0 b0 VECTOR_BIT WEIGHT=2
+Xb1 b1 VECTOR_BIT WEIGHT=4
+Xb2 b2 VECTOR_BIT WEIGHT=8
+Xb3 b3 VECTOR_BIT WEIGHT=16
+Xcin cin VECTOR_BIT
+
+Xdut s0 s1 s2 s3 cout a0 a1 a2 a3 b0 b1 b2 b3 cin vdd_core 0 CLA4
+
+* The load inverters draw power from their own supply.
+Xload_s0 load_s0 s0 vdd_load 0 INV WNF=10 WPF=20
+Xload_s1 load_s1 s1 vdd_load 0 INV WNF=10 WPF=20
+Xload_s2 load_s2 s2 vdd_load 0 INV WNF=10 WPF=20
+Xload_s3 load_s3 s3 vdd_load 0 INV WNF=10 WPF=20
+Xload_cout load_cout cout vdd_load 0 INV WNF=10 WPF=20
+
+.control
+    let t_start = 512 * vector_period
+    let t_stop = 2 * t_start
+    let t_save = t_start - vector_period
+    tran 5p $&t_stop $&t_save 5p
+    set curplottitle = "Mayank-Ajay-Shigaonker-2026122004-Part-I-CLA4-Power"
+
+    * ngspice gives negative current for a supply delivering power.
+    let power = -v(vdd_core) * i(Vcore)
+    meas tran energy INTEG power FROM=$&const.t_start TO=$&const.t_stop
+    let pavg = energy / (const.t_stop - const.t_start)
+    let pdp = pavg * const.vector_period
+    print pavg pdp
+
+    set datadir = "../../ngspice_data"
+    set measurements_file = {$datadir}/tb_cla4_static_power_measurements.dat
+    echo vector_period_s start_s stop_s energy_j pavg_w pdp_j > $measurements_file
+    echo $&const.vector_period $&const.t_start $&const.t_stop $&energy $&pavg $&pdp >> $measurements_file
+
+    set wr_singlescale
+    set wr_vecnames
+    set plot_data_file = {$datadir}/tb_cla4_static_power.dat
+    wrdata $plot_data_file v(a0) v(a1) v(a2) v(a3) v(b0) v(b1) v(b2) v(b3) v(cin)
+        + v(s0) v(s1) v(s2) v(s3) v(cout) i(Vcore) power
+    quit
+.endc
+
+.end
